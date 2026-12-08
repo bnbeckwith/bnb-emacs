@@ -2555,6 +2555,18 @@ binding.
 The minor modes for development deal mainly with parenthenses and
 structured editing.
 
+*** Agent Integration
+
+
+#+begin_src emacs-lisp
+  (use-package agent-shell
+      :ensure t
+      :ensure-system-package
+      ;; Add agent installation configs here
+      ((claude . "brew install claude-code")
+       (claude-agent-acp . "npm install -g @agentclientprotocol/claude-agent-acp")))
+#+end_src
+
 *** Check parens on save
 
 This check has saved me from a broken configuration file many
