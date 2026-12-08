@@ -2736,9 +2736,9 @@ store and evaluate HTTP requests.
 #+begin_src emacs-lisp
   (use-package verb
     :ensure t
-    :bind
-    (:map org-mode-map
-          ("C-c C-r" .  verb-command-map)))
+    :after org
+    :config
+    (define-key org-mode-map (kbd "C-c C-r") verb-command-map))
 #+end_src
 
 ** Organization
