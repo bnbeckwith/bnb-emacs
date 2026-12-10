@@ -601,6 +601,24 @@ insert special characters directly. (E.g. á or ∑ or ®)
 
 Inspiration for the keys comes from [[https://www.wisdomandwonder.com/article/10146/every-emacser-can-use-hyper-on-every-usb-hid-keyboard][wisdom and wonder]].
 
+*** F-Keys
+
+Not all systems have F-keys easily avaiable for my use. Let's fix that
+for systems that have hyper keys.
+
+#+begin_src emacs-lisp
+  ;; Make F-keys available
+  (dotimes (i 9)
+  (let ((n (1+ i)))
+    (bind-key (format "H-%d" n)
+              (vector (intern (format "f%d" n)))
+              key-translation-map)))
+
+  (bind-key "H-0" [f10] key-translation-map)
+(bind-key "H--" [f11] key-translation-map)
+(bind-key "H-=" [f12] key-translation-map)
+#+end_src
+
 ** Command Launchers
 
 This section holds the settings for my two main command launchers:
