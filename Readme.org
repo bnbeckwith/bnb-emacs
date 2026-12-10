@@ -2575,6 +2575,9 @@ structured editing.
 
 *** Agent Integration
 
+Agent shell provides an ACP (agent connection protocol)
+interface. This is a great way to use Claude directly within the one
+true editor.
 
 #+begin_src emacs-lisp
   (use-package agent-shell
@@ -2583,6 +2586,16 @@ structured editing.
       ;; Add agent installation configs here
       ((claude . "brew install claude-code")
        (claude-agent-acp . "npm install -g @agentclientprotocol/claude-agent-acp")))
+#+end_src
+
+#+begin_src emacs-lisp
+  (use-package agent-shell-macext
+    :vc (:url "https://github.com/cxa/agent-shell-macext")
+    :hook (agent-shell-mode . agent-shell-macext-setup)
+    :custom
+    (agent-shell-macext-file-copy-policy 'auto)    ; auto, always-copy, always-original
+    (agent-shell-macext-notifications t)           ; enable native notifications
+    (agent-shell-macext-notify-current-buffer nil)) ; nil = suppress when shell/viewport is current and Emacs is focused
 #+end_src
 
 *** Check parens on save
