@@ -6273,6 +6273,10 @@ respresents my favorite go-to combinations.
   (use-package material-theme :ensure t :defer t)
   (use-package ef-themes :ensure t :defer t)
   (use-package nord-theme :ensure t :defer t)
+  (use-package lunar-themes
+    :defer t
+    :ensure (:host gitlab
+             :repo "lunar.studio/lunar-themes"))
 
   ;; dichromacy
   ;; adwaita
