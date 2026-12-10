@@ -2598,6 +2598,42 @@ true editor.
     (agent-shell-macext-notify-current-buffer nil)) ; nil = suppress when shell/viewport is current and Emacs is focused
 #+end_src
 
+**** Skills support for emacs
+
+#+begin_src sh
+  claude plugin marketplace add xenodium/emacs-skills
+  claude plugin install emacs-skills@xenodium-emacs-skills
+#+end_src
+
+**** Coding review helper
+
+Code review helper launches with [[https://github.com/nineluj/agent-review][agent-review]].
+
+#+begin_src emacs-lisp
+  (use-package agent-review
+    :after agent-shell
+    :commands (agent-review)
+    :ensure (:host github
+             :repo "nineluj/agent-review"
+             :files ("*.el"))
+    :custom
+    (agent-shell-preferred-agent-config
+     (agent-shell-anthropic-make-claude-code-config)))
+#+end_src
+
+**** Bookmark Agent sessions
+
+Within an agent buffer, use ~C-x r m~ to set a bookmark. ~C-x r b~ jumps
+to an existing bookmark.
+
+#+begin_src emacs-lisp
+  (use-package agent-shell-bookmark
+    :after agent-shell
+    :ensure (agent-shell-bookmark :type git
+                                    :host github
+                                    :repo "dcluna/agent-shell-bookmark"))
+#+end_src
+
 *** Check parens on save
 
 This check has saved me from a broken configuration file many
