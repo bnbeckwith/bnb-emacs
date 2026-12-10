@@ -3,7 +3,7 @@
 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
-<!-- 2026-10-08 Thu 21:18 -->
+<!-- 2026-12-10 Thu 09:33 -->
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Field Guide: Emacs Initialization</title>
@@ -113,249 +113,251 @@ org_html_manager.setup();  // activate after the parameters are set
 <li><a href="#orgf42ba8d">2.5. Coda</a></li>
 </ul>
 </li>
-<li><a href="#orge0e0487">3. Settings</a>
+<li><a href="#org79d85d1">3. Settings</a>
 <ul>
-<li><a href="#org496e461">3.1. Keys</a>
+<li><a href="#orgd9cd98a">3.1. Keys</a>
 <ul>
 <li><a href="#org5c0e423">3.1.1. Binding Keys</a></li>
 <li><a href="#orge63ca02">3.1.2. Personal Keymaps</a></li>
 <li><a href="#org819e6b8">3.1.3. Super keys</a></li>
+<li><a href="#org496e461">3.1.4. F-Keys</a></li>
 </ul>
 </li>
-<li><a href="#org651f861">3.2. Command Launchers</a>
+<li><a href="#org6ee8555">3.2. Command Launchers</a>
 <ul>
-<li><a href="#orgd9cd98a">3.2.1. Hydra</a></li>
-<li><a href="#org648c2f4">3.2.2. Vertico</a></li>
-<li><a href="#org530237a">3.2.3. Casual</a></li>
+<li><a href="#orgb22ef7e">3.2.1. Hydra</a></li>
+<li><a href="#org530237a">3.2.2. Vertico</a></li>
+<li><a href="#org651f861">3.2.3. Casual</a></li>
 </ul>
 </li>
-<li><a href="#org37a066c">3.3. Expansion &amp; Completion</a>
+<li><a href="#orga4ab287">3.3. Expansion &amp; Completion</a>
 <ul>
-<li><a href="#org6ee8555">3.3.1. Abbrev</a></li>
-<li><a href="#orgbec9ad4">3.3.2. Cape</a></li>
-<li><a href="#org8948797">3.3.3. Corfu</a></li>
-<li><a href="#org38570f5">3.3.4. Yasnippet&#xa0;&#xa0;&#xa0;<span class="tag"><span class="PENDING">PENDING</span></span></a></li>
-<li><a href="#org7e0b801">3.3.5. Hippie Expand</a></li>
+<li><a href="#org8948797">3.3.1. Abbrev</a></li>
+<li><a href="#org94dc380">3.3.2. Cape</a></li>
+<li><a href="#orgbec9ad4">3.3.3. Corfu</a></li>
+<li><a href="#org7e0b801">3.3.4. Yasnippet&#xa0;&#xa0;&#xa0;<span class="tag"><span class="PENDING">PENDING</span></span></a></li>
+<li><a href="#org37a066c">3.3.5. Hippie Expand</a></li>
 </ul>
 </li>
-<li><a href="#org3cb68a9">3.4. Built-in Features</a>
+<li><a href="#org97f457e">3.4. Built-in Features</a>
 <ul>
-<li><a href="#orga4ab287">3.4.1. Backups</a></li>
-<li><a href="#orgc36236b">3.4.2. Default File encoding</a></li>
-<li><a href="#org39af42c">3.4.3. Native Compilation</a></li>
-<li><a href="#org9c54a6f">3.4.4. Server</a></li>
-<li><a href="#orgb7d0ae3">3.4.5. Sounds</a></li>
-<li><a href="#orgf4316c4">3.4.6. Recentf</a></li>
-<li><a href="#org288531e">3.4.7. Timezones</a></li>
-<li><a href="#orgca4550f">3.4.8. Isearch</a></li>
+<li><a href="#orgc36236b">3.4.1. Backups</a></li>
+<li><a href="#org39af42c">3.4.2. Default File encoding</a></li>
+<li><a href="#org9c54a6f">3.4.3. Native Compilation</a></li>
+<li><a href="#orgb7d0ae3">3.4.4. Server</a></li>
+<li><a href="#orgf4316c4">3.4.5. Sounds</a></li>
+<li><a href="#org288531e">3.4.6. Recentf</a></li>
+<li><a href="#orgca4550f">3.4.7. Timezones</a></li>
+<li><a href="#org3cb68a9">3.4.8. Isearch</a></li>
 </ul>
 </li>
-<li><a href="#orge449b50">3.5. Minibuffer</a>
+<li><a href="#orgdf201f6">3.5. Minibuffer</a>
 <ul>
-<li><a href="#org97f457e">3.5.1. Minibuffer History</a></li>
+<li><a href="#orge449b50">3.5.1. Minibuffer History</a></li>
 </ul>
 </li>
-<li><a href="#org43f758c">3.6. Movement</a>
+<li><a href="#org1def633">3.6. Movement</a>
 <ul>
-<li><a href="#org9f6b9d4">3.6.1. Ace Utilities</a></li>
-<li><a href="#org4d96662">3.6.2. Errors</a></li>
-<li><a href="#org4a63c07">3.6.3. Read-only helpers</a></li>
-<li><a href="#orgd49c6e7">3.6.4. Scroll Screen Position</a></li>
+<li><a href="#org4d96662">3.6.1. Ace Utilities</a></li>
+<li><a href="#org4a63c07">3.6.2. Errors</a></li>
+<li><a href="#orgd49c6e7">3.6.3. Read-only helpers</a></li>
+<li><a href="#org43f758c">3.6.4. Scroll Screen Position</a></li>
 </ul>
 </li>
-<li><a href="#org5b32323">3.7. Custom Helpers</a>
+<li><a href="#org60e9411">3.7. Custom Helpers</a>
 <ul>
-<li><a href="#org1def633">3.7.1. Auto-display agenda</a></li>
-<li><a href="#org2ed5839">3.7.2. Auto-indent when pasting</a></li>
-<li><a href="#org06d8357">3.7.3. Better window splitting functions</a></li>
-<li><a href="#orgef04619">3.7.4. Hide mode line</a></li>
-<li><a href="#org908c1c6">3.7.5. Open/Edit This file</a></li>
-<li><a href="#orgac43560">3.7.6. Org-column resizing</a></li>
-<li><a href="#org4fa171c">3.7.7. Prettify macro</a></li>
+<li><a href="#org2ed5839">3.7.1. Auto-display agenda</a></li>
+<li><a href="#org06d8357">3.7.2. Auto-indent when pasting</a></li>
+<li><a href="#orgef04619">3.7.3. Better window splitting functions</a></li>
+<li><a href="#org908c1c6">3.7.4. Hide mode line</a></li>
+<li><a href="#orgac43560">3.7.5. Open/Edit This file</a></li>
+<li><a href="#org4fa171c">3.7.6. Org-column resizing</a></li>
+<li><a href="#orgf77f551">3.7.7. Prettify macro</a></li>
 <li><a href="#org0ce0959">3.7.8. Styled HTML Export</a></li>
-<li><a href="#orgf77f551">3.7.9. Transparency</a></li>
-<li><a href="#org13b1d79">3.7.10. Weekly Score Goal in Org-Agenda</a></li>
-<li><a href="#org8258019">3.7.11. Weekly Time Reporting</a></li>
-<li><a href="#org491c8cd">3.7.12. Workweeks</a></li>
+<li><a href="#org13b1d79">3.7.9. Transparency</a></li>
+<li><a href="#org8258019">3.7.10. Weekly Score Goal in Org-Agenda</a></li>
+<li><a href="#org491c8cd">3.7.11. Weekly Time Reporting</a></li>
+<li><a href="#org5b32323">3.7.12. Workweeks</a></li>
 </ul>
 </li>
-<li><a href="#orgf2b533c">3.8. Editing</a>
+<li><a href="#orgf4d1ff3">3.8. Editing</a>
 <ul>
-<li><a href="#org60e9411">3.8.1. Ediff Window Setup</a></li>
-<li><a href="#orgac01944">3.8.2. Multiple Cursors</a></li>
-<li><a href="#org9e9c835">3.8.3. Regexp-Builder</a></li>
-<li><a href="#org53652d1">3.8.4. Executable Scripts on save</a></li>
-<li><a href="#org05f9cc3">3.8.5. Auto Reverting</a></li>
+<li><a href="#orgac01944">3.8.1. Ediff Window Setup</a></li>
+<li><a href="#org9e9c835">3.8.2. Multiple Cursors</a></li>
+<li><a href="#org53652d1">3.8.3. Regexp-Builder</a></li>
+<li><a href="#org05f9cc3">3.8.4. Executable Scripts on save</a></li>
+<li><a href="#orgf2b533c">3.8.5. Auto Reverting</a></li>
 </ul>
 </li>
-<li><a href="#orgb2581f5">3.9. Images</a>
+<li><a href="#orge0e0487">3.9. Images</a>
 <ul>
-<li><a href="#orgf4d1ff3">3.9.1. ImageMagick</a></li>
+<li><a href="#orgb2581f5">3.9.1. ImageMagick</a></li>
 </ul>
 </li>
 </ul>
 </li>
-<li><a href="#org3c8171c">4. Minor Modes</a>
+<li><a href="#org4c88a01">4. Minor Modes</a>
 <ul>
-<li><a href="#org1d483d0">4.1. Reference</a>
+<li><a href="#orgbea751c">4.1. Reference</a>
 <ul>
-<li><a href="#org79d85d1">4.1.1. Helpful</a></li>
-<li><a href="#org86c1bc6">4.1.2. Which Key</a></li>
-<li><a href="#orge57af97">4.1.3. Dictionary</a></li>
-<li><a href="#orgc8c7c33">4.1.4. OSX Dictionary</a></li>
+<li><a href="#org86c1bc6">4.1.1. Helpful</a></li>
+<li><a href="#orge57af97">4.1.2. Which Key</a></li>
+<li><a href="#orgc8c7c33">4.1.3. Dictionary</a></li>
+<li><a href="#org1d483d0">4.1.4. OSX Dictionary</a></li>
 </ul>
 </li>
-<li><a href="#orgd2ce4f6">4.2. Editing</a>
+<li><a href="#orgb7be17e">4.2. Editing</a>
 <ul>
-<li><a href="#orgbea751c">4.2.1. Adaptive Fill&#xa0;&#xa0;&#xa0;<span class="tag"><span class="PENDING">PENDING</span></span></a></li>
-<li><a href="#org17cae38">4.2.2. Focus Mode</a></li>
-<li><a href="#org31501e3">4.2.3. Common User Access mode</a></li>
-<li><a href="#org976864b">4.2.4. Easy Kill</a></li>
-<li><a href="#org0a55420">4.2.5. Vundo</a></li>
-<li><a href="#org7648beb">4.2.6. Expand Region</a></li>
-<li><a href="#org5bfa658">4.2.7. Citar (Bibtex completions)</a></li>
-<li><a href="#orgd237ecc">4.2.8. Writeroom</a></li>
-<li><a href="#org964b83c">4.2.9. Whitespace</a></li>
-<li><a href="#org70a3ad1">4.2.10. Movement - scrolling</a></li>
-<li><a href="#org81c074c">4.2.11. Align Regexp</a></li>
-<li><a href="#org52569d6">4.2.12. Uniline&#xa0;&#xa0;&#xa0;<span class="tag"><span class="PENDING">PENDING</span></span></a></li>
+<li><a href="#org17cae38">4.2.1. Adaptive Fill&#xa0;&#xa0;&#xa0;<span class="tag"><span class="PENDING">PENDING</span></span></a></li>
+<li><a href="#org8bbe013">4.2.2. Focus Mode</a></li>
+<li><a href="#org976864b">4.2.3. Common User Access mode</a></li>
+<li><a href="#org0a55420">4.2.4. Easy Kill</a></li>
+<li><a href="#org7648beb">4.2.5. Vundo</a></li>
+<li><a href="#org5bfa658">4.2.6. Expand Region</a></li>
+<li><a href="#orgd237ecc">4.2.7. Citar (Bibtex completions)</a></li>
+<li><a href="#org6efda25">4.2.8. Writeroom</a></li>
+<li><a href="#org70a3ad1">4.2.9. Whitespace</a></li>
+<li><a href="#org81c074c">4.2.10. Movement - scrolling</a></li>
+<li><a href="#org52569d6">4.2.11. Align Regexp</a></li>
+<li><a href="#orgd2ce4f6">4.2.12. Uniline&#xa0;&#xa0;&#xa0;<span class="tag"><span class="PENDING">PENDING</span></span></a></li>
 </ul>
 </li>
-<li><a href="#org5622f79">4.3. Version Control</a>
+<li><a href="#orge391aae">4.3. Version Control</a>
 <ul>
-<li><a href="#org3592cc8">4.3.1. Magit</a></li>
-<li><a href="#orgc7eb2b3">4.3.2. Smerge</a></li>
+<li><a href="#orgc7eb2b3">4.3.1. Magit</a></li>
+<li><a href="#org5622f79">4.3.2. Smerge</a></li>
 </ul>
 </li>
-<li><a href="#orgb4feeb7">4.4. Checking</a>
+<li><a href="#org24e3cbd">4.4. Checking</a>
 <ul>
-<li><a href="#orge391aae">4.4.1. Writegood Mode</a></li>
-<li><a href="#orgfa95acf">4.4.2. Spell Checking</a></li>
-<li><a href="#org7d8b5ad">4.4.3. Proselint</a></li>
+<li><a href="#orgfa95acf">4.4.1. Writegood Mode</a></li>
+<li><a href="#org7d8b5ad">4.4.2. Spell Checking</a></li>
+<li><a href="#orgb4feeb7">4.4.3. Proselint</a></li>
 </ul>
 </li>
-<li><a href="#orgb9d5ff6">4.5. Buffers</a>
+<li><a href="#orgde5bb59">4.5. Buffers</a>
 <ul>
-<li><a href="#org24e3cbd">4.5.1. Midnight Mode</a></li>
-<li><a href="#orgc0121f7">4.5.2. IBuffer</a></li>
-<li><a href="#org507ae8f">4.5.3. Unique Buffer Names</a></li>
-<li><a href="#orgde717ef">4.5.4. OSX Reveal</a></li>
+<li><a href="#org84752f7">4.5.1. Midnight Mode</a></li>
+<li><a href="#org507ae8f">4.5.2. IBuffer</a></li>
+<li><a href="#orgde717ef">4.5.3. Unique Buffer Names</a></li>
+<li><a href="#orgb9d5ff6">4.5.4. OSX Reveal</a></li>
 </ul>
 </li>
-<li><a href="#org1068b17">4.6. Development</a>
+<li><a href="#org6490140">4.6. Development</a>
 <ul>
-<li><a href="#orgde5bb59">4.6.1. Check parens on save</a></li>
-<li><a href="#org0e5a331">4.6.2. Edit indirect</a></li>
-<li><a href="#org5572505">4.6.3. Eldoc</a></li>
-<li><a href="#orgc7b26d8">4.6.4. Ellama</a></li>
-<li><a href="#orgaebbf5c">4.6.5. Eglot</a></li>
-<li><a href="#org99d8dc0">4.6.6. Paredit</a></li>
-<li><a href="#orgb8357f7">4.6.7. Paxedit</a></li>
-<li><a href="#org01a0463">4.6.8. Rainbow Delimiters</a></li>
-<li><a href="#org4d21a24">4.6.9. HTTP Client</a></li>
+<li><a href="#orgce49449">4.6.1. Agent Integration</a></li>
+<li><a href="#org0e5a331">4.6.2. Check parens on save</a></li>
+<li><a href="#org5572505">4.6.3. Edit indirect</a></li>
+<li><a href="#orgaebbf5c">4.6.4. Eldoc</a></li>
+<li><a href="#org99d8dc0">4.6.5. Ellama</a></li>
+<li><a href="#orgb8357f7">4.6.6. Eglot</a></li>
+<li><a href="#org01a0463">4.6.7. Paredit</a></li>
+<li><a href="#org4d21a24">4.6.8. Paxedit</a></li>
+<li><a href="#org1068b17">4.6.9. Rainbow Delimiters</a></li>
+<li><a href="#org91dc848">4.6.10. HTTP Client</a></li>
 </ul>
 </li>
-<li><a href="#orgf6943ce">4.7. Organization</a>
+<li><a href="#org293f620">4.7. Organization</a>
 <ul>
-<li><a href="#org91dc848">4.7.1. Bookmarks</a></li>
-<li><a href="#org6490140">4.7.2. Project</a></li>
-<li><a href="#orga15ac7f">4.7.3. Breadcrumb</a></li>
-</ul>
-</li>
-</ul>
-</li>
-<li><a href="#orgbb2be05">5. Major Modes</a>
-<ul>
-<li><a href="#orgcc66f23">5.1. File Management</a>
-<ul>
-<li><a href="#org7886b5a">5.1.1. Dired</a></li>
-</ul>
-</li>
-<li><a href="#org1f49030">5.2. Documents</a>
-<ul>
-<li><a href="#orge6492eb">5.2.1. AucTeX</a></li>
-<li><a href="#orgb750b96">5.2.2. Denote</a></li>
-<li><a href="#orgc9af7d7">5.2.3. HTML</a></li>
-<li><a href="#orgce49449">5.2.4. Markdown</a></li>
-<li><a href="#org0fa2dbb">5.2.5. Orgmode</a></li>
-<li><a href="#org4657b25">5.2.6. PDF Tools</a></li>
-<li><a href="#org3326b9b">5.2.7. Polymode&#xa0;&#xa0;&#xa0;<span class="tag"><span class="PENDING">PENDING</span></span></a></li>
-<li><a href="#org84b7ac4">5.2.8. Typst&#xa0;&#xa0;&#xa0;<span class="tag"><span class="PENDING">PENDING</span></span></a></li>
-</ul>
-</li>
-<li><a href="#org6613e8d">5.3. Miscellaneous</a>
-<ul>
-<li><a href="#org935ec9f">5.3.1. Calc</a></li>
-<li><a href="#org856dc83">5.3.2. Dashboard</a></li>
-</ul>
-</li>
-<li><a href="#org452d03f">5.4. Programming Languages</a>
-<ul>
-<li><a href="#org4c322af">5.4.1. C++</a></li>
-<li><a href="#org1110114">5.4.2. Elisp</a></li>
-<li><a href="#org353ca53">5.4.3. Javascript</a></li>
-<li><a href="#org72ffebb">5.4.4. Plantuml</a></li>
-<li><a href="#org17c6411">5.4.5. Python</a></li>
-<li><a href="#org00e6e4b">5.4.6. Rust</a></li>
-<li><a href="#org7a794ef">5.4.7. Emacs Speaks Statistics (ESS)</a></li>
-<li><a href="#org038a23b">5.4.8. Utilities</a></li>
-<li><a href="#org642acbc">5.4.9. Web Mode</a></li>
-</ul>
-</li>
-<li><a href="#org85cee69">5.5. Shells</a>
-<ul>
-<li><a href="#org44eb2f1">5.5.1. Ansi Term</a></li>
-<li><a href="#orgaa67ed1">5.5.2. Eshell</a></li>
-<li><a href="#org95a22c0">5.5.3. Fish Shell</a></li>
-</ul>
-</li>
-<li><a href="#org3e8c570">5.6. Visual</a>
-<ul>
-<li><a href="#orgafbb351">5.6.1. Nerd Icons</a></li>
+<li><a href="#orga15ac7f">4.7.1. Bookmarks</a></li>
+<li><a href="#orgf6943ce">4.7.2. Project</a></li>
+<li><a href="#org3c8171c">4.7.3. Breadcrumb</a></li>
 </ul>
 </li>
 </ul>
 </li>
-<li><a href="#org6b77ebe">6. Style</a>
+<li><a href="#org73dfc09">5. Major Modes</a>
 <ul>
-<li><a href="#org257982a">6.1. Frame Changes</a></li>
-<li><a href="#org2525ead">6.2. Window Changes</a>
+<li><a href="#orge6492eb">5.1. File Management</a>
 <ul>
-<li><a href="#org73dfc09">6.2.1. Window Splitting</a></li>
+<li><a href="#org061fabc">5.1.1. Dired</a></li>
 </ul>
 </li>
-<li><a href="#orga4f7f59">6.3. Faces</a>
+<li><a href="#orgd604e9a">5.2. Documents</a>
 <ul>
-<li><a href="#org31d05bf">6.3.1. Default Fonts</a></li>
-<li><a href="#orgcffaa4e">6.3.2. Unicode&#xa0;&#xa0;&#xa0;<span class="tag"><span class="PENDING">PENDING</span></span></a></li>
-<li><a href="#orgac12847">6.3.3. Trying out fonts on Windows</a></li>
-<li><a href="#orgb68b394">6.3.4. Dynamic Font sizes</a></li>
-<li><a href="#org8ac718a">6.3.5. Mode Line Style</a></li>
-<li><a href="#orga836227">6.3.6. Missing Glyphs</a></li>
-<li><a href="#org5a28188">6.3.7. Cursor width</a></li>
-<li><a href="#org674ae05">6.3.8. Org Font changes</a></li>
+<li><a href="#org5b5fe17">5.2.1. AucTeX</a></li>
+<li><a href="#orgfcdabc2">5.2.2. Denote</a></li>
+<li><a href="#org44acc09">5.2.3. HTML</a></li>
+<li><a href="#org981c191">5.2.4. Markdown</a></li>
+<li><a href="#org049cd7c">5.2.5. Orgmode</a></li>
+<li><a href="#org84b7ac4">5.2.6. PDF Tools</a></li>
+<li><a href="#org1f49030">5.2.7. Polymode&#xa0;&#xa0;&#xa0;<span class="tag"><span class="PENDING">PENDING</span></span></a></li>
+<li><a href="#org935ec9f">5.2.8. Typst&#xa0;&#xa0;&#xa0;<span class="tag"><span class="PENDING">PENDING</span></span></a></li>
 </ul>
 </li>
-<li><a href="#orgd1f7e75">6.4. Themes</a>
+<li><a href="#org4c322af">5.3. Miscellaneous</a>
 <ul>
-<li><a href="#org9b42efa">6.4.1. Extra Themes</a></li>
+<li><a href="#orgf1e86c7">5.3.1. Calc</a></li>
+<li><a href="#orgb1e7d46">5.3.2. Dashboard</a></li>
 </ul>
 </li>
-<li><a href="#org6d5213f">6.5. Doom Modeline</a></li>
-<li><a href="#orgd604e9a">6.6. Awesome Tray</a></li>
-<li><a href="#orgaed2590">6.7. Prettify Symbols</a></li>
-<li><a href="#orga2cc725">6.8. Color</a>
+<li><a href="#org3ad54cf">5.4. Programming Languages</a>
 <ul>
-<li><a href="#org8bc34ba">6.8.1. Rainbow Mode</a></li>
-<li><a href="#orgba92c8c">6.8.2. KureColor</a></li>
+<li><a href="#org353ca53">5.4.1. C++</a></li>
+<li><a href="#org72ffebb">5.4.2. Elisp</a></li>
+<li><a href="#org4a5aef7">5.4.3. Javascript</a></li>
+<li><a href="#org37c0cf1">5.4.4. Plantuml</a></li>
+<li><a href="#org7a794ef">5.4.5. Python</a></li>
+<li><a href="#orgda06ba3">5.4.6. Rust</a></li>
+<li><a href="#org998704a">5.4.7. Emacs Speaks Statistics (ESS)</a></li>
+<li><a href="#org452d03f">5.4.8. Utilities</a></li>
+<li><a href="#org44eb2f1">5.4.9. Web Mode</a></li>
+</ul>
+</li>
+<li><a href="#orgbe2e0c4">5.5. Shells</a>
+<ul>
+<li><a href="#org7735d91">5.5.1. Ansi Term</a></li>
+<li><a href="#org85cee69">5.5.2. Eshell</a></li>
+<li><a href="#org6b77ebe">5.5.3. Fish Shell</a></li>
+</ul>
+</li>
+<li><a href="#org257982a">5.6. Visual</a>
+<ul>
+<li><a href="#orgbb2be05">5.6.1. Nerd Icons</a></li>
 </ul>
 </li>
 </ul>
 </li>
-<li><a href="#org78df880">7. Postamble</a>
+<li><a href="#org679ebfa">6. Style</a>
 <ul>
-<li><a href="#orgece717a">7.1. Local customizations (post-init)</a></li>
-<li><a href="#orga42f1d3">7.2. Housekeeping</a></li>
+<li><a href="#org2525ead">6.1. Frame Changes</a></li>
+<li><a href="#orgcffaa4e">6.2. Window Changes</a>
+<ul>
+<li><a href="#org31d05bf">6.2.1. Window Splitting</a></li>
+</ul>
+</li>
+<li><a href="#orgd1f7e75">6.3. Faces</a>
+<ul>
+<li><a href="#orgac12847">6.3.1. Default Fonts</a></li>
+<li><a href="#orgb68b394">6.3.2. Unicode&#xa0;&#xa0;&#xa0;<span class="tag"><span class="PENDING">PENDING</span></span></a></li>
+<li><a href="#org8ac718a">6.3.3. Trying out fonts on Windows</a></li>
+<li><a href="#orga836227">6.3.4. Dynamic Font sizes</a></li>
+<li><a href="#org5a28188">6.3.5. Mode Line Style</a></li>
+<li><a href="#org674ae05">6.3.6. Missing Glyphs</a></li>
+<li><a href="#orga4f7f59">6.3.7. Cursor width</a></li>
+<li><a href="#org9b42efa">6.3.8. Org Font changes</a></li>
+</ul>
+</li>
+<li><a href="#org8bc34ba">6.4. Themes</a>
+<ul>
+<li><a href="#org6d5213f">6.4.1. Extra Themes</a></li>
+</ul>
+</li>
+<li><a href="#orgba92c8c">6.5. Doom Modeline</a></li>
+<li><a href="#org856dc83">6.6. Awesome Tray</a></li>
+<li><a href="#org631bfca">6.7. Prettify Symbols</a></li>
+<li><a href="#orga42f1d3">6.8. Color</a>
+<ul>
+<li><a href="#orga2cc725">6.8.1. Rainbow Mode</a></li>
+<li><a href="#orgece717a">6.8.2. KureColor</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a href="#orgc9d02b0">7. Postamble</a>
+<ul>
+<li><a href="#org78df880">7.1. Local customizations (post-init)</a></li>
+<li><a href="#org789eb2e">7.2. Housekeeping</a></li>
 </ul>
 </li>
 </ul>
@@ -1003,8 +1005,8 @@ Evey good initialization must have an end.
 </div>
 </div>
 </div>
-<div id="outline-container-orge0e0487" class="outline-2">
-<h2 id="orge0e0487"><span class="section-number-2">3.</span> Settings</h2>
+<div id="outline-container-org79d85d1" class="outline-2">
+<h2 id="org79d85d1"><span class="section-number-2">3.</span> Settings</h2>
 <div class="outline-text-2" id="text-3">
 <p>
 The sections here contain mostly settings that configure keymaps,
@@ -1012,8 +1014,8 @@ command launchers, built-in features, and other details for
 day-to-day life.
 </p>
 </div>
-<div id="outline-container-org496e461" class="outline-3">
-<h3 id="org496e461"><span class="section-number-3">3.1.</span> Keys</h3>
+<div id="outline-container-orgd9cd98a" class="outline-3">
+<h3 id="orgd9cd98a"><span class="section-number-3">3.1.</span> Keys</h3>
 <div class="outline-text-3" id="text-3-1">
 <p>
 These sections contain settings related to keys and keymaps.
@@ -1184,7 +1186,7 @@ What are these settings?
 
 <tr>
 <td class="org-left"><code class="verbatim">l</code></td>
-<td class="org-left"><span class="tooltip"><code>hl-line-mode</code><span class="tooltiptext">Toggle&nbsp;highlighting&nbsp;of&nbsp;the&nbsp;current&nbsp;line&nbsp;(Hl-Line&nbsp;mode).<br><br>Hl-Line&nbsp;mode&nbsp;is&nbsp;a&nbsp;buffer-local&nbsp;minor&nbsp;mode.&nbsp;&nbsp;If<br>‘hl-line-sticky-flag’&nbsp;is&nbsp;non-nil,&nbsp;Hl-Line&nbsp;mode&nbsp;highlights&nbsp;the<br>line&nbsp;about&nbsp;the&nbsp;buffer’s&nbsp;point&nbsp;in&nbsp;all&nbsp;windows.&nbsp;&nbsp;Caveat:&nbsp;the<br>buffer’s&nbsp;point&nbsp;might&nbsp;be&nbsp;different&nbsp;from&nbsp;the&nbsp;point&nbsp;of&nbsp;a<br>non-selected&nbsp;window.&nbsp;&nbsp;Hl-Line&nbsp;mode&nbsp;uses&nbsp;the&nbsp;function<br>‘hl-line-highlight’&nbsp;on&nbsp;‘post-command-hook’&nbsp;in&nbsp;this&nbsp;case.<br><br>When&nbsp;‘hl-line-sticky-flag’&nbsp;is&nbsp;nil,&nbsp;Hl-Line&nbsp;mode&nbsp;highlights&nbsp;the<br>line&nbsp;about&nbsp;point&nbsp;in&nbsp;the&nbsp;selected&nbsp;window&nbsp;only.<br><br>This&nbsp;is&nbsp;a&nbsp;minor&nbsp;mode.&nbsp;&nbsp;If&nbsp;called&nbsp;interactively,&nbsp;toggle&nbsp;the&nbsp;‘Hl-Line<br>mode’&nbsp;mode.&nbsp;&nbsp;If&nbsp;the&nbsp;prefix&nbsp;argument&nbsp;is&nbsp;positive,&nbsp;enable&nbsp;the&nbsp;mode,&nbsp;and&nbsp;if<br>it&nbsp;is&nbsp;zero&nbsp;or&nbsp;negative,&nbsp;disable&nbsp;the&nbsp;mode.<br><br>If&nbsp;called&nbsp;from&nbsp;Lisp,&nbsp;toggle&nbsp;the&nbsp;mode&nbsp;if&nbsp;ARG&nbsp;is&nbsp;‘toggle’.&nbsp;&nbsp;Enable&nbsp;the<br>mode&nbsp;if&nbsp;ARG&nbsp;is&nbsp;nil,&nbsp;omitted,&nbsp;or&nbsp;is&nbsp;a&nbsp;positive&nbsp;number.&nbsp;&nbsp;Disable&nbsp;the&nbsp;mode<br>if&nbsp;ARG&nbsp;is&nbsp;a&nbsp;negative&nbsp;number.<br><br>To&nbsp;check&nbsp;whether&nbsp;the&nbsp;minor&nbsp;mode&nbsp;is&nbsp;enabled&nbsp;in&nbsp;the&nbsp;current&nbsp;buffer,<br>evaluate&nbsp;the&nbsp;variable&nbsp;‘hl-line-mode’.<br><br>The&nbsp;mode’s&nbsp;hook&nbsp;is&nbsp;called&nbsp;both&nbsp;when&nbsp;the&nbsp;mode&nbsp;is&nbsp;enabled&nbsp;and&nbsp;when&nbsp;it&nbsp;is<br>disabled.<br><br>(fn&nbsp;&optional&nbsp;ARG)</span></span></td>
+<td class="org-left"><span class="tooltip"><code>hl-line-mode</code><span class="tooltiptext">Non-nil&nbsp;if&nbsp;Hl-Line&nbsp;mode&nbsp;is&nbsp;enabled.<br>Use&nbsp;the&nbsp;command&nbsp;‘hl-line-mode’&nbsp;to&nbsp;change&nbsp;this&nbsp;variable.</span></span></td>
 <td class="org-left">Highlight current line</td>
 </tr>
 
@@ -1293,17 +1295,40 @@ Inspiration for the keys comes from <a href="https://www.wisdomandwonder.com/art
 </p>
 </div>
 </div>
+<div id="outline-container-org496e461" class="outline-4">
+<h4 id="org496e461"><span class="section-number-4">3.1.4.</span> F-Keys</h4>
+<div class="outline-text-4" id="text-3-1-4">
+<p>
+Not all systems have F-keys easily avaiable for my use. Let's fix that
+for systems that have hyper keys.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-emacs-lisp language-emacs-lisp"><code>  ;; Make F-keys available
+  (dotimes (i 9)
+  (let ((n (1+ i)))
+    (bind-key (format "H-%d" n)
+              (vector (intern (format "f%d" n)))
+              key-translation-map)))
+
+  (bind-key "H-0" [f10] key-translation-map)
+(bind-key "H--" [f11] key-translation-map)
+(bind-key "H-=" [f12] key-translation-map)
+</code></pre>
 </div>
-<div id="outline-container-org651f861" class="outline-3">
-<h3 id="org651f861"><span class="section-number-3">3.2.</span> Command Launchers</h3>
+</div>
+</div>
+</div>
+<div id="outline-container-org6ee8555" class="outline-3">
+<h3 id="org6ee8555"><span class="section-number-3">3.2.</span> Command Launchers</h3>
 <div class="outline-text-3" id="text-3-2">
 <p>
 This section holds the settings for my two main command launchers:
 hydra and vertico.
 </p>
 </div>
-<div id="outline-container-orgd9cd98a" class="outline-4">
-<h4 id="orgd9cd98a"><span class="section-number-4">3.2.1.</span> Hydra</h4>
+<div id="outline-container-orgb22ef7e" class="outline-4">
+<h4 id="orgb22ef7e"><span class="section-number-4">3.2.1.</span> Hydra</h4>
 <div class="outline-text-4" id="text-3-2-1">
 <p>
 Sometimes it is useful to go into a <i>command mode</i> that lets you quickly
@@ -1318,13 +1343,13 @@ example)
 </p>
 
 <p>
-The setup is in <a href="#orgd9cd98a">Hydra</a> so that I can use it with the previous
+The setup is in <a href="#orgb22ef7e">Hydra</a> so that I can use it with the previous
 keybinding commands.
 </p>
 </div>
 </div>
-<div id="outline-container-org648c2f4" class="outline-4">
-<h4 id="org648c2f4"><span class="section-number-4">3.2.2.</span> Vertico</h4>
+<div id="outline-container-org530237a" class="outline-4">
+<h4 id="org530237a"><span class="section-number-4">3.2.2.</span> Vertico</h4>
 <div class="outline-text-4" id="text-3-2-2">
 <p>
 Or <a href="https://github.com/minad/vertico">VERTical Interactive COmpletion</a>, is my preferred completion
@@ -1338,8 +1363,8 @@ interface.
 </code></pre>
 </div>
 </div>
-<div id="outline-container-orgb22ef7e" class="outline-5">
-<h5 id="orgb22ef7e"><span class="section-number-5">3.2.2.1.</span> Vertico Directory</h5>
+<div id="outline-container-org0c96d26" class="outline-5">
+<h5 id="org0c96d26"><span class="section-number-5">3.2.2.1.</span> Vertico Directory</h5>
 <div class="outline-text-5" id="text-3-2-2-1">
 <p>
 The <a href="https://github.com/minad/vertico/blob/main/extensions/vertico-directory.el">directory</a> extension navigates directories like <code class="verbatim">Ido</code>.
@@ -1362,8 +1387,8 @@ The <a href="https://github.com/minad/vertico/blob/main/extensions/vertico-direc
 </div>
 </div>
 </div>
-<div id="outline-container-org0c96d26" class="outline-5">
-<h5 id="org0c96d26"><span class="section-number-5">3.2.2.2.</span> Embark</h5>
+<div id="outline-container-org8b8830a" class="outline-5">
+<h5 id="org8b8830a"><span class="section-number-5">3.2.2.2.</span> Embark</h5>
 <div class="outline-text-5" id="text-3-2-2-2">
 <p>
 The <a href="https://github.com/oantolin/embark">embark</a> package helps find actions relevant to what is near the
@@ -1396,8 +1421,8 @@ point. With <code class="verbatim">C-.</code>, a menu pops up with actions to ch
 </div>
 </div>
 </div>
-<div id="outline-container-org8b8830a" class="outline-5">
-<h5 id="org8b8830a"><span class="section-number-5">3.2.2.3.</span> Orderless</h5>
+<div id="outline-container-org50a2617" class="outline-5">
+<h5 id="org50a2617"><span class="section-number-5">3.2.2.3.</span> Orderless</h5>
 <div class="outline-text-5" id="text-3-2-2-3">
 <p>
 Easy completion is possible with <a href="https://github.com/oantolin/orderless">Orderless.</a> This completion framework
@@ -1461,8 +1486,8 @@ subsequent matchers. The following table summarizes these elements.
 </table>
 </div>
 </div>
-<div id="outline-container-org50a2617" class="outline-5">
-<h5 id="org50a2617"><span class="section-number-5">3.2.2.4.</span> Consult</h5>
+<div id="outline-container-org3f63f7f" class="outline-5">
+<h5 id="org3f63f7f"><span class="section-number-5">3.2.2.4.</span> Consult</h5>
 <div class="outline-text-5" id="text-3-2-2-4">
 <p>
 Rounding out the completion helpers, <a href="https://github.com/minad/consult">Consult</a> provides specific
@@ -1534,8 +1559,8 @@ available <span class="tooltip"><code>org-agenda-files</code><span class="toolti
 </p>
 </div>
 </div>
-<div id="outline-container-org3f63f7f" class="outline-5">
-<h5 id="org3f63f7f"><span class="section-number-5">3.2.2.5.</span> Marginalia</h5>
+<div id="outline-container-org648c2f4" class="outline-5">
+<h5 id="org648c2f4"><span class="section-number-5">3.2.2.5.</span> Marginalia</h5>
 <div class="outline-text-5" id="text-3-2-2-5">
 <p>
 The great thing about vertical completion is the extra horizontal
@@ -1555,8 +1580,8 @@ relevant extra information about each element on the line.
 </div>
 </div>
 </div>
-<div id="outline-container-org530237a" class="outline-4">
-<h4 id="org530237a"><span class="section-number-4">3.2.3.</span> Casual</h4>
+<div id="outline-container-org651f861" class="outline-4">
+<h4 id="org651f861"><span class="section-number-4">3.2.3.</span> Casual</h4>
 <div class="outline-text-4" id="text-3-2-3">
 <p>
 Less of a proper <i>launcher</i>, the <a href="https://github.com/kickingvegas/casual-suite">casual suite</a> provides transitent,
@@ -1596,15 +1621,15 @@ keyboard-driven menus to help access and remember commands.
 </div>
 </div>
 </div>
-<div id="outline-container-org37a066c" class="outline-3">
-<h3 id="org37a066c"><span class="section-number-3">3.3.</span> Expansion &amp; Completion</h3>
+<div id="outline-container-orga4ab287" class="outline-3">
+<h3 id="orga4ab287"><span class="section-number-3">3.3.</span> Expansion &amp; Completion</h3>
 <div class="outline-text-3" id="text-3-3">
 <p>
 This section defines interations with text expansion systems.
 </p>
 </div>
-<div id="outline-container-org6ee8555" class="outline-4">
-<h4 id="org6ee8555"><span class="section-number-4">3.3.1.</span> Abbrev</h4>
+<div id="outline-container-org8948797" class="outline-4">
+<h4 id="org8948797"><span class="section-number-4">3.3.1.</span> Abbrev</h4>
 <div class="outline-text-4" id="text-3-3-1">
 <p>
 The following block is courtesy of <a href="http://endlessparentheses.com/ispell-and-abbrev-the-perfect-auto-correct.html">Endless Parentheses</a>. For regular
@@ -1639,8 +1664,8 @@ future corrections.
 </div>
 </div>
 </div>
-<div id="outline-container-orgbec9ad4" class="outline-4">
-<h4 id="orgbec9ad4"><span class="section-number-4">3.3.2.</span> Cape</h4>
+<div id="outline-container-org94dc380" class="outline-4">
+<h4 id="org94dc380"><span class="section-number-4">3.3.2.</span> Cape</h4>
 <div class="outline-text-4" id="text-3-3-2">
 <p>
 "Let your completions fly!" &#x2013; <a href="https://github.com/minad/cape">cape.el</a>
@@ -1648,7 +1673,7 @@ future corrections.
 
 <p>
 Cape provies a set of completion backends available right on bound
-keys. It works with <a href="#org8948797">Corfu</a>.
+keys. It works with <a href="#orgbec9ad4">Corfu</a>.
 </p>
 
 <div class="org-src-container">
@@ -1696,8 +1721,8 @@ keys. It works with <a href="#org8948797">Corfu</a>.
 </div>
 </div>
 </div>
-<div id="outline-container-org8948797" class="outline-4">
-<h4 id="org8948797"><span class="section-number-4">3.3.3.</span> Corfu</h4>
+<div id="outline-container-orgbec9ad4" class="outline-4">
+<h4 id="orgbec9ad4"><span class="section-number-4">3.3.3.</span> Corfu</h4>
 <div class="outline-text-4" id="text-3-3-3">
 <p>
 Taking in-buffer completion to the next level, <a href="https://github.com/minad/corfu">Corfu</a> gives familar
@@ -1727,8 +1752,8 @@ of the completion popup.
 </code></pre>
 </div>
 </div>
-<div id="outline-container-org94dc380" class="outline-5">
-<h5 id="org94dc380"><span class="section-number-5">3.3.3.1.</span> Terminal support</h5>
+<div id="outline-container-org38570f5" class="outline-5">
+<h5 id="org38570f5"><span class="section-number-5">3.3.3.1.</span> Terminal support</h5>
 <div class="outline-text-5" id="text-3-3-3-1">
 <p>
 Because Corfu uses child frames, terminal support needs to be
@@ -1747,8 +1772,8 @@ added that leverages overlays for non-graphical frames.
 </div>
 </div>
 </div>
-<div id="outline-container-org38570f5" class="outline-4">
-<h4 id="org38570f5"><span class="section-number-4">3.3.4.</span> Yasnippet&#xa0;&#xa0;&#xa0;<span class="tag"><span class="PENDING">PENDING</span></span></h4>
+<div id="outline-container-org7e0b801" class="outline-4">
+<h4 id="org7e0b801"><span class="section-number-4">3.3.4.</span> Yasnippet&#xa0;&#xa0;&#xa0;<span class="tag"><span class="PENDING">PENDING</span></span></h4>
 <div class="outline-text-4" id="text-3-3-4">
 <p>
 Text expansion makes sense in many programming modes. <a href="https://joaotavora.github.io/yasnippet/index.html">Yasnippet</a> comes
@@ -1779,8 +1804,8 @@ maintain my own.
 </div>
 </div>
 </div>
-<div id="outline-container-org7e0b801" class="outline-4">
-<h4 id="org7e0b801"><span class="section-number-4">3.3.5.</span> Hippie Expand</h4>
+<div id="outline-container-org37a066c" class="outline-4">
+<h4 id="org37a066c"><span class="section-number-4">3.3.5.</span> Hippie Expand</h4>
 <div class="outline-text-4" id="text-3-3-5">
 <p>
 Try to expand the text before point in an intelligent way. Repeat the
@@ -1795,16 +1820,16 @@ keypress to cycle through options.
 </div>
 </div>
 </div>
-<div id="outline-container-org3cb68a9" class="outline-3">
-<h3 id="org3cb68a9"><span class="section-number-3">3.4.</span> Built-in Features</h3>
+<div id="outline-container-org97f457e" class="outline-3">
+<h3 id="org97f457e"><span class="section-number-3">3.4.</span> Built-in Features</h3>
 <div class="outline-text-3" id="text-3-4">
 <p>
 Emacs comes with some nice batteries. This section configures my
 favorites.
 </p>
 </div>
-<div id="outline-container-orga4ab287" class="outline-4">
-<h4 id="orga4ab287"><span class="section-number-4">3.4.1.</span> Backups</h4>
+<div id="outline-container-orgc36236b" class="outline-4">
+<h4 id="orgc36236b"><span class="section-number-4">3.4.1.</span> Backups</h4>
 <div class="outline-text-4" id="text-3-4-1">
 <p>
 Sensible backup settings from <a href="https://www.emacswiki.org/emacs/BackupDirectory">https://www.emacswiki.org/emacs/BackupDirectory</a>
@@ -1839,8 +1864,8 @@ Here's a quick rundown of the settings:
 </dl>
 </div>
 </div>
-<div id="outline-container-orgc36236b" class="outline-4">
-<h4 id="orgc36236b"><span class="section-number-4">3.4.2.</span> Default File encoding</h4>
+<div id="outline-container-org39af42c" class="outline-4">
+<h4 id="org39af42c"><span class="section-number-4">3.4.2.</span> Default File encoding</h4>
 <div class="outline-text-4" id="text-3-4-2">
 <p>
 I like to have the files be <code class="verbatim">utf-8</code> by default. Do let me know if I
@@ -1867,8 +1892,8 @@ windows. That one gets <code class="verbatim">utf-16le</code> to be compatible.
 </div>
 </div>
 </div>
-<div id="outline-container-org39af42c" class="outline-4">
-<h4 id="org39af42c"><span class="section-number-4">3.4.3.</span> Native Compilation</h4>
+<div id="outline-container-org9c54a6f" class="outline-4">
+<h4 id="org9c54a6f"><span class="section-number-4">3.4.3.</span> Native Compilation</h4>
 <div class="outline-text-4" id="text-3-4-3">
 <p>
 Emacs 28.1 introduced <a href="https://www.gnu.org/software/emacs/manual/html_node/elisp/Native-Compilation.html">Native Compilation</a>. When this feature is
@@ -1889,8 +1914,8 @@ ensure that warnings and errors are logged from any async processes.
 </div>
 </div>
 </div>
-<div id="outline-container-org9c54a6f" class="outline-4">
-<h4 id="org9c54a6f"><span class="section-number-4">3.4.4.</span> Server</h4>
+<div id="outline-container-orgb7d0ae3" class="outline-4">
+<h4 id="orgb7d0ae3"><span class="section-number-4">3.4.4.</span> Server</h4>
 <div class="outline-text-4" id="text-3-4-4">
 <p>
 <a href="https://www.gnu.org/software/emacs/manual/html_node/emacs/Emacs-Server.html">Using Emacs as a server</a> is a great way to keep the power responsive.
@@ -1905,8 +1930,8 @@ ensure that warnings and errors are logged from any async processes.
 </div>
 </div>
 </div>
-<div id="outline-container-orgb7d0ae3" class="outline-4">
-<h4 id="orgb7d0ae3"><span class="section-number-4">3.4.5.</span> Sounds</h4>
+<div id="outline-container-orgf4316c4" class="outline-4">
+<h4 id="orgf4316c4"><span class="section-number-4">3.4.5.</span> Sounds</h4>
 <div class="outline-text-4" id="text-3-4-5">
 <p>
 I dislike the bell ringing when I hit <code class="verbatim">C-g</code>. To silence the bell, just
@@ -1920,12 +1945,12 @@ set the <code class="verbatim">ring-bell-function</code> to <code class="verbati
 </div>
 </div>
 </div>
-<div id="outline-container-orgf4316c4" class="outline-4">
-<h4 id="orgf4316c4"><span class="section-number-4">3.4.6.</span> Recentf</h4>
+<div id="outline-container-org288531e" class="outline-4">
+<h4 id="org288531e"><span class="section-number-4">3.4.6.</span> Recentf</h4>
 <div class="outline-text-4" id="text-3-4-6">
 <p>
 I enable emacs remembering recently open files. For my setup, this
-feeds into the candidates for <a href="#org50a2617">Consult</a>.
+feeds into the candidates for <a href="#org3f63f7f">Consult</a>.
 </p>
 
 <div class="org-src-container">
@@ -1935,8 +1960,8 @@ feeds into the candidates for <a href="#org50a2617">Consult</a>.
 </div>
 </div>
 </div>
-<div id="outline-container-org288531e" class="outline-4">
-<h4 id="org288531e"><span class="section-number-4">3.4.7.</span> Timezones</h4>
+<div id="outline-container-orgca4550f" class="outline-4">
+<h4 id="orgca4550f"><span class="section-number-4">3.4.7.</span> Timezones</h4>
 <div class="outline-text-4" id="text-3-4-7">
 <p>
 For <span class="tooltip"><code>world-clock</code><span class="tooltiptext">Display&nbsp;a&nbsp;world&nbsp;clock&nbsp;buffer&nbsp;with&nbsp;times&nbsp;in&nbsp;various&nbsp;time&nbsp;zones.<br>The&nbsp;variable&nbsp;‘world-clock-list’&nbsp;specifies&nbsp;which&nbsp;time&nbsp;zones&nbsp;to&nbsp;use.<br>To&nbsp;turn&nbsp;off&nbsp;the&nbsp;world&nbsp;time&nbsp;display,&nbsp;go&nbsp;to&nbsp;the&nbsp;window&nbsp;and&nbsp;type&nbsp;C-x&nbsp;w&nbsp;q.</span></span>, it's best to define the time zones most relevant
@@ -1954,8 +1979,8 @@ to me. For compatible time zones, check <a href="https://en.wikipedia.org/wiki/L
 </div>
 </div>
 </div>
-<div id="outline-container-orgca4550f" class="outline-4">
-<h4 id="orgca4550f"><span class="section-number-4">3.4.8.</span> Isearch</h4>
+<div id="outline-container-org3cb68a9" class="outline-4">
+<h4 id="org3cb68a9"><span class="section-number-4">3.4.8.</span> Isearch</h4>
 <div class="outline-text-4" id="text-3-4-8">
 <p>
 Folding quotes will allow isearch to find <i>similar</i> characters to
@@ -1970,15 +1995,15 @@ the ones being searched for.
 </div>
 </div>
 </div>
-<div id="outline-container-orge449b50" class="outline-3">
-<h3 id="orge449b50"><span class="section-number-3">3.5.</span> Minibuffer</h3>
+<div id="outline-container-orgdf201f6" class="outline-3">
+<h3 id="orgdf201f6"><span class="section-number-3">3.5.</span> Minibuffer</h3>
 <div class="outline-text-3" id="text-3-5">
 <p>
 This section holds any <code class="verbatim">minibuffer</code> settings.
 </p>
 </div>
-<div id="outline-container-org97f457e" class="outline-4">
-<h4 id="org97f457e"><span class="section-number-4">3.5.1.</span> Minibuffer History</h4>
+<div id="outline-container-orge449b50" class="outline-4">
+<h4 id="orge449b50"><span class="section-number-4">3.5.1.</span> Minibuffer History</h4>
 <div class="outline-text-4" id="text-3-5-1">
 <p>
 Let's get rid of duplicates in the minibuffer history.
@@ -2003,24 +2028,24 @@ This saves the minibuffer histories to preserve across emacs sessions.
 </div>
 </div>
 </div>
-<div id="outline-container-org43f758c" class="outline-3">
-<h3 id="org43f758c"><span class="section-number-3">3.6.</span> Movement</h3>
+<div id="outline-container-org1def633" class="outline-3">
+<h3 id="org1def633"><span class="section-number-3">3.6.</span> Movement</h3>
 <div class="outline-text-3" id="text-3-6">
 <p>
 Getting around takes a little tweaking. This section holds the details
 on how movement is defined for me.
 </p>
 </div>
-<div id="outline-container-org9f6b9d4" class="outline-4">
-<h4 id="org9f6b9d4"><span class="section-number-4">3.6.1.</span> Ace Utilities</h4>
+<div id="outline-container-org4d96662" class="outline-4">
+<h4 id="org4d96662"><span class="section-number-4">3.6.1.</span> Ace Utilities</h4>
 <div class="outline-text-4" id="text-3-6-1">
 <p>
 The Ace (and subsequent Avy) packages aid in jumping the cursor to the
 right place in the buffer.
 </p>
 </div>
-<div id="outline-container-orgdf201f6" class="outline-5">
-<h5 id="orgdf201f6"><span class="section-number-5">3.6.1.1.</span> Ace Flyspell</h5>
+<div id="outline-container-org0037182" class="outline-5">
+<h5 id="org0037182"><span class="section-number-5">3.6.1.1.</span> Ace Flyspell</h5>
 <div class="outline-text-5" id="text-3-6-1-1">
 <p>
 Turn on <a href="https://github.com/cute-jumper/ace-flyspell">ace-flyspell</a> when flyspell is enabled. This mode helps jump
@@ -2051,8 +2076,8 @@ between the errors (misspellings) discovered by flyspell.
 </div>
 </div>
 </div>
-<div id="outline-container-org0037182" class="outline-5">
-<h5 id="org0037182"><span class="section-number-5">3.6.1.2.</span> Ace Isearch</h5>
+<div id="outline-container-org0fa2dbb" class="outline-5">
+<h5 id="org0fa2dbb"><span class="section-number-5">3.6.1.2.</span> Ace Isearch</h5>
 <div class="outline-text-5" id="text-3-6-1-2">
 <p>
 Supercharge <code>isearch</code> to vary its behavior depending on the input. The
@@ -2073,12 +2098,12 @@ methods.
 </div>
 </div>
 </div>
-<div id="outline-container-org049cd7c" class="outline-5">
-<h5 id="org049cd7c"><span class="section-number-5">3.6.1.3.</span> Ace Link</h5>
+<div id="outline-container-org9c1da07" class="outline-5">
+<h5 id="org9c1da07"><span class="section-number-5">3.6.1.3.</span> Ace Link</h5>
 <div class="outline-text-5" id="text-3-6-1-3">
 <p>
 In modes with links, use <code class="verbatim">o</code> to jump to links. Map <code class="verbatim">M-o</code> to do the same in
-<a href="#org0fa2dbb">Orgmode</a>.
+<a href="#org049cd7c">Orgmode</a>.
 </p>
 
 <div class="org-src-container">
@@ -2090,8 +2115,8 @@ In modes with links, use <code class="verbatim">o</code> to jump to links. Map <
 </div>
 </div>
 </div>
-<div id="outline-container-org9c1da07" class="outline-5">
-<h5 id="org9c1da07"><span class="section-number-5">3.6.1.4.</span> Ace Window</h5>
+<div id="outline-container-org5dc7041" class="outline-5">
+<h5 id="org5dc7041"><span class="section-number-5">3.6.1.4.</span> Ace Window</h5>
 <div class="outline-text-5" id="text-3-6-1-4">
 <p>
 Instead of <code class="verbatim">C-x o</code> traversal, <code class="verbatim">ace-window</code> provides numbers for quick
@@ -2148,8 +2173,8 @@ After reading <a href="https://github.com/abo-abo/ace-window/wiki">the wiki</a>,
 </div>
 </div>
 </div>
-<div id="outline-container-org5dc7041" class="outline-5">
-<h5 id="org5dc7041"><span class="section-number-5">3.6.1.5.</span> Avy Goto</h5>
+<div id="outline-container-orgd15c569" class="outline-5">
+<h5 id="orgd15c569"><span class="section-number-5">3.6.1.5.</span> Avy Goto</h5>
 <div class="outline-text-5" id="text-3-6-1-5">
 <p>
 Navigating to the right spot in a buffer can be done in an easy
@@ -2194,8 +2219,8 @@ and use <code class="verbatim">l</code>, <code class="verbatim">c</code> and <co
 </p>
 </div>
 </div>
-<div id="outline-container-orgd15c569" class="outline-5">
-<h5 id="orgd15c569"><span class="section-number-5">3.6.1.6.</span> Avy Zap</h5>
+<div id="outline-container-org9f6b9d4" class="outline-5">
+<h5 id="org9f6b9d4"><span class="section-number-5">3.6.1.6.</span> Avy Zap</h5>
 <div class="outline-text-5" id="text-3-6-1-6">
 <p>
 Zap to char using avy. This is just what is sounds like. You kill
@@ -2213,8 +2238,8 @@ everything from point to the selected character.
 </div>
 </div>
 </div>
-<div id="outline-container-org4d96662" class="outline-4">
-<h4 id="org4d96662"><span class="section-number-4">3.6.2.</span> Errors</h4>
+<div id="outline-container-org4a63c07" class="outline-4">
+<h4 id="org4a63c07"><span class="section-number-4">3.6.2.</span> Errors</h4>
 <div class="outline-text-4" id="text-3-6-2">
 <p>
 When navigating errors (output from <code>M-x compile</code> for example), this
@@ -2234,8 +2259,8 @@ current error or match.
 </div>
 </div>
 </div>
-<div id="outline-container-org4a63c07" class="outline-4">
-<h4 id="org4a63c07"><span class="section-number-4">3.6.3.</span> Read-only helpers</h4>
+<div id="outline-container-orgd49c6e7" class="outline-4">
+<h4 id="orgd49c6e7"><span class="section-number-4">3.6.3.</span> Read-only helpers</h4>
 <div class="outline-text-4" id="text-3-6-3">
 <p>
 For read-only files, look at them in <span class="tooltip"><code>view-mode</code><span class="tooltiptext">Non-nil&nbsp;if&nbsp;View&nbsp;mode&nbsp;is&nbsp;enabled.<br>Use&nbsp;the&nbsp;command&nbsp;‘view-mode’&nbsp;to&nbsp;change&nbsp;this&nbsp;variable.</span></span> which will enable
@@ -2269,8 +2294,8 @@ not remove it.
 </div>
 </div>
 </div>
-<div id="outline-container-orgd49c6e7" class="outline-4">
-<h4 id="orgd49c6e7"><span class="section-number-4">3.6.4.</span> Scroll Screen Position</h4>
+<div id="outline-container-org43f758c" class="outline-4">
+<h4 id="org43f758c"><span class="section-number-4">3.6.4.</span> Scroll Screen Position</h4>
 <div class="outline-text-4" id="text-3-6-4">
 <p>
 This is one of those cool finds for a problem I mostly knew that I
@@ -2290,16 +2315,16 @@ Thanks to <a href="http://irreal.org/blog/?p=3963">http://irreal.org/blog/?p=396
 </div>
 </div>
 </div>
-<div id="outline-container-org5b32323" class="outline-3">
-<h3 id="org5b32323"><span class="section-number-3">3.7.</span> Custom Helpers</h3>
+<div id="outline-container-org60e9411" class="outline-3">
+<h3 id="org60e9411"><span class="section-number-3">3.7.</span> Custom Helpers</h3>
 <div class="outline-text-3" id="text-3-7">
 <p>
 This is a collection of code specific to how I use emacs. Some are
 from different websites or other Emacs users.
 </p>
 </div>
-<div id="outline-container-org1def633" class="outline-4">
-<h4 id="org1def633"><span class="section-number-4">3.7.1.</span> Auto-display agenda</h4>
+<div id="outline-container-org2ed5839" class="outline-4">
+<h4 id="org2ed5839"><span class="section-number-4">3.7.1.</span> Auto-display agenda</h4>
 <div class="outline-text-4" id="text-3-7-1">
 <p>
 <a href="http://lists.gnu.org/archive/html/emacs-orgmode/2010-03/msg00367.html">John Weigley shows a way</a> to display the agenda after some period of
@@ -2337,8 +2362,8 @@ inactivity.
 </div>
 </div>
 </div>
-<div id="outline-container-org2ed5839" class="outline-4">
-<h4 id="org2ed5839"><span class="section-number-4">3.7.2.</span> Auto-indent when pasting</h4>
+<div id="outline-container-org06d8357" class="outline-4">
+<h4 id="org06d8357"><span class="section-number-4">3.7.2.</span> Auto-indent when pasting</h4>
 <div class="outline-text-4" id="text-3-7-2">
 <p>
 Automatically indent pasted blocks of text.
@@ -2354,8 +2379,8 @@ Automatically indent pasted blocks of text.
 </div>
 </div>
 </div>
-<div id="outline-container-org06d8357" class="outline-4">
-<h4 id="org06d8357"><span class="section-number-4">3.7.3.</span> Better window splitting functions</h4>
+<div id="outline-container-orgef04619" class="outline-4">
+<h4 id="orgef04619"><span class="section-number-4">3.7.3.</span> Better window splitting functions</h4>
 <div class="outline-text-4" id="text-3-7-3">
 <p>
 <a href="http://www.reddit.com/r/emacs/comments/25v0eo/you_emacs_tips_and_tricks/chldury">http://www.reddit.com/r/emacs/comments/25v0eo/you_emacs_tips_and_tricks/chldury</a>
@@ -2390,8 +2415,8 @@ want when splitting strings.
 </div>
 </div>
 </div>
-<div id="outline-container-orgef04619" class="outline-4">
-<h4 id="orgef04619"><span class="section-number-4">3.7.4.</span> Hide mode line</h4>
+<div id="outline-container-org908c1c6" class="outline-4">
+<h4 id="org908c1c6"><span class="section-number-4">3.7.4.</span> Hide mode line</h4>
 <div class="outline-text-4" id="text-3-7-4">
 <p>
 This is a fun one I picked from a now defunct website. This block
@@ -2429,8 +2454,8 @@ of code hides the mode-line for the current buffer (window).
 </div>
 </div>
 </div>
-<div id="outline-container-org908c1c6" class="outline-4">
-<h4 id="org908c1c6"><span class="section-number-4">3.7.5.</span> Open/Edit This file</h4>
+<div id="outline-container-orgac43560" class="outline-4">
+<h4 id="orgac43560"><span class="section-number-4">3.7.5.</span> Open/Edit This file</h4>
 <div class="outline-text-4" id="text-3-7-5">
 <p>
 When I hit <code>&lt;F5&gt;</code>, open this file for editing. That way, any
@@ -2449,8 +2474,8 @@ is just a button-push away.
 </div>
 </div>
 </div>
-<div id="outline-container-orgac43560" class="outline-4">
-<h4 id="orgac43560"><span class="section-number-4">3.7.6.</span> Org-column resizing</h4>
+<div id="outline-container-org4fa171c" class="outline-4">
+<h4 id="org4fa171c"><span class="section-number-4">3.7.6.</span> Org-column resizing</h4>
 <div class="outline-text-4" id="text-3-7-6">
 <p>
 In order to resize the face when `org-column` mode is on, some advice
@@ -2476,8 +2501,8 @@ wins.
 </div>
 </div>
 </div>
-<div id="outline-container-org4fa171c" class="outline-4">
-<h4 id="org4fa171c"><span class="section-number-4">3.7.7.</span> Prettify macro</h4>
+<div id="outline-container-orgf77f551" class="outline-4">
+<h4 id="orgf77f551"><span class="section-number-4">3.7.7.</span> Prettify macro</h4>
 <div class="outline-text-4" id="text-3-7-7">
 <p>
 There is a little bit of boilerplate to get the right set or
@@ -2597,8 +2622,8 @@ attention.
 </div>
 </div>
 </div>
-<div id="outline-container-orgf77f551" class="outline-4">
-<h4 id="orgf77f551"><span class="section-number-4">3.7.9.</span> Transparency</h4>
+<div id="outline-container-org13b1d79" class="outline-4">
+<h4 id="org13b1d79"><span class="section-number-4">3.7.9.</span> Transparency</h4>
 <div class="outline-text-4" id="text-3-7-9">
 <p>
 Using the <code class="verbatim">ring</code> package, these commands will cycles through
@@ -2649,8 +2674,8 @@ and unfocused opacity settings in terms of percentage.
 </div>
 </div>
 </div>
-<div id="outline-container-org13b1d79" class="outline-4">
-<h4 id="org13b1d79"><span class="section-number-4">3.7.10.</span> Weekly Score Goal in Org-Agenda</h4>
+<div id="outline-container-org8258019" class="outline-4">
+<h4 id="org8258019"><span class="section-number-4">3.7.10.</span> Weekly Score Goal in Org-Agenda</h4>
 <div class="outline-text-4" id="text-3-7-10">
 <p>
 I use a scoring system to keep track of my overall progress.  This
@@ -2709,8 +2734,8 @@ error type formatting under.
 </div>
 </div>
 </div>
-<div id="outline-container-org8258019" class="outline-4">
-<h4 id="org8258019"><span class="section-number-4">3.7.11.</span> Weekly Time Reporting</h4>
+<div id="outline-container-org491c8cd" class="outline-4">
+<h4 id="org491c8cd"><span class="section-number-4">3.7.11.</span> Weekly Time Reporting</h4>
 <div class="outline-text-4" id="text-3-7-11">
 <p>
 This is a function to create an entry like a datetree, but using
@@ -2781,8 +2806,8 @@ years and workweeks instead.
 </div>
 </div>
 </div>
-<div id="outline-container-org491c8cd" class="outline-4">
-<h4 id="org491c8cd"><span class="section-number-4">3.7.12.</span> Workweeks</h4>
+<div id="outline-container-org5b32323" class="outline-4">
+<h4 id="org5b32323"><span class="section-number-4">3.7.12.</span> Workweeks</h4>
 <div class="outline-text-4" id="text-3-7-12">
 <p>
 This is vestigal content from my Intel days and this generates
@@ -2830,16 +2855,16 @@ their idea of a work week number.
 </div>
 </div>
 </div>
-<div id="outline-container-orgf2b533c" class="outline-3">
-<h3 id="orgf2b533c"><span class="section-number-3">3.8.</span> Editing</h3>
+<div id="outline-container-orgf4d1ff3" class="outline-3">
+<h3 id="orgf4d1ff3"><span class="section-number-3">3.8.</span> Editing</h3>
 <div class="outline-text-3" id="text-3-8">
 <p>
 Similar to movement, editing happens <i>every day</i>, so I use a few
 customizations to make it nice.
 </p>
 </div>
-<div id="outline-container-org60e9411" class="outline-4">
-<h4 id="org60e9411"><span class="section-number-4">3.8.1.</span> Ediff Window Setup</h4>
+<div id="outline-container-orgac01944" class="outline-4">
+<h4 id="orgac01944"><span class="section-number-4">3.8.1.</span> Ediff Window Setup</h4>
 <div class="outline-text-4" id="text-3-8-1">
 <p>
 I really dislike the multi-frame mode of <code class="verbatim">ediff</code>.  It is confusing to
@@ -2860,8 +2885,8 @@ frame.
 </p>
 </div>
 </div>
-<div id="outline-container-orgac01944" class="outline-4">
-<h4 id="orgac01944"><span class="section-number-4">3.8.2.</span> Multiple Cursors</h4>
+<div id="outline-container-org9e9c835" class="outline-4">
+<h4 id="org9e9c835"><span class="section-number-4">3.8.2.</span> Multiple Cursors</h4>
 <div class="outline-text-4" id="text-3-8-2">
 <p>
 This interface is a mix of an example on the <a href="https://github.com/abo-abo/hydra/wiki/multiple-cursors">hydra wiki</a> and my own
@@ -2907,8 +2932,8 @@ in strange ways.
 </div>
 </div>
 </div>
-<div id="outline-container-org9e9c835" class="outline-4">
-<h4 id="org9e9c835"><span class="section-number-4">3.8.3.</span> Regexp-Builder</h4>
+<div id="outline-container-org53652d1" class="outline-4">
+<h4 id="org53652d1"><span class="section-number-4">3.8.3.</span> Regexp-Builder</h4>
 <div class="outline-text-4" id="text-3-8-3">
 <p>
 Emacs regular expressions are not the easiest to use out of the
@@ -2976,8 +3001,8 @@ about the weird backslashing.
 </p>
 </div>
 </div>
-<div id="outline-container-org53652d1" class="outline-4">
-<h4 id="org53652d1"><span class="section-number-4">3.8.4.</span> Executable Scripts on save</h4>
+<div id="outline-container-org05f9cc3" class="outline-4">
+<h4 id="org05f9cc3"><span class="section-number-4">3.8.4.</span> Executable Scripts on save</h4>
 <div class="outline-text-4" id="text-3-8-4">
 <p>
 Taken from <a href="http://mbork.pl/2015-01-10_A_few_random_Emacs_tips">http://mbork.pl/2015-01-10_A_few_random_Emacs_tips</a>, this
@@ -2991,8 +3016,8 @@ setting makes a file executable if it's a script.
 </div>
 </div>
 </div>
-<div id="outline-container-org05f9cc3" class="outline-4">
-<h4 id="org05f9cc3"><span class="section-number-4">3.8.5.</span> Auto Reverting</h4>
+<div id="outline-container-orgf2b533c" class="outline-4">
+<h4 id="orgf2b533c"><span class="section-number-4">3.8.5.</span> Auto Reverting</h4>
 <div class="outline-text-4" id="text-3-8-5">
 <p>
 For view-only buffers rendering content, it is useful to have them
@@ -3007,16 +3032,16 @@ For view-only buffers rendering content, it is useful to have them
 </div>
 </div>
 </div>
-<div id="outline-container-orgb2581f5" class="outline-3">
-<h3 id="orgb2581f5"><span class="section-number-3">3.9.</span> Images</h3>
+<div id="outline-container-orge0e0487" class="outline-3">
+<h3 id="orge0e0487"><span class="section-number-3">3.9.</span> Images</h3>
 <div class="outline-text-3" id="text-3-9">
 <p>
 Emacs does a good job with images, so any particular preferences are
 handled in this section.
 </p>
 </div>
-<div id="outline-container-orgf4d1ff3" class="outline-4">
-<h4 id="orgf4d1ff3"><span class="section-number-4">3.9.1.</span> ImageMagick</h4>
+<div id="outline-container-orgb2581f5" class="outline-4">
+<h4 id="orgb2581f5"><span class="section-number-4">3.9.1.</span> ImageMagick</h4>
 <div class="outline-text-4" id="text-3-9-1">
 <p>
 Register image file types handled by ImageMagick. Note that Emacs
@@ -3033,23 +3058,23 @@ needs ImageMagick support for this to do anything.
 </div>
 </div>
 </div>
-<div id="outline-container-org3c8171c" class="outline-2">
-<h2 id="org3c8171c"><span class="section-number-2">4.</span> Minor Modes</h2>
+<div id="outline-container-org4c88a01" class="outline-2">
+<h2 id="org4c88a01"><span class="section-number-2">4.</span> Minor Modes</h2>
 <div class="outline-text-2" id="text-4">
 <p>
 This section holds the minor modes can used across situations and
 modes to enhance the editing experience overall.
 </p>
 </div>
-<div id="outline-container-org1d483d0" class="outline-3">
-<h3 id="org1d483d0"><span class="section-number-3">4.1.</span> Reference</h3>
+<div id="outline-container-orgbea751c" class="outline-3">
+<h3 id="orgbea751c"><span class="section-number-3">4.1.</span> Reference</h3>
 <div class="outline-text-3" id="text-4-1">
 <p>
 These modes help present reference material.
 </p>
 </div>
-<div id="outline-container-org79d85d1" class="outline-4">
-<h4 id="org79d85d1"><span class="section-number-4">4.1.1.</span> Helpful</h4>
+<div id="outline-container-org86c1bc6" class="outline-4">
+<h4 id="org86c1bc6"><span class="section-number-4">4.1.1.</span> Helpful</h4>
 <div class="outline-text-4" id="text-4-1-1">
 <p>
 Using <a href="https://github.com/Wilfred/helpful">Helpful</a> enables a better help buffer by providing a more
@@ -3070,8 +3095,8 @@ organized screen with contextual information and linked references.
 </div>
 </div>
 </div>
-<div id="outline-container-org86c1bc6" class="outline-4">
-<h4 id="org86c1bc6"><span class="section-number-4">4.1.2.</span> Which Key</h4>
+<div id="outline-container-orge57af97" class="outline-4">
+<h4 id="orge57af97"><span class="section-number-4">4.1.2.</span> Which Key</h4>
 <div class="outline-text-4" id="text-4-1-2">
 <p>
 This <a href="https://github.com/justbur/emacs-which-key">helpful little package</a> makes it easy to remember emacs prefixed
@@ -3099,8 +3124,8 @@ to a bottom window if there is not enough room.
 </div>
 </div>
 </div>
-<div id="outline-container-orge57af97" class="outline-4">
-<h4 id="orge57af97"><span class="section-number-4">4.1.3.</span> Dictionary</h4>
+<div id="outline-container-orgc8c7c33" class="outline-4">
+<h4 id="orgc8c7c33"><span class="section-number-4">4.1.3.</span> Dictionary</h4>
 <div class="outline-text-4" id="text-4-1-3">
 <p>
 To use the online dictionary at <a href="https://dict.org">dict.org</a>, set <code class="verbatim">dictionary-server</code>
@@ -3122,8 +3147,8 @@ has <a href="https://www.websters1913.com/">Webster's 1913</a> dictionary.
 </div>
 </div>
 </div>
-<div id="outline-container-orgc8c7c33" class="outline-4">
-<h4 id="orgc8c7c33"><span class="section-number-4">4.1.4.</span> OSX Dictionary</h4>
+<div id="outline-container-org1d483d0" class="outline-4">
+<h4 id="org1d483d0"><span class="section-number-4">4.1.4.</span> OSX Dictionary</h4>
 <div class="outline-text-4" id="text-4-1-4">
 <p>
 Search <code>Dictionary.app</code> from the comfort of an Emacs buffer.
@@ -3140,16 +3165,16 @@ Search <code>Dictionary.app</code> from the comfort of an Emacs buffer.
 </div>
 </div>
 </div>
-<div id="outline-container-orgd2ce4f6" class="outline-3">
-<h3 id="orgd2ce4f6"><span class="section-number-3">4.2.</span> Editing</h3>
+<div id="outline-container-orgb7be17e" class="outline-3">
+<h3 id="orgb7be17e"><span class="section-number-3">4.2.</span> Editing</h3>
 <div class="outline-text-3" id="text-4-2">
 <p>
 This section covers minor modes that personalize and improve the
 editing experience.
 </p>
 </div>
-<div id="outline-container-orgbea751c" class="outline-4">
-<h4 id="orgbea751c"><span class="section-number-4">4.2.1.</span> Adaptive Fill&#xa0;&#xa0;&#xa0;<span class="tag"><span class="PENDING">PENDING</span></span></h4>
+<div id="outline-container-org17cae38" class="outline-4">
+<h4 id="org17cae38"><span class="section-number-4">4.2.1.</span> Adaptive Fill&#xa0;&#xa0;&#xa0;<span class="tag"><span class="PENDING">PENDING</span></span></h4>
 <div class="outline-text-4" id="text-4-2-1">
 <p>
 Update: Turning this off for now to see if I really use it for just
@@ -3175,8 +3200,8 @@ filling.
 </div>
 </div>
 </div>
-<div id="outline-container-org17cae38" class="outline-4">
-<h4 id="org17cae38"><span class="section-number-4">4.2.2.</span> Focus Mode</h4>
+<div id="outline-container-org8bbe013" class="outline-4">
+<h4 id="org8bbe013"><span class="section-number-4">4.2.2.</span> Focus Mode</h4>
 <div class="outline-text-4" id="text-4-2-2">
 <p>
 Dim everything except for the thing-at-point. Improves focus when
@@ -3193,8 +3218,8 @@ reading code and text.
 </div>
 </div>
 </div>
-<div id="outline-container-org31501e3" class="outline-4">
-<h4 id="org31501e3"><span class="section-number-4">4.2.3.</span> Common User Access mode</h4>
+<div id="outline-container-org976864b" class="outline-4">
+<h4 id="org976864b"><span class="section-number-4">4.2.3.</span> Common User Access mode</h4>
 <div class="outline-text-4" id="text-4-2-3">
 <p>
 <a href="https://www.gnu.org/software/emacs/manual/html_node/emacs/CUA-Bindings.html">CUA</a> has a primary feature of enabling cut, copy, paste and undo
@@ -3216,11 +3241,11 @@ enable it.
 </div>
 
 <p>
-There are two main binding types: <a href="#org8bbe013">4.2.3.0.1</a> and <a href="#org72340b8">4.2.3.0.2</a>.
+There are two main binding types: <a href="#org72340b8">4.2.3.0.1</a> and <a href="#org31501e3">4.2.3.0.2</a>.
 </p>
 </div>
-<div id="outline-container-org8bbe013" class="outline-6">
-<h6 id="org8bbe013"><span class="section-number-6">4.2.3.0.1.</span> CUA Rectangles</h6>
+<div id="outline-container-org72340b8" class="outline-6">
+<h6 id="org72340b8"><span class="section-number-6">4.2.3.0.1.</span> CUA Rectangles</h6>
 <div class="outline-text-6" id="text-4-2-3-0-1">
 <p>
 These take place with an active rectangle. To start/cancel a rectangle
@@ -3377,8 +3402,8 @@ use <code class="verbatim">C-RET</code>.
 </table>
 </div>
 </div>
-<div id="outline-container-org72340b8" class="outline-6">
-<h6 id="org72340b8"><span class="section-number-6">4.2.3.0.2.</span> CUA Global Mark</h6>
+<div id="outline-container-org31501e3" class="outline-6">
+<h6 id="org31501e3"><span class="section-number-6">4.2.3.0.2.</span> CUA Global Mark</h6>
 <div class="outline-text-6" id="text-4-2-3-0-2">
 <p>
 The global mark feature enables a target the receives any
@@ -3456,8 +3481,8 @@ typed/copied/killed text from any buffer (even the current one).
 </div>
 </div>
 </div>
-<div id="outline-container-org976864b" class="outline-4">
-<h4 id="org976864b"><span class="section-number-4">4.2.4.</span> Easy Kill</h4>
+<div id="outline-container-org0a55420" class="outline-4">
+<h4 id="org0a55420"><span class="section-number-4">4.2.4.</span> Easy Kill</h4>
 <div class="outline-text-4" id="text-4-2-4">
 <p>
 While looking for a way to store the filename in the clipboard, I ran
@@ -3597,8 +3622,8 @@ There are also modifiers to specifiy handling of the saved text.
 </table>
 </div>
 </div>
-<div id="outline-container-org0a55420" class="outline-4">
-<h4 id="org0a55420"><span class="section-number-4">4.2.5.</span> Vundo</h4>
+<div id="outline-container-org7648beb" class="outline-4">
+<h4 id="org7648beb"><span class="section-number-4">4.2.5.</span> Vundo</h4>
 <div class="outline-text-4" id="text-4-2-5">
 <p>
 I like to have undo navigation. <a href="https://github.com/casouri/vundo">Vundo</a> gives a nice mini interface
@@ -3701,8 +3726,8 @@ When in the undo mode, some keys help with navigation.
 </table>
 </div>
 </div>
-<div id="outline-container-org7648beb" class="outline-4">
-<h4 id="org7648beb"><span class="section-number-4">4.2.6.</span> Expand Region</h4>
+<div id="outline-container-org5bfa658" class="outline-4">
+<h4 id="org5bfa658"><span class="section-number-4">4.2.6.</span> Expand Region</h4>
 <div class="outline-text-4" id="text-4-2-6">
 <p>
 Easily one of my favorite packages, this is a nice way to expand
@@ -3722,8 +3747,8 @@ This package moved from the orignal <code class="verbatim">expand-region</code> 
 </div>
 </div>
 </div>
-<div id="outline-container-org5bfa658" class="outline-4">
-<h4 id="org5bfa658"><span class="section-number-4">4.2.7.</span> Citar (Bibtex completions)</h4>
+<div id="outline-container-orgd237ecc" class="outline-4">
+<h4 id="orgd237ecc"><span class="section-number-4">4.2.7.</span> Citar (Bibtex completions)</h4>
 <div class="outline-text-4" id="text-4-2-7">
 <p>
 For getting completions from bibliographic data, <a href="https://github.com/emacs-citar/citar">Citar</a> links things
@@ -3757,8 +3782,8 @@ together.
 </div>
 </div>
 </div>
-<div id="outline-container-orgd237ecc" class="outline-4">
-<h4 id="orgd237ecc"><span class="section-number-4">4.2.8.</span> Writeroom</h4>
+<div id="outline-container-org6efda25" class="outline-4">
+<h4 id="org6efda25"><span class="section-number-4">4.2.8.</span> Writeroom</h4>
 <div class="outline-text-4" id="text-4-2-8">
 <p>
 Allow the ability to dive into writing without extra
@@ -3777,15 +3802,15 @@ provides focus on the writing at hand.
 </div>
 </div>
 </div>
-<div id="outline-container-org964b83c" class="outline-4">
-<h4 id="org964b83c"><span class="section-number-4">4.2.9.</span> Whitespace</h4>
+<div id="outline-container-org70a3ad1" class="outline-4">
+<h4 id="org70a3ad1"><span class="section-number-4">4.2.9.</span> Whitespace</h4>
 <div class="outline-text-4" id="text-4-2-9">
 <p>
 Two packages help manage whitespace in files.
 </p>
 </div>
-<div id="outline-container-org6efda25" class="outline-5">
-<h5 id="org6efda25"><span class="section-number-5">4.2.9.1.</span> Viewing</h5>
+<div id="outline-container-org4c5d452" class="outline-5">
+<h5 id="org4c5d452"><span class="section-number-5">4.2.9.1.</span> Viewing</h5>
 <div class="outline-text-5" id="text-4-2-9-1">
 <p>
 This mode (used in the keymap above) toggles a mode that shows the
@@ -3803,8 +3828,8 @@ different whitespace in a buffer.
 </div>
 </div>
 </div>
-<div id="outline-container-org4c5d452" class="outline-5">
-<h5 id="org4c5d452"><span class="section-number-5">4.2.9.2.</span> Deletion</h5>
+<div id="outline-container-org964b83c" class="outline-5">
+<h5 id="org964b83c"><span class="section-number-5">4.2.9.2.</span> Deletion</h5>
 <div class="outline-text-5" id="text-4-2-9-2">
 <p>
 By default, <code>M-\</code> performs <code class="verbatim">delete-horizontal-space</code> and will consume all
@@ -3824,8 +3849,8 @@ I'd like it to be smart and leave one or no spaces if possible. The
 </div>
 </div>
 </div>
-<div id="outline-container-org70a3ad1" class="outline-4">
-<h4 id="org70a3ad1"><span class="section-number-4">4.2.10.</span> Movement - scrolling</h4>
+<div id="outline-container-org81c074c" class="outline-4">
+<h4 id="org81c074c"><span class="section-number-4">4.2.10.</span> Movement - scrolling</h4>
 <div class="outline-text-4" id="text-4-2-10">
 <p>
 In addition to moving the cursor, it is also interesting to scroll the
@@ -3852,8 +3877,8 @@ screen (without moving the cursor with respect to the frame).
 </div>
 </div>
 </div>
-<div id="outline-container-org81c074c" class="outline-4">
-<h4 id="org81c074c"><span class="section-number-4">4.2.11.</span> Align Regexp</h4>
+<div id="outline-container-org52569d6" class="outline-4">
+<h4 id="org52569d6"><span class="section-number-4">4.2.11.</span> Align Regexp</h4>
 <div class="outline-text-4" id="text-4-2-11">
 <p>
 When selecting a region, a quick trip to <span class="tooltip"><code>align-regexp</code><span class="tooltiptext">Align&nbsp;the&nbsp;current&nbsp;region&nbsp;using&nbsp;an&nbsp;ad-hoc&nbsp;rule&nbsp;read&nbsp;from&nbsp;the&nbsp;minibuffer.<br>BEG&nbsp;and&nbsp;END&nbsp;mark&nbsp;the&nbsp;limits&nbsp;of&nbsp;the&nbsp;region.&nbsp;&nbsp;Interactively,&nbsp;this&nbsp;function<br>prompts&nbsp;for&nbsp;the&nbsp;regular&nbsp;expression&nbsp;REGEXP&nbsp;to&nbsp;align&nbsp;with.<br><br>Interactively,&nbsp;if&nbsp;you&nbsp;specify&nbsp;a&nbsp;prefix&nbsp;argument,&nbsp;the&nbsp;function<br>will&nbsp;guide&nbsp;you&nbsp;through&nbsp;entering&nbsp;the&nbsp;full&nbsp;regular&nbsp;expression,&nbsp;and<br>then&nbsp;prompts&nbsp;for&nbsp;which&nbsp;subexpression&nbsp;parenthesis&nbsp;GROUP&nbsp;(default<br>1)&nbsp;within&nbsp;REGEXP&nbsp;to&nbsp;modify,&nbsp;the&nbsp;amount&nbsp;of&nbsp;SPACING&nbsp;(default<br>‘align-default-spacing’)&nbsp;to&nbsp;use,&nbsp;and&nbsp;whether&nbsp;or&nbsp;not&nbsp;to&nbsp;REPEAT&nbsp;the<br>rule&nbsp;throughout&nbsp;the&nbsp;line.<br><br>See&nbsp;‘align-rules-list’&nbsp;for&nbsp;more&nbsp;information&nbsp;about&nbsp;these&nbsp;options.<br><br>For&nbsp;example,&nbsp;let’s&nbsp;say&nbsp;you&nbsp;had&nbsp;a&nbsp;list&nbsp;of&nbsp;phone&nbsp;numbers,&nbsp;and&nbsp;wanted&nbsp;to<br>align&nbsp;them&nbsp;so&nbsp;that&nbsp;the&nbsp;opening&nbsp;parentheses&nbsp;would&nbsp;line&nbsp;up:<br><br>&nbsp;&nbsp;&nbsp;&nbsp;Fred&nbsp;(123)&nbsp;456-7890<br>&nbsp;&nbsp;&nbsp;&nbsp;Alice&nbsp;(123)&nbsp;456-7890<br>&nbsp;&nbsp;&nbsp;&nbsp;Mary-Anne&nbsp;(123)&nbsp;456-7890<br>&nbsp;&nbsp;&nbsp;&nbsp;Joe&nbsp;(123)&nbsp;456-7890<br><br>There&nbsp;is&nbsp;no&nbsp;predefined&nbsp;rule&nbsp;to&nbsp;handle&nbsp;this,&nbsp;but&nbsp;interactively,<br>all&nbsp;you&nbsp;would&nbsp;have&nbsp;to&nbsp;do&nbsp;is&nbsp;to&nbsp;mark&nbsp;the&nbsp;region,&nbsp;call&nbsp;‘align-regexp’<br>and&nbsp;enter&nbsp;"(".<br><br>REGEXP&nbsp;must&nbsp;contain&nbsp;at&nbsp;least&nbsp;one&nbsp;parenthesized&nbsp;subexpression,<br>typically&nbsp;whitespace&nbsp;of&nbsp;the&nbsp;form&nbsp;"\\(\\s-*\\)",&nbsp;but&nbsp;in<br>interactive&nbsp;use,&nbsp;this&nbsp;is&nbsp;automatically&nbsp;added&nbsp;to&nbsp;the&nbsp;start&nbsp;of&nbsp;your<br>regular&nbsp;expression&nbsp;after&nbsp;you&nbsp;enter&nbsp;it.&nbsp;&nbsp;Interactively,&nbsp;you&nbsp;only<br>need&nbsp;to&nbsp;supply&nbsp;the&nbsp;characters&nbsp;to&nbsp;be&nbsp;lined&nbsp;up,&nbsp;and&nbsp;any&nbsp;preceding<br>whitespace&nbsp;is&nbsp;replaced.<br><br>Non-interactively,&nbsp;you&nbsp;must&nbsp;enter&nbsp;the&nbsp;full&nbsp;regular&nbsp;expression,<br>including&nbsp;the&nbsp;subexpression.<br><br>The&nbsp;non-interactive&nbsp;form&nbsp;of&nbsp;the&nbsp;previous&nbsp;example&nbsp;would&nbsp;look&nbsp;something&nbsp;like:<br>&nbsp;&nbsp;(align-regexp&nbsp;(point-min)&nbsp;(point-max)&nbsp;"\\(\\s-*\\)(")<br><br>This&nbsp;function&nbsp;is&nbsp;a&nbsp;nothing&nbsp;more&nbsp;than&nbsp;a&nbsp;small&nbsp;wrapper&nbsp;that&nbsp;helps&nbsp;you<br>construct&nbsp;a&nbsp;rule&nbsp;to&nbsp;pass&nbsp;to&nbsp;‘align-region’,&nbsp;which&nbsp;does&nbsp;the&nbsp;real&nbsp;work.<br><br>(fn&nbsp;BEG&nbsp;END&nbsp;REGEXP&nbsp;&optional&nbsp;GROUP&nbsp;SPACING&nbsp;REPEAT)</span></span> can align all of
@@ -3868,8 +3893,8 @@ that nasty text.
 </div>
 </div>
 </div>
-<div id="outline-container-org52569d6" class="outline-4">
-<h4 id="org52569d6"><span class="section-number-4">4.2.12.</span> Uniline&#xa0;&#xa0;&#xa0;<span class="tag"><span class="PENDING">PENDING</span></span></h4>
+<div id="outline-container-orgd2ce4f6" class="outline-4">
+<h4 id="orgd2ce4f6"><span class="section-number-4">4.2.12.</span> Uniline&#xa0;&#xa0;&#xa0;<span class="tag"><span class="PENDING">PENDING</span></span></h4>
 <div class="outline-text-4" id="text-4-2-12">
 <div class="org-src-container">
 <pre class="src src-emacs-lisp language-emacs-lisp"><code>(use-package uniline
@@ -3879,16 +3904,16 @@ that nasty text.
 </div>
 </div>
 </div>
-<div id="outline-container-org5622f79" class="outline-3">
-<h3 id="org5622f79"><span class="section-number-3">4.3.</span> Version Control</h3>
+<div id="outline-container-orge391aae" class="outline-3">
+<h3 id="orge391aae"><span class="section-number-3">4.3.</span> Version Control</h3>
 <div class="outline-text-3" id="text-4-3">
 <p>
 Emacs is fantastic for interfacing with version control systems. For
 <code class="verbatim">git</code>, it may have the best interface.
 </p>
 </div>
-<div id="outline-container-org3592cc8" class="outline-4">
-<h4 id="org3592cc8"><span class="section-number-4">4.3.1.</span> Magit</h4>
+<div id="outline-container-orgc7eb2b3" class="outline-4">
+<h4 id="orgc7eb2b3"><span class="section-number-4">4.3.1.</span> Magit</h4>
 <div class="outline-text-4" id="text-4-3-1">
 <p>
 <a href="https://magit.vc/manual/magit.html">Magit</a> is a git interface for Emacs.
@@ -3921,8 +3946,8 @@ work with <a href="#org7f6f53b">1.2.1</a>. It may be the best way to work with a
 package managers.
 </p>
 </div>
-<div id="outline-container-orgb7be17e" class="outline-5">
-<h5 id="orgb7be17e"><span class="section-number-5">4.3.1.1.</span> Release 1.4.0</h5>
+<div id="outline-container-orgbbba6e1" class="outline-5">
+<h5 id="orgbbba6e1"><span class="section-number-5">4.3.1.1.</span> Release 1.4.0</h5>
 <div class="outline-text-5" id="text-4-3-1-1">
 <p>
 This magit release warns about auto-revert of buffers.  This is turned
@@ -3932,8 +3957,8 @@ above.
 </p>
 </div>
 </div>
-<div id="outline-container-orgbbba6e1" class="outline-5">
-<h5 id="orgbbba6e1"><span class="section-number-5">4.3.1.2.</span> Forge</h5>
+<div id="outline-container-org3592cc8" class="outline-5">
+<h5 id="org3592cc8"><span class="section-number-5">4.3.1.2.</span> Forge</h5>
 <div class="outline-text-5" id="text-4-3-1-2">
 <p>
 Git is different than <a href="https://github.com">Github</a> and <a href="https://gitlab.com">Gitlab</a>. <a href="https://magit.vc/manual/forge/index.html#Top">Forge</a> provides the right
@@ -3950,8 +3975,8 @@ interface to work with both of these forges.
 </div>
 </div>
 </div>
-<div id="outline-container-orgc7eb2b3" class="outline-4">
-<h4 id="orgc7eb2b3"><span class="section-number-4">4.3.2.</span> Smerge</h4>
+<div id="outline-container-org5622f79" class="outline-4">
+<h4 id="org5622f79"><span class="section-number-4">4.3.2.</span> Smerge</h4>
 <div class="outline-text-4" id="text-4-3-2">
 <p>
 Somewhere along the line, <code class="verbatim">smerge</code> was added to native version control
@@ -3980,16 +4005,16 @@ the work.
 </div>
 </div>
 </div>
-<div id="outline-container-orgb4feeb7" class="outline-3">
-<h3 id="orgb4feeb7"><span class="section-number-3">4.4.</span> Checking</h3>
+<div id="outline-container-org24e3cbd" class="outline-3">
+<h3 id="org24e3cbd"><span class="section-number-3">4.4.</span> Checking</h3>
 <div class="outline-text-3" id="text-4-4">
 <p>
 Authors can always use that little bit of extra help to ensure the
 prose is right from the beginning.
 </p>
 </div>
-<div id="outline-container-orge391aae" class="outline-4">
-<h4 id="orge391aae"><span class="section-number-4">4.4.1.</span> Writegood Mode</h4>
+<div id="outline-container-orgfa95acf" class="outline-4">
+<h4 id="orgfa95acf"><span class="section-number-4">4.4.1.</span> Writegood Mode</h4>
 <div class="outline-text-4" id="text-4-4-1">
 <p>
 To avoid weaslewords, passive voice, and accidental duplicates, employ
@@ -4007,8 +4032,8 @@ To avoid weaslewords, passive voice, and accidental duplicates, employ
 </div>
 </div>
 </div>
-<div id="outline-container-orgfa95acf" class="outline-4">
-<h4 id="orgfa95acf"><span class="section-number-4">4.4.2.</span> Spell Checking</h4>
+<div id="outline-container-org7d8b5ad" class="outline-4">
+<h4 id="org7d8b5ad"><span class="section-number-4">4.4.2.</span> Spell Checking</h4>
 <div class="outline-text-4" id="text-4-4-2">
 <p>
 <a href="http://blog.binchen.org/posts/what-s-the-best-spell-check-set-up-in-emacs.html">This site</a> has an interesting suggestion on how to use <code class="verbatim">aspell</code> for
@@ -4029,8 +4054,8 @@ CamelCase spell checking.
 </div>
 </div>
 </div>
-<div id="outline-container-org7d8b5ad" class="outline-4">
-<h4 id="org7d8b5ad"><span class="section-number-4">4.4.3.</span> Proselint</h4>
+<div id="outline-container-orgb4feeb7" class="outline-4">
+<h4 id="orgb4feeb7"><span class="section-number-4">4.4.3.</span> Proselint</h4>
 <div class="outline-text-4" id="text-4-4-3">
 <p>
 To get a complete, robust analysis of writing, <a href="https://github.com/amperser/proselint">Proselint</a> can be
@@ -4060,16 +4085,16 @@ not automatically provided.
 </div>
 </div>
 </div>
-<div id="outline-container-orgb9d5ff6" class="outline-3">
-<h3 id="orgb9d5ff6"><span class="section-number-3">4.5.</span> Buffers</h3>
+<div id="outline-container-orgde5bb59" class="outline-3">
+<h3 id="orgde5bb59"><span class="section-number-3">4.5.</span> Buffers</h3>
 <div class="outline-text-3" id="text-4-5">
 <p>
 Handling buffers is central to an effective Emacs experience. This
 section adds in the tools to make management easy.
 </p>
 </div>
-<div id="outline-container-org24e3cbd" class="outline-4">
-<h4 id="org24e3cbd"><span class="section-number-4">4.5.1.</span> Midnight Mode</h4>
+<div id="outline-container-org84752f7" class="outline-4">
+<h4 id="org84752f7"><span class="section-number-4">4.5.1.</span> Midnight Mode</h4>
 <div class="outline-text-4" id="text-4-5-1">
 <p>
 This mode looks at midnight and kills any inactive buffers
@@ -4085,11 +4110,11 @@ untouched for three days.
 </div>
 </div>
 </div>
-<div id="outline-container-orgc0121f7" class="outline-4">
-<h4 id="orgc0121f7"><span class="section-number-4">4.5.2.</span> IBuffer</h4>
+<div id="outline-container-org507ae8f" class="outline-4">
+<h4 id="org507ae8f"><span class="section-number-4">4.5.2.</span> IBuffer</h4>
 <div class="outline-text-4" id="text-4-5-2">
 <p>
-Use <span class="tooltip"><code>ibuffer</code><span class="tooltiptext">Begin&nbsp;using&nbsp;Ibuffer&nbsp;to&nbsp;edit&nbsp;a&nbsp;list&nbsp;of&nbsp;buffers.<br>Type&nbsp;<br>Uses&nbsp;keymap&nbsp;‘ibuffer-mode-map’,&nbsp;which&nbsp;is&nbsp;not&nbsp;currently&nbsp;defined.<br>C-h&nbsp;m&nbsp;after&nbsp;entering&nbsp;ibuffer&nbsp;for&nbsp;more&nbsp;information.<br><br>All&nbsp;arguments&nbsp;are&nbsp;optional.<br>OTHER-WINDOW-P&nbsp;says&nbsp;to&nbsp;use&nbsp;another&nbsp;window.<br>NAME&nbsp;specifies&nbsp;the&nbsp;name&nbsp;of&nbsp;the&nbsp;buffer&nbsp;(defaults&nbsp;to&nbsp;"*Ibuffer*").<br>QUALIFIERS&nbsp;is&nbsp;an&nbsp;initial&nbsp;set&nbsp;of&nbsp;filtering&nbsp;qualifiers&nbsp;to&nbsp;use;<br>&nbsp;&nbsp;see&nbsp;‘ibuffer-filtering-qualifiers’.<br>NOSELECT&nbsp;means&nbsp;don’t&nbsp;select&nbsp;the&nbsp;Ibuffer&nbsp;buffer.<br>SHRINK&nbsp;means&nbsp;shrink&nbsp;the&nbsp;buffer&nbsp;to&nbsp;minimal&nbsp;size.&nbsp;&nbsp;The&nbsp;special<br>&nbsp;&nbsp;value&nbsp;‘onewindow’&nbsp;means&nbsp;always&nbsp;use&nbsp;another&nbsp;window.<br>FILTER-GROUPS&nbsp;is&nbsp;an&nbsp;initial&nbsp;set&nbsp;of&nbsp;filtering&nbsp;groups&nbsp;to&nbsp;use;<br>&nbsp;&nbsp;see&nbsp;‘ibuffer-filter-groups’.<br>FORMATS&nbsp;is&nbsp;the&nbsp;value&nbsp;to&nbsp;use&nbsp;for&nbsp;‘ibuffer-formats’.<br>&nbsp;&nbsp;If&nbsp;specified,&nbsp;then&nbsp;the&nbsp;variable&nbsp;‘ibuffer-formats’&nbsp;will&nbsp;have<br>&nbsp;&nbsp;that&nbsp;value&nbsp;locally&nbsp;in&nbsp;this&nbsp;buffer.<br><br>(fn&nbsp;&optional&nbsp;OTHER-WINDOW-P&nbsp;NAME&nbsp;QUALIFIERS&nbsp;NOSELECT&nbsp;SHRINK&nbsp;FILTER-GROUPS&nbsp;FORMATS)</span></span> instead of <span class="tooltip"><code>list-buffers</code><span class="tooltiptext">Display&nbsp;a&nbsp;list&nbsp;of&nbsp;existing&nbsp;buffers.<br>The&nbsp;list&nbsp;is&nbsp;displayed&nbsp;in&nbsp;a&nbsp;buffer&nbsp;named&nbsp;"*Buffer&nbsp;List*".<br>See&nbsp;‘buffer-menu’&nbsp;for&nbsp;a&nbsp;description&nbsp;of&nbsp;the&nbsp;Buffer&nbsp;Menu.<br><br>By&nbsp;default,&nbsp;all&nbsp;buffers&nbsp;are&nbsp;listed&nbsp;except&nbsp;those&nbsp;whose&nbsp;names&nbsp;start<br>with&nbsp;a&nbsp;space&nbsp;(which&nbsp;are&nbsp;for&nbsp;internal&nbsp;use).&nbsp;&nbsp;With&nbsp;prefix&nbsp;argument<br>ARG,&nbsp;show&nbsp;only&nbsp;buffers&nbsp;that&nbsp;are&nbsp;visiting&nbsp;files.<br><br>(fn&nbsp;&optional&nbsp;ARG)</span></span> for buffer management. The
+Use <span class="tooltip"><code>ibuffer</code><span class="tooltiptext">Begin&nbsp;using&nbsp;Ibuffer&nbsp;to&nbsp;edit&nbsp;a&nbsp;list&nbsp;of&nbsp;buffers.<br>Type&nbsp;C-h&nbsp;m&nbsp;after&nbsp;entering&nbsp;ibuffer&nbsp;for&nbsp;more&nbsp;information.<br><br>All&nbsp;arguments&nbsp;are&nbsp;optional.<br>OTHER-WINDOW-P&nbsp;says&nbsp;to&nbsp;use&nbsp;another&nbsp;window.<br>NAME&nbsp;specifies&nbsp;the&nbsp;name&nbsp;of&nbsp;the&nbsp;buffer&nbsp;(defaults&nbsp;to&nbsp;"*Ibuffer*").<br>QUALIFIERS&nbsp;is&nbsp;an&nbsp;initial&nbsp;set&nbsp;of&nbsp;filtering&nbsp;qualifiers&nbsp;to&nbsp;use;<br>&nbsp;&nbsp;see&nbsp;‘ibuffer-filtering-qualifiers’.<br>NOSELECT&nbsp;means&nbsp;don’t&nbsp;select&nbsp;the&nbsp;Ibuffer&nbsp;buffer.<br>SHRINK&nbsp;means&nbsp;shrink&nbsp;the&nbsp;buffer&nbsp;to&nbsp;minimal&nbsp;size.&nbsp;&nbsp;The&nbsp;special<br>&nbsp;&nbsp;value&nbsp;‘onewindow’&nbsp;means&nbsp;always&nbsp;use&nbsp;another&nbsp;window.<br>FILTER-GROUPS&nbsp;is&nbsp;an&nbsp;initial&nbsp;set&nbsp;of&nbsp;filtering&nbsp;groups&nbsp;to&nbsp;use;<br>&nbsp;&nbsp;see&nbsp;‘ibuffer-filter-groups’.<br>FORMATS&nbsp;is&nbsp;the&nbsp;value&nbsp;to&nbsp;use&nbsp;for&nbsp;‘ibuffer-formats’.<br>&nbsp;&nbsp;If&nbsp;specified,&nbsp;then&nbsp;the&nbsp;variable&nbsp;‘ibuffer-formats’&nbsp;will&nbsp;have<br>&nbsp;&nbsp;that&nbsp;value&nbsp;locally&nbsp;in&nbsp;this&nbsp;buffer.<br><br>(fn&nbsp;&optional&nbsp;OTHER-WINDOW-P&nbsp;NAME&nbsp;QUALIFIERS&nbsp;NOSELECT&nbsp;SHRINK&nbsp;FILTER-GROUPS&nbsp;FORMATS)</span></span> instead of <span class="tooltip"><code>list-buffers</code><span class="tooltiptext">Display&nbsp;a&nbsp;list&nbsp;of&nbsp;existing&nbsp;buffers.<br>The&nbsp;list&nbsp;is&nbsp;displayed&nbsp;in&nbsp;a&nbsp;buffer&nbsp;named&nbsp;"*Buffer&nbsp;List*".<br>See&nbsp;‘buffer-menu’&nbsp;for&nbsp;a&nbsp;description&nbsp;of&nbsp;the&nbsp;Buffer&nbsp;Menu.<br><br>By&nbsp;default,&nbsp;all&nbsp;buffers&nbsp;are&nbsp;listed&nbsp;except&nbsp;those&nbsp;whose&nbsp;names&nbsp;start<br>with&nbsp;a&nbsp;space&nbsp;(which&nbsp;are&nbsp;for&nbsp;internal&nbsp;use).&nbsp;&nbsp;With&nbsp;prefix&nbsp;argument<br>ARG,&nbsp;show&nbsp;only&nbsp;buffers&nbsp;that&nbsp;are&nbsp;visiting&nbsp;files.<br><br>(fn&nbsp;&optional&nbsp;ARG)</span></span> for buffer management. The
 most visible difference being the coloring that <code>ibuffer</code> uses.
 </p>
 
@@ -4112,8 +4137,8 @@ to automatically set the filter groups and update contents.
 </code></pre>
 </div>
 </div>
-<div id="outline-container-org08be966" class="outline-5">
-<h5 id="org08be966"><span class="section-number-5">4.5.2.1.</span> Groups</h5>
+<div id="outline-container-orgc0121f7" class="outline-5">
+<h5 id="orgc0121f7"><span class="section-number-5">4.5.2.1.</span> Groups</h5>
 <div class="outline-text-5" id="text-4-5-2-1">
 <p>
 The buffer list splits into arbitrary groups for easier
@@ -4136,8 +4161,8 @@ management. Below I create an "Org" group for <code>org-mode</code> buffers.
 </code></pre>
 </div>
 </div>
-<div id="outline-container-org84752f7" class="outline-6">
-<h6 id="org84752f7"><span class="section-number-6">4.5.2.1.1.</span> VC Grouping</h6>
+<div id="outline-container-org08be966" class="outline-6">
+<h6 id="org08be966"><span class="section-number-6">4.5.2.1.1.</span> VC Grouping</h6>
 <div class="outline-text-6" id="text-4-5-2-1-1">
 <p>
 The <a href="https://github.com/purcell/ibuffer-vc">ibuffer-vc</a> Package provides groups according to version
@@ -4159,8 +4184,8 @@ view.
 </div>
 </div>
 </div>
-<div id="outline-container-org507ae8f" class="outline-4">
-<h4 id="org507ae8f"><span class="section-number-4">4.5.3.</span> Unique Buffer Names</h4>
+<div id="outline-container-orgde717ef" class="outline-4">
+<h4 id="orgde717ef"><span class="section-number-4">4.5.3.</span> Unique Buffer Names</h4>
 <div class="outline-text-4" id="text-4-5-3">
 <p>
 When editing files with the same name, but different location, this
@@ -4179,8 +4204,8 @@ format below shows the buffername as <code class="verbatim">&lt;filename&gt;:&lt
 </div>
 </div>
 </div>
-<div id="outline-container-orgde717ef" class="outline-4">
-<h4 id="orgde717ef"><span class="section-number-4">4.5.4.</span> OSX Reveal</h4>
+<div id="outline-container-orgb9d5ff6" class="outline-4">
+<h4 id="orgb9d5ff6"><span class="section-number-4">4.5.4.</span> OSX Reveal</h4>
 <div class="outline-text-4" id="text-4-5-4">
 <p>
 For file-backed buffers, reveal the file in OSX finder with this
@@ -4196,17 +4221,31 @@ binding.
 </div>
 </div>
 </div>
-<div id="outline-container-org1068b17" class="outline-3">
-<h3 id="org1068b17"><span class="section-number-3">4.6.</span> Development</h3>
+<div id="outline-container-org6490140" class="outline-3">
+<h3 id="org6490140"><span class="section-number-3">4.6.</span> Development</h3>
 <div class="outline-text-3" id="text-4-6">
 <p>
 The minor modes for development deal mainly with parenthenses and
 structured editing.
 </p>
 </div>
-<div id="outline-container-orgde5bb59" class="outline-4">
-<h4 id="orgde5bb59"><span class="section-number-4">4.6.1.</span> Check parens on save</h4>
+<div id="outline-container-orgce49449" class="outline-4">
+<h4 id="orgce49449"><span class="section-number-4">4.6.1.</span> Agent Integration</h4>
 <div class="outline-text-4" id="text-4-6-1">
+<div class="org-src-container">
+<pre class="src src-emacs-lisp language-emacs-lisp"><code>(use-package agent-shell
+    :ensure t
+    :ensure-system-package
+    ;; Add agent installation configs here
+    ((claude . "brew install claude-code")
+     (claude-agent-acp . "npm install -g @agentclientprotocol/claude-agent-acp")))
+</code></pre>
+</div>
+</div>
+</div>
+<div id="outline-container-org0e5a331" class="outline-4">
+<h4 id="org0e5a331"><span class="section-number-4">4.6.2.</span> Check parens on save</h4>
+<div class="outline-text-4" id="text-4-6-2">
 <p>
 This check has saved me from a broken configuration file many
 times. I highly recommend.
@@ -4218,12 +4257,12 @@ times. I highly recommend.
 </div>
 </div>
 </div>
-<div id="outline-container-org0e5a331" class="outline-4">
-<h4 id="org0e5a331"><span class="section-number-4">4.6.2.</span> Edit indirect</h4>
-<div class="outline-text-4" id="text-4-6-2">
+<div id="outline-container-org5572505" class="outline-4">
+<h4 id="org5572505"><span class="section-number-4">4.6.3.</span> Edit indirect</h4>
+<div class="outline-text-4" id="text-4-6-3">
 <p>
 Working like <code class="verbatim">org-edit-src-code</code>, <a href="https://github.com/Fanael/edit-indirect/blob/master/edit-indirect.el"><code class="verbatim">edit-indirect</code></a> allows for source-code
-style editing of arbitrary regions. This is most useful with <a href="#orgce49449">5.2.4</a>.
+style editing of arbitrary regions. This is most useful with <a href="#org981c191">5.2.4</a>.
 </p>
 
 <div class="org-src-container">
@@ -4233,9 +4272,9 @@ style editing of arbitrary regions. This is most useful with <a href="#orgce4944
 </div>
 </div>
 </div>
-<div id="outline-container-org5572505" class="outline-4">
-<h4 id="org5572505"><span class="section-number-4">4.6.3.</span> Eldoc</h4>
-<div class="outline-text-4" id="text-4-6-3">
+<div id="outline-container-orgaebbf5c" class="outline-4">
+<h4 id="orgaebbf5c"><span class="section-number-4">4.6.4.</span> Eldoc</h4>
+<div class="outline-text-4" id="text-4-6-4">
 <p>
 While developing, documentation is nice to have handy and automatic.
 </p>
@@ -4250,9 +4289,9 @@ While developing, documentation is nice to have handy and automatic.
 </code></pre>
 </div>
 </div>
-<div id="outline-container-org981c191" class="outline-5">
-<h5 id="org981c191"><span class="section-number-5">4.6.3.1.</span> Eldoc Box</h5>
-<div class="outline-text-5" id="text-4-6-3-1">
+<div id="outline-container-orgc7b26d8" class="outline-5">
+<h5 id="orgc7b26d8"><span class="section-number-5">4.6.4.1.</span> Eldoc Box</h5>
+<div class="outline-text-5" id="text-4-6-4-1">
 <p>
 Documentation while coding is always beneficial. <a href="https://github.com/casouri/eldoc-box">ElDoc Box</a> does this
 beautifully.
@@ -4275,9 +4314,9 @@ useful key.
 </div>
 </div>
 </div>
-<div id="outline-container-orgc7b26d8" class="outline-4">
-<h4 id="orgc7b26d8"><span class="section-number-4">4.6.4.</span> Ellama</h4>
-<div class="outline-text-4" id="text-4-6-4">
+<div id="outline-container-org99d8dc0" class="outline-4">
+<h4 id="org99d8dc0"><span class="section-number-4">4.6.5.</span> Ellama</h4>
+<div class="outline-text-4" id="text-4-6-5">
 <div class="org-src-container">
 <pre class="src src-emacs-lisp language-emacs-lisp"><code>(use-package ellama
   :ensure t
@@ -4303,9 +4342,9 @@ useful key.
 </div>
 </div>
 </div>
-<div id="outline-container-orgaebbf5c" class="outline-4">
-<h4 id="orgaebbf5c"><span class="section-number-4">4.6.5.</span> Eglot</h4>
-<div class="outline-text-4" id="text-4-6-5">
+<div id="outline-container-orgb8357f7" class="outline-4">
+<h4 id="orgb8357f7"><span class="section-number-4">4.6.6.</span> Eglot</h4>
+<div class="outline-text-4" id="text-4-6-6">
 <p>
 Use the built-in `eglot` functionality.
 </p>
@@ -4337,9 +4376,9 @@ out.
 </p>
 </div>
 </div>
-<div id="outline-container-org99d8dc0" class="outline-4">
-<h4 id="org99d8dc0"><span class="section-number-4">4.6.6.</span> Paredit</h4>
-<div class="outline-text-4" id="text-4-6-6">
+<div id="outline-container-org01a0463" class="outline-4">
+<h4 id="org01a0463"><span class="section-number-4">4.6.7.</span> Paredit</h4>
+<div class="outline-text-4" id="text-4-6-7">
 <p>
 I added <code class="verbatim">paredit-mode</code> to the lisp modes that follow.
 </p>
@@ -4364,9 +4403,9 @@ I added <code class="verbatim">paredit-mode</code> to the lisp modes that follow
 </div>
 </div>
 </div>
-<div id="outline-container-orgb8357f7" class="outline-4">
-<h4 id="orgb8357f7"><span class="section-number-4">4.6.7.</span> Paxedit</h4>
-<div class="outline-text-4" id="text-4-6-7">
+<div id="outline-container-org4d21a24" class="outline-4">
+<h4 id="org4d21a24"><span class="section-number-4">4.6.8.</span> Paxedit</h4>
+<div class="outline-text-4" id="text-4-6-8">
 <p>
 Maybe even <i>more</i> power for lisp coding?  <a href="https://github.com/promethial/paxedit">Paxedit repo</a>
 </p>
@@ -4397,9 +4436,9 @@ Maybe even <i>more</i> power for lisp coding?  <a href="https://github.com/prome
 </div>
 </div>
 </div>
-<div id="outline-container-org01a0463" class="outline-4">
-<h4 id="org01a0463"><span class="section-number-4">4.6.8.</span> Rainbow Delimiters</h4>
-<div class="outline-text-4" id="text-4-6-8">
+<div id="outline-container-org1068b17" class="outline-4">
+<h4 id="org1068b17"><span class="section-number-4">4.6.9.</span> Rainbow Delimiters</h4>
+<div class="outline-text-4" id="text-4-6-9">
 <p>
 In deeply nested structures (I'm looking at you lisp), automatically
 coloring the matching delimiter can speed up understanding and
@@ -4418,9 +4457,9 @@ For a lighter-weight alternative, check out <span class="tooltip"><code>show-par
 </div>
 </div>
 </div>
-<div id="outline-container-org4d21a24" class="outline-4">
-<h4 id="org4d21a24"><span class="section-number-4">4.6.9.</span> HTTP Client</h4>
-<div class="outline-text-4" id="text-4-6-9">
+<div id="outline-container-org91dc848" class="outline-4">
+<h4 id="org91dc848"><span class="section-number-4">4.6.10.</span> HTTP Client</h4>
+<div class="outline-text-4" id="text-4-6-10">
 <p>
 <a href="https://github.com/federicotdn/verb/">Verb</a> creates a minor mode that works with Org-mode to create a way to
 store and evaluate HTTP requests.
@@ -4429,24 +4468,24 @@ store and evaluate HTTP requests.
 <div class="org-src-container">
 <pre class="src src-emacs-lisp language-emacs-lisp"><code>(use-package verb
   :ensure t
-  :bind
-  (:map org-mode-map
-        ("C-c C-r" .  verb-command-map)))
+  :after org
+  :config
+  (define-key org-mode-map (kbd "C-c C-r") verb-command-map))
 </code></pre>
 </div>
 </div>
 </div>
 </div>
-<div id="outline-container-orgf6943ce" class="outline-3">
-<h3 id="orgf6943ce"><span class="section-number-3">4.7.</span> Organization</h3>
+<div id="outline-container-org293f620" class="outline-3">
+<h3 id="org293f620"><span class="section-number-3">4.7.</span> Organization</h3>
 <div class="outline-text-3" id="text-4-7">
 <p>
 There are a couple of built-in features that help with
 organization. (Outside of org-mode, that is)
 </p>
 </div>
-<div id="outline-container-org91dc848" class="outline-4">
-<h4 id="org91dc848"><span class="section-number-4">4.7.1.</span> Bookmarks</h4>
+<div id="outline-container-orga15ac7f" class="outline-4">
+<h4 id="orga15ac7f"><span class="section-number-4">4.7.1.</span> Bookmarks</h4>
 <div class="outline-text-4" id="text-4-7-1">
 <p>
 <a href="http://emacswiki.org/emacs/BookMarks">http://emacswiki.org/emacs/BookMarks</a>
@@ -4502,8 +4541,8 @@ current line when setting/jumping, and confirms bookmark deletion.
 </div>
 </div>
 </div>
-<div id="outline-container-org6490140" class="outline-4">
-<h4 id="org6490140"><span class="section-number-4">4.7.2.</span> Project</h4>
+<div id="outline-container-orgf6943ce" class="outline-4">
+<h4 id="orgf6943ce"><span class="section-number-4">4.7.2.</span> Project</h4>
 <div class="outline-text-4" id="text-4-7-2">
 <p>
 The built-in emacs package <code class="verbatim">project</code> replaces the projectile
@@ -4552,8 +4591,8 @@ Useful key mappings
 </table>
 </div>
 </div>
-<div id="outline-container-orga15ac7f" class="outline-4">
-<h4 id="orga15ac7f"><span class="section-number-4">4.7.3.</span> Breadcrumb</h4>
+<div id="outline-container-org3c8171c" class="outline-4">
+<h4 id="org3c8171c"><span class="section-number-4">4.7.3.</span> Breadcrumb</h4>
 <div class="outline-text-4" id="text-4-7-3">
 <p>
 To help navigate documents and projects, <a href="https://github.com/joaotavora/breadcrumb">breadcrumb</a> gives an indicator
@@ -4571,16 +4610,16 @@ of the current location.
 </div>
 </div>
 </div>
-<div id="outline-container-orgbb2be05" class="outline-2">
-<h2 id="orgbb2be05"><span class="section-number-2">5.</span> Major Modes</h2>
+<div id="outline-container-org73dfc09" class="outline-2">
+<h2 id="org73dfc09"><span class="section-number-2">5.</span> Major Modes</h2>
 <div class="outline-text-2" id="text-5">
 <p>
 This section holds the details for major modes. These are interfaces
 in their own right.
 </p>
 </div>
-<div id="outline-container-orgcc66f23" class="outline-3">
-<h3 id="orgcc66f23"><span class="section-number-3">5.1.</span> File Management</h3>
+<div id="outline-container-orge6492eb" class="outline-3">
+<h3 id="orge6492eb"><span class="section-number-3">5.1.</span> File Management</h3>
 <div class="outline-text-3" id="text-5-1">
 <p>
 Finding files in the minibuffer is easy with the completion frameworks
@@ -4588,8 +4627,8 @@ above, but Emacs also functions very well as a fully fledged file
 manager.
 </p>
 </div>
-<div id="outline-container-org7886b5a" class="outline-4">
-<h4 id="org7886b5a"><span class="section-number-4">5.1.1.</span> Dired</h4>
+<div id="outline-container-org061fabc" class="outline-4">
+<h4 id="org061fabc"><span class="section-number-4">5.1.1.</span> Dired</h4>
 <div class="outline-text-4" id="text-5-1-1">
 <p>
 The built-in directory editor, <span class="tooltip"><code>dired</code><span class="tooltiptext">"Edit"&nbsp;directory&nbsp;DIRNAME--delete,&nbsp;rename,&nbsp;print,&nbsp;etc.&nbsp;some&nbsp;files&nbsp;in&nbsp;it.<br>Optional&nbsp;second&nbsp;argument&nbsp;SWITCHES&nbsp;specifies&nbsp;the&nbsp;options&nbsp;to&nbsp;be&nbsp;used<br>when&nbsp;invoking&nbsp;‘insert-directory-program’,&nbsp;usually&nbsp;‘ls’,&nbsp;which&nbsp;produces<br>the&nbsp;listing&nbsp;of&nbsp;the&nbsp;directory&nbsp;files&nbsp;and&nbsp;their&nbsp;attributes.<br>Interactively,&nbsp;a&nbsp;prefix&nbsp;argument&nbsp;will&nbsp;cause&nbsp;the&nbsp;command&nbsp;to&nbsp;prompt<br>for&nbsp;SWITCHES.<br><br>If&nbsp;DIRNAME&nbsp;is&nbsp;a&nbsp;string,&nbsp;Dired&nbsp;displays&nbsp;a&nbsp;list&nbsp;of&nbsp;files&nbsp;in&nbsp;DIRNAME&nbsp;(which<br>may&nbsp;also&nbsp;have&nbsp;shell&nbsp;wildcards&nbsp;appended&nbsp;to&nbsp;select&nbsp;certain&nbsp;files).<br><br>If&nbsp;DIRNAME&nbsp;is&nbsp;a&nbsp;cons,&nbsp;its&nbsp;first&nbsp;element&nbsp;is&nbsp;taken&nbsp;as&nbsp;the&nbsp;directory&nbsp;name<br>and&nbsp;the&nbsp;rest&nbsp;as&nbsp;an&nbsp;explicit&nbsp;list&nbsp;of&nbsp;files&nbsp;to&nbsp;make&nbsp;directory&nbsp;entries&nbsp;for.<br>In&nbsp;this&nbsp;case,&nbsp;SWITCHES&nbsp;are&nbsp;applied&nbsp;to&nbsp;each&nbsp;of&nbsp;the&nbsp;files&nbsp;separately,&nbsp;and<br>therefore&nbsp;switches&nbsp;that&nbsp;control&nbsp;the&nbsp;order&nbsp;of&nbsp;the&nbsp;files&nbsp;in&nbsp;the&nbsp;produced<br>listing&nbsp;have&nbsp;no&nbsp;effect.<br><br>You&nbsp;can&nbsp;flag&nbsp;files&nbsp;for&nbsp;deletion&nbsp;with&nbsp;d&nbsp;and&nbsp;then<br>delete&nbsp;them&nbsp;by&nbsp;typing&nbsp;x.<br>Type&nbsp;h&nbsp;after&nbsp;entering&nbsp;Dired&nbsp;for&nbsp;more&nbsp;info.<br><br>If&nbsp;DIRNAME&nbsp;is&nbsp;already&nbsp;in&nbsp;a&nbsp;Dired&nbsp;buffer,&nbsp;that&nbsp;buffer&nbsp;is&nbsp;used&nbsp;without&nbsp;refresh.<br><br>(fn&nbsp;DIRNAME&nbsp;&optional&nbsp;SWITCHES)</span></span>, can be customized to a great
@@ -4597,8 +4636,8 @@ degree. The following sections walk us through my particular
 preferences.
 </p>
 </div>
-<div id="outline-container-org293f620" class="outline-5">
-<h5 id="org293f620"><span class="section-number-5">5.1.1.1.</span> Basic Settings</h5>
+<div id="outline-container-orgc315c0d" class="outline-5">
+<h5 id="orgc315c0d"><span class="section-number-5">5.1.1.1.</span> Basic Settings</h5>
 <div class="outline-text-5" id="text-5-1-1-1">
 <p>
 First, add the basic dired settings.
@@ -4621,8 +4660,8 @@ Marking commands now act on selected regions with <span class="tooltip"><code>di
 </p>
 </div>
 </div>
-<div id="outline-container-org18d96bc" class="outline-5">
-<h5 id="org18d96bc"><span class="section-number-5">5.1.1.2.</span> Hacks</h5>
+<div id="outline-container-orgcc66f23" class="outline-5">
+<h5 id="orgcc66f23"><span class="section-number-5">5.1.1.2.</span> Hacks</h5>
 <div class="outline-text-5" id="text-5-1-1-2">
 <p>
 These are part of the <a href="https://github.com/Fuco1/dired-hacks">dired-hacks repository</a>.
@@ -4635,8 +4674,8 @@ These are part of the <a href="https://github.com/Fuco1/dired-hacks">dired-hacks
 </code></pre>
 </div>
 </div>
-<div id="outline-container-org4c88a01" class="outline-6">
-<h6 id="org4c88a01"><span class="section-number-6">5.1.1.2.1.</span> Filter mode</h6>
+<div id="outline-container-org7a906a6" class="outline-6">
+<h6 id="org7a906a6"><span class="section-number-6">5.1.1.2.1.</span> Filter mode</h6>
 <div class="outline-text-6" id="text-5-1-1-2-1">
 <p>
 This first package provides <span class="tooltip"><code>dired-filter-mode</code><span class="tooltiptext">Toggle&nbsp;filtering&nbsp;of&nbsp;files&nbsp;in&nbsp;Dired.<br><br>When&nbsp;you&nbsp;toggle&nbsp;the&nbsp;filter&nbsp;mode,&nbsp;the&nbsp;filter&nbsp;stack&nbsp;and&nbsp;all&nbsp;other<br>state&nbsp;is&nbsp;preserved,&nbsp;except&nbsp;the&nbsp;display&nbsp;is&nbsp;not&nbsp;altered.&nbsp;&nbsp;This<br>allows&nbsp;you&nbsp;to&nbsp;quickly&nbsp;toggle&nbsp;the&nbsp;active&nbsp;filter&nbsp;without&nbsp;need&nbsp;of<br>popping&nbsp;the&nbsp;stack&nbsp;and&nbsp;then&nbsp;re-inserting&nbsp;the&nbsp;filters&nbsp;again.<br><br>This&nbsp;is&nbsp;a&nbsp;minor&nbsp;mode.&nbsp;&nbsp;If&nbsp;called&nbsp;interactively,&nbsp;toggle&nbsp;the&nbsp;‘Dired-Filter<br>mode’&nbsp;mode.&nbsp;&nbsp;If&nbsp;the&nbsp;prefix&nbsp;argument&nbsp;is&nbsp;positive,&nbsp;enable&nbsp;the&nbsp;mode,&nbsp;and&nbsp;if<br>it&nbsp;is&nbsp;zero&nbsp;or&nbsp;negative,&nbsp;disable&nbsp;the&nbsp;mode.<br><br>If&nbsp;called&nbsp;from&nbsp;Lisp,&nbsp;toggle&nbsp;the&nbsp;mode&nbsp;if&nbsp;ARG&nbsp;is&nbsp;‘toggle’.&nbsp;&nbsp;Enable&nbsp;the<br>mode&nbsp;if&nbsp;ARG&nbsp;is&nbsp;nil,&nbsp;omitted,&nbsp;or&nbsp;is&nbsp;a&nbsp;positive&nbsp;number.&nbsp;&nbsp;Disable&nbsp;the&nbsp;mode<br>if&nbsp;ARG&nbsp;is&nbsp;a&nbsp;negative&nbsp;number.<br><br>To&nbsp;check&nbsp;whether&nbsp;the&nbsp;minor&nbsp;mode&nbsp;is&nbsp;enabled&nbsp;in&nbsp;the&nbsp;current&nbsp;buffer,<br>evaluate&nbsp;the&nbsp;variable&nbsp;‘dired-filter-mode’.<br><br>The&nbsp;mode’s&nbsp;hook&nbsp;is&nbsp;called&nbsp;both&nbsp;when&nbsp;the&nbsp;mode&nbsp;is&nbsp;enabled&nbsp;and&nbsp;when&nbsp;it&nbsp;is<br>disabled.<br><br>(fn&nbsp;&optional&nbsp;ARG)</span></span> giving some handy ways
@@ -4656,8 +4695,8 @@ commands with <code class="verbatim">/</code>.
 </div>
 </div>
 </div>
-<div id="outline-container-orgc315c0d" class="outline-6">
-<h6 id="orgc315c0d"><span class="section-number-6">5.1.1.2.2.</span> Colorized Files</h6>
+<div id="outline-container-org95d7a4f" class="outline-6">
+<h6 id="org95d7a4f"><span class="section-number-6">5.1.1.2.2.</span> Colorized Files</h6>
 <div class="outline-text-6" id="text-5-1-1-2-2">
 <p>
 This next addition colorizes files in dired according to type or the
@@ -4693,11 +4732,11 @@ This next addition colorizes files in dired according to type or the
 </div>
 </div>
 </div>
-<div id="outline-container-org7a906a6" class="outline-6">
-<h6 id="org7a906a6"><span class="section-number-6">5.1.1.2.3.</span> Narrowing</h6>
+<div id="outline-container-org8135de1" class="outline-6">
+<h6 id="org8135de1"><span class="section-number-6">5.1.1.2.3.</span> Narrowing</h6>
 <div class="outline-text-6" id="text-5-1-1-2-3">
 <p>
-Instead of <a href="#org4c88a01">filter mode</a>, we can use two functions to narrow the <code class="verbatim">dired</code>
+Instead of <a href="#org7a906a6">filter mode</a>, we can use two functions to narrow the <code class="verbatim">dired</code>
 buffer to only the matches. The flavors of filterring are <i>fuzzy</i> or
 <i>regexp</i>.
 </p>
@@ -4713,8 +4752,8 @@ buffer to only the matches. The flavors of filterring are <i>fuzzy</i> or
 </div>
 </div>
 </div>
-<div id="outline-container-org95d7a4f" class="outline-6">
-<h6 id="org95d7a4f"><span class="section-number-6">5.1.1.2.4.</span> Collapsing directories</h6>
+<div id="outline-container-org18d96bc" class="outline-6">
+<h6 id="org18d96bc"><span class="section-number-6">5.1.1.2.4.</span> Collapsing directories</h6>
 <div class="outline-text-6" id="text-5-1-1-2-4">
 <p>
 In the case of deep folder structures without any intermediate files
@@ -4738,8 +4777,8 @@ such as <code class="verbatim">~/.config/foo/config</code>.
 </div>
 </div>
 </div>
-<div id="outline-container-org8135de1" class="outline-6">
-<h6 id="org8135de1"><span class="section-number-6">5.1.1.2.5.</span> External Commands</h6>
+<div id="outline-container-org7886b5a" class="outline-6">
+<h6 id="org7886b5a"><span class="section-number-6">5.1.1.2.5.</span> External Commands</h6>
 <div class="outline-text-6" id="text-5-1-1-2-5">
 <p>
 Also, there is a nice faculty to run an external command on a given
@@ -4750,8 +4789,8 @@ file with <code class="verbatim">=!=</code>.
 </div>
 </div>
 </div>
-<div id="outline-container-org1f49030" class="outline-3">
-<h3 id="org1f49030"><span class="section-number-3">5.2.</span> Documents</h3>
+<div id="outline-container-orgd604e9a" class="outline-3">
+<h3 id="orgd604e9a"><span class="section-number-3">5.2.</span> Documents</h3>
 <div class="outline-text-3" id="text-5-2">
 <p>
 These days, one of my favorite uses of the one true editor is to
@@ -4759,8 +4798,8 @@ author prose and scientific writing. These major modes provide the
 tools to make this easy and fun.
 </p>
 </div>
-<div id="outline-container-orge6492eb" class="outline-4">
-<h4 id="orge6492eb"><span class="section-number-4">5.2.1.</span> AucTeX</h4>
+<div id="outline-container-org5b5fe17" class="outline-4">
+<h4 id="org5b5fe17"><span class="section-number-4">5.2.1.</span> AucTeX</h4>
 <div class="outline-text-4" id="text-5-2-1">
 <p>
 Using TeX systems is easy with AUCTeX. To learn everything, read the
@@ -4855,8 +4894,8 @@ There are two settings that add the <code class="verbatim">tikz</code> and <code
 <code class="verbatim">org-mode</code> exports.
 </p>
 </div>
-<div id="outline-container-org061fabc" class="outline-5">
-<h5 id="org061fabc"><span class="section-number-5">5.2.1.1.</span> RefTeX</h5>
+<div id="outline-container-orga4e0783" class="outline-5">
+<h5 id="orga4e0783"><span class="section-number-5">5.2.1.1.</span> RefTeX</h5>
 <div class="outline-text-5" id="text-5-2-1-1">
 <p>
 RefTeX provides navigation, easy references, easy citations and
@@ -4927,8 +4966,8 @@ Automatically turn it on in LaTeX modes.
 </div>
 </div>
 </div>
-<div id="outline-container-orgb750b96" class="outline-4">
-<h4 id="orgb750b96"><span class="section-number-4">5.2.2.</span> Denote</h4>
+<div id="outline-container-orgfcdabc2" class="outline-4">
+<h4 id="orgfcdabc2"><span class="section-number-4">5.2.2.</span> Denote</h4>
 <div class="outline-text-4" id="text-5-2-2">
 <p>
 The best of all worlds? Org-mode and a Zettelkasten system? Yes,
@@ -4993,7 +5032,7 @@ One of the more interesting features is the ability to keep separate
 silos of notes.  This is done through a <code class="verbatim">.dir-locals.el</code> file.
 </p>
 
-<pre class="example" id="orga4e0783">
+<pre class="example" id="org3064c8a">
 ;;; Directory Local Variables.  For more information evaluate:
 ;;;
 ;;;     (info "(emacs) Directory Variables")
@@ -5001,8 +5040,8 @@ silos of notes.  This is done through a <code class="verbatim">.dir-locals.el</c
 ((nil . ((denote-directory . "/path/to/silo/"))))
 </pre>
 </div>
-<div id="outline-container-org5b5fe17" class="outline-5">
-<h5 id="org5b5fe17"><span class="section-number-5">5.2.2.1.</span> Denote Explore</h5>
+<div id="outline-container-org1f5b488" class="outline-5">
+<h5 id="org1f5b488"><span class="section-number-5">5.2.2.1.</span> Denote Explore</h5>
 <div class="outline-text-5" id="text-5-2-2-1">
 <p>
 As soon as a pile of notes exists, it's nice to have extra mechanisms
@@ -5043,8 +5082,8 @@ My setup is adapted from <a href="https://lucidmanager.org/productivity/denote-e
 </p>
 </div>
 </div>
-<div id="outline-container-org3064c8a" class="outline-5">
-<h5 id="org3064c8a"><span class="section-number-5">5.2.2.2.</span> Denote Org</h5>
+<div id="outline-container-orgb67cfc2" class="outline-5">
+<h5 id="orgb67cfc2"><span class="section-number-5">5.2.2.2.</span> Denote Org</h5>
 <div class="outline-text-5" id="text-5-2-2-2">
 <div class="org-src-container">
 <pre class="src src-emacs-lisp language-emacs-lisp"><code>(use-package denote-org
@@ -5065,8 +5104,8 @@ My setup is adapted from <a href="https://lucidmanager.org/productivity/denote-e
 </div>
 </div>
 </div>
-<div id="outline-container-org1f5b488" class="outline-5">
-<h5 id="org1f5b488"><span class="section-number-5">5.2.2.3.</span> Denote Sequence</h5>
+<div id="outline-container-orgb750b96" class="outline-5">
+<h5 id="orgb750b96"><span class="section-number-5">5.2.2.3.</span> Denote Sequence</h5>
 <div class="outline-text-5" id="text-5-2-2-3">
 <div class="org-src-container">
 <pre class="src src-emacs-lisp language-emacs-lisp"><code>(use-package denote-sequence
@@ -5083,8 +5122,8 @@ My setup is adapted from <a href="https://lucidmanager.org/productivity/denote-e
 </div>
 </div>
 </div>
-<div id="outline-container-orgb67cfc2" class="outline-5">
-<h5 id="orgb67cfc2"><span class="section-number-5">5.2.2.4.</span> Denote Zettel</h5>
+<div id="outline-container-org65bc268" class="outline-5">
+<h5 id="org65bc268"><span class="section-number-5">5.2.2.4.</span> Denote Zettel</h5>
 <div class="outline-text-5" id="text-5-2-2-4">
 <div class="org-src-container">
 <pre class="src src-emacs-lisp language-emacs-lisp"><code>(use-package tablist
@@ -5098,8 +5137,8 @@ My setup is adapted from <a href="https://lucidmanager.org/productivity/denote-e
 </div>
 </div>
 </div>
-<div id="outline-container-orgc9af7d7" class="outline-4">
-<h4 id="orgc9af7d7"><span class="section-number-4">5.2.3.</span> HTML</h4>
+<div id="outline-container-org44acc09" class="outline-4">
+<h4 id="org44acc09"><span class="section-number-4">5.2.3.</span> HTML</h4>
 <div class="outline-text-4" id="text-5-2-3">
 <p>
 The document standard that is ubiquitous, but typically authored
@@ -5107,8 +5146,8 @@ through some processing tool. This section helps wtih the real
 hands-on editing of HTML (and other similarily structued) documents.
 </p>
 </div>
-<div id="outline-container-org65bc268" class="outline-5">
-<h5 id="org65bc268"><span class="section-number-5">5.2.3.1.</span> Impatient mode</h5>
+<div id="outline-container-orgc9af7d7" class="outline-5">
+<h5 id="orgc9af7d7"><span class="section-number-5">5.2.3.1.</span> Impatient mode</h5>
 <div class="outline-text-5" id="text-5-2-3-1">
 <p>
 In order to play nicely with HTML+, it needs to be added to the
@@ -5134,8 +5173,8 @@ navigate to <a href="http://localhost:8080/imp">http://localhost:8080/imp</a> to
 </p>
 </div>
 </div>
-<div id="outline-container-orgfcdabc2" class="outline-5">
-<h5 id="orgfcdabc2"><span class="section-number-5">5.2.3.2.</span> Emmet</h5>
+<div id="outline-container-org5445f5b" class="outline-5">
+<h5 id="org5445f5b"><span class="section-number-5">5.2.3.2.</span> Emmet</h5>
 <div class="outline-text-5" id="text-5-2-3-2">
 <p>
 <a href="https://github.com/smihica/emmet-mode">Emmet mode</a> allows for terse description of nested elements. There
@@ -5154,11 +5193,11 @@ is great documentation on the approach at <a href="http://emmet.io">emmet.io</a>
 </div>
 </div>
 </div>
-<div id="outline-container-orgce49449" class="outline-4">
-<h4 id="orgce49449"><span class="section-number-4">5.2.4.</span> Markdown</h4>
+<div id="outline-container-org981c191" class="outline-4">
+<h4 id="org981c191"><span class="section-number-4">5.2.4.</span> Markdown</h4>
 <div class="outline-text-4" id="text-5-2-4">
 <p>
-Everything can't be as nice as <a href="#org0fa2dbb">org-mode</a>. Oh well.
+Everything can't be as nice as <a href="#org049cd7c">org-mode</a>. Oh well.
 </p>
 
 <div class="org-src-container">
@@ -5173,8 +5212,8 @@ Everything can't be as nice as <a href="#org0fa2dbb">org-mode</a>. Oh well.
 </div>
 </div>
 </div>
-<div id="outline-container-org0fa2dbb" class="outline-4">
-<h4 id="org0fa2dbb"><span class="section-number-4">5.2.5.</span> Orgmode</h4>
+<div id="outline-container-org049cd7c" class="outline-4">
+<h4 id="org049cd7c"><span class="section-number-4">5.2.5.</span> Orgmode</h4>
 <div class="outline-text-4" id="text-5-2-5">
 <p>
 The one feature I cannot do without. Let's set up some basics.
@@ -5182,7 +5221,7 @@ The one feature I cannot do without. Let's set up some basics.
 
 <div class="org-src-container">
 <pre class="src src-emacs-lisp language-emacs-lisp"><code>(use-package org
-  :ensure (org :type git :repo "https://git.savannah.gnu.org/git/emacs/org-mode.git" :tag "release_9.8.9")
+  :ensure (org :type git :repo "https://git.savannah.gnu.org/git/emacs/org-mode.git" :tag "release_9.8.13")
   :delight (org-mode "🦄" :major)
   :mode ("\\.org\\(_archive\\)?\\'" . org-mode)
   :bind
@@ -5272,8 +5311,8 @@ This block installs <a href="https://orgmode.org/">org-mode</a> along with some 
 </tbody>
 </table>
 </div>
-<div id="outline-container-org5445f5b" class="outline-5">
-<h5 id="org5445f5b"><span class="section-number-5">5.2.5.1.</span> Contrib</h5>
+<div id="outline-container-orgf30939b" class="outline-5">
+<h5 id="orgf30939b"><span class="section-number-5">5.2.5.1.</span> Contrib</h5>
 <div class="outline-text-5" id="text-5-2-5-1">
 <p>
 There are a set of contributed packages that install nicely
@@ -5289,8 +5328,8 @@ available.
 </div>
 </div>
 </div>
-<div id="outline-container-org44acc09" class="outline-5">
-<h5 id="org44acc09"><span class="section-number-5">5.2.5.2.</span> Auto mode</h5>
+<div id="outline-container-org259b20e" class="outline-5">
+<h5 id="org259b20e"><span class="section-number-5">5.2.5.2.</span> Auto mode</h5>
 <div class="outline-text-5" id="text-5-2-5-2">
 <p>
 I add <code class="verbatim">_archive</code> to the list of known org files. This alternative
@@ -5303,11 +5342,11 @@ above with <code class="verbatim">use-package</code>.
 </p>
 </div>
 </div>
-<div id="outline-container-orgf30939b" class="outline-5">
-<h5 id="orgf30939b"><span class="section-number-5">5.2.5.3.</span> Hooks</h5>
+<div id="outline-container-org60da5b2" class="outline-5">
+<h5 id="org60da5b2"><span class="section-number-5">5.2.5.3.</span> Hooks</h5>
 <div class="outline-text-5" id="text-5-2-5-3">
 <p>
-There are two hooks to consider. The one initialized in <a href="#org0fa2dbb">5.2.5</a> toggles
+There are two hooks to consider. The one initialized in <a href="#org049cd7c">5.2.5</a> toggles
 on the inline images.
 </p>
 
@@ -5323,8 +5362,8 @@ just in case.
 </div>
 </div>
 </div>
-<div id="outline-container-org259b20e" class="outline-5">
-<h5 id="org259b20e"><span class="section-number-5">5.2.5.4.</span> Speed Keys</h5>
+<div id="outline-container-org3d7406a" class="outline-5">
+<h5 id="org3d7406a"><span class="section-number-5">5.2.5.4.</span> Speed Keys</h5>
 <div class="outline-text-5" id="text-5-2-5-4">
 <p>
 Using org-mode efficiently for task management is best done with speed
@@ -5356,8 +5395,8 @@ this feature and add some of my own commands.
 </div>
 </div>
 </div>
-<div id="outline-container-org0313799" class="outline-5">
-<h5 id="org0313799"><span class="section-number-5">5.2.5.5.</span> Org Configuration</h5>
+<div id="outline-container-orgb5d4a0e" class="outline-5">
+<h5 id="orgb5d4a0e"><span class="section-number-5">5.2.5.5.</span> Org Configuration</h5>
 <div class="outline-text-5" id="text-5-2-5-5">
 <p>
 This is the meat of what Org can do. Keeping track of todo items with
@@ -5365,8 +5404,8 @@ due dates, tags, etc. is really powerful. And I get to customize it to
 suit my needs and my workflow.
 </p>
 </div>
-<div id="outline-container-org3d7406a" class="outline-6">
-<h6 id="org3d7406a"><span class="section-number-6">5.2.5.5.1.</span> Keywords</h6>
+<div id="outline-container-org9f48080" class="outline-6">
+<h6 id="org9f48080"><span class="section-number-6">5.2.5.5.1.</span> Keywords</h6>
 <div class="outline-text-6" id="text-5-2-5-5-1">
 <p>
 The keywords that org uses in the headlines exist as sequences
@@ -5391,14 +5430,14 @@ The characters in <code class="verbatim">()</code> also allow fast access to the
 </div>
 
 
-<div id="org60da5b2" class="figure">
+<div id="org75a6fe5" class="figure">
 <p><img src="images/keywords.png" alt="keywords.png" />
 </p>
 </div>
 </div>
 </div>
-<div id="outline-container-org75a6fe5" class="outline-6">
-<h6 id="org75a6fe5"><span class="section-number-6">5.2.5.5.2.</span> Tags</h6>
+<div id="outline-container-orgd31bf4f" class="outline-6">
+<h6 id="orgd31bf4f"><span class="section-number-6">5.2.5.5.2.</span> Tags</h6>
 <div class="outline-text-6" id="text-5-2-5-5-2">
 <p>
 Org uses tags on headlines for organization. I don't currently use
@@ -5419,8 +5458,8 @@ tasks from more complex ones.
 </div>
 </div>
 </div>
-<div id="outline-container-org375df87" class="outline-6">
-<h6 id="org375df87"><span class="section-number-6">5.2.5.5.3.</span> Mechanics</h6>
+<div id="outline-container-org41926bf" class="outline-6">
+<h6 id="org41926bf"><span class="section-number-6">5.2.5.5.3.</span> Mechanics</h6>
 <div class="outline-text-6" id="text-5-2-5-5-3">
 <p>
 The todo interface allows easy selection of states and triggers on
@@ -5473,8 +5512,8 @@ priorities myself so I turn them off.
 </code></pre>
 </div>
 </div>
-<div id="outline-container-org9f48080" class="outline-7">
-<h7 id="org9f48080"><span class="section-number-7">5.2.5.5.3.1.</span> Logging</h7>
+<div id="outline-container-org375df87" class="outline-7">
+<h7 id="org375df87"><span class="section-number-7">5.2.5.5.3.1.</span> Logging</h7>
 <div class="outline-text-7" id="text-5-2-5-5-3-1">
 <p>
 Org allows logging of states. I turn this on to prompt myself for
@@ -5493,8 +5532,8 @@ a different drawer for clocking and logs.
 </div>
 </div>
 </div>
-<div id="outline-container-orgd31bf4f" class="outline-7">
-<h7 id="orgd31bf4f"><span class="section-number-7">5.2.5.5.3.2.</span> Sub-tasks</h7>
+<div id="outline-container-org0313799" class="outline-7">
+<h7 id="org0313799"><span class="section-number-7">5.2.5.5.3.2.</span> Sub-tasks</h7>
 <div class="outline-text-7" id="text-5-2-5-5-3-2">
 <p>
 Naturally, some tasks are projects composed of smaller sub-tasks. Org
@@ -5529,8 +5568,8 @@ parent complete once the sub-tasks are all done.
 </div>
 </div>
 </div>
-<div id="outline-container-orgb5d4a0e" class="outline-5">
-<h5 id="orgb5d4a0e"><span class="section-number-5">5.2.5.6.</span> Capture</h5>
+<div id="outline-container-orgf339d5d" class="outline-5">
+<h5 id="orgf339d5d"><span class="section-number-5">5.2.5.6.</span> Capture</h5>
 <div class="outline-text-5" id="text-5-2-5-6">
 <p>
 <a href="https://orgmode.org/manual/Capture.html">Capturing</a> is crucial to a task system and in this vein, org is no
@@ -5586,8 +5625,8 @@ message on windows. I can then get an email at work, mark it to store
 in emacs and quickly get back to the message later.
 </p>
 </div>
-<div id="outline-container-org41926bf" class="outline-6">
-<h6 id="org41926bf"><span class="section-number-6">5.2.5.6.1.</span> Capture-template helpers for data tables</h6>
+<div id="outline-container-org2e631b9" class="outline-6">
+<h6 id="org2e631b9"><span class="section-number-6">5.2.5.6.1.</span> Capture-template helpers for data tables</h6>
 <div class="outline-text-6" id="text-5-2-5-6-1">
 <p>
 These helpers provide functionality used in the capture templates
@@ -5698,8 +5737,8 @@ if there are no clocked hours for a week, this comes up empty.
 </div>
 </div>
 </div>
-<div id="outline-container-org2e631b9" class="outline-5">
-<h5 id="org2e631b9"><span class="section-number-5">5.2.5.7.</span> Refile</h5>
+<div id="outline-container-orgb671d45" class="outline-5">
+<h5 id="orgb671d45"><span class="section-number-5">5.2.5.7.</span> Refile</h5>
 <div class="outline-text-5" id="text-5-2-5-7">
 <p>
 <a href="https://orgmode.org/manual/Refiling-and-Archiving.html">Refiling notes</a> is also spectacular with Org. That is what makes it
@@ -5739,8 +5778,8 @@ Finally, I set the filenames to be first for refiling.
 </div>
 </div>
 </div>
-<div id="outline-container-org85ab081" class="outline-5">
-<h5 id="org85ab081"><span class="section-number-5">5.2.5.8.</span> Agenda</h5>
+<div id="outline-container-orgd43fc94" class="outline-5">
+<h5 id="orgd43fc94"><span class="section-number-5">5.2.5.8.</span> Agenda</h5>
 <div class="outline-text-5" id="text-5-2-5-8">
 <p>
 Once I have captured and refiled my tasks, I need to remember to do
@@ -5765,8 +5804,8 @@ show a time grid if a scheduled tasks exists.
 </code></pre>
 </div>
 </div>
-<div id="outline-container-orgf339d5d" class="outline-6">
-<h6 id="orgf339d5d"><span class="section-number-6">5.2.5.8.1.</span> Super agenda</h6>
+<div id="outline-container-org1345e6f" class="outline-6">
+<h6 id="org1345e6f"><span class="section-number-6">5.2.5.8.1.</span> Super agenda</h6>
 <div class="outline-text-6" id="text-5-2-5-8-1">
 <p>
 Enriching the agenda view is easy with <a href="https://github.com/alphapapa/org-super-agenda/tree/master">org-super-agenda</a>. I don't make
@@ -5789,8 +5828,8 @@ The <a href="https://github.com/alphapapa/org-super-agenda/blob/master/examples.
 </p>
 </div>
 </div>
-<div id="outline-container-orgb671d45" class="outline-6">
-<h6 id="orgb671d45"><span class="section-number-6">5.2.5.8.2.</span> Category Icons</h6>
+<div id="outline-container-orgb04f825" class="outline-6">
+<h6 id="orgb04f825"><span class="section-number-6">5.2.5.8.2.</span> Category Icons</h6>
 <div class="outline-text-6" id="text-5-2-5-8-2">
 <p>
 Org-mode can show category icons in some agenda views. The underlying
@@ -5816,8 +5855,8 @@ setting is just an <code>alist</code> of categories and the icons to use.
 </div>
 </div>
 </div>
-<div id="outline-container-org0970ed4" class="outline-6">
-<h6 id="org0970ed4"><span class="section-number-6">5.2.5.8.3.</span> Views</h6>
+<div id="outline-container-org225b935" class="outline-6">
+<h6 id="org225b935"><span class="section-number-6">5.2.5.8.3.</span> Views</h6>
 <div class="outline-text-6" id="text-5-2-5-8-3">
 <p>
 The key to exploring open work are the agenda views. These provide a
@@ -5908,8 +5947,8 @@ There is one utility that I use for sorting the entries.
 </code></pre>
 </div>
 </div>
-<div id="outline-container-org1345e6f" class="outline-7">
-<h7 id="org1345e6f"><span class="section-number-7">5.2.5.8.3.1.</span> Process</h7>
+<div id="outline-container-org8dfee0a" class="outline-7">
+<h7 id="org8dfee0a"><span class="section-number-7">5.2.5.8.3.1.</span> Process</h7>
 <div class="outline-text-7" id="text-5-2-5-8-3-1">
 <p>
 In the <i>process</i> section, the goal is to take the incoming items
@@ -5992,8 +6031,8 @@ is no longer relevant.
 </div>
 </div>
 </div>
-<div id="outline-container-orgb04f825" class="outline-7">
-<h7 id="orgb04f825"><span class="section-number-7">5.2.5.8.3.2.</span> Quickfire</h7>
+<div id="outline-container-org2c8b4f1" class="outline-7">
+<h7 id="org2c8b4f1"><span class="section-number-7">5.2.5.8.3.2.</span> Quickfire</h7>
 <div class="outline-text-7" id="text-5-2-5-8-3-2">
 <p>
 The <i>quickfire</i> views ensure that nothing is missed and the most important
@@ -6041,14 +6080,14 @@ overdue, takes less than 30 minutes, or a score of 1.
 </div>
 </div>
 </div>
-<div id="outline-container-org2c8b4f1" class="outline-7">
-<h7 id="org2c8b4f1"><span class="section-number-7">5.2.5.8.3.3.</span> Tasks</h7>
+<div id="outline-container-orgebfd51c" class="outline-7">
+<h7 id="orgebfd51c"><span class="section-number-7">5.2.5.8.3.3.</span> Tasks</h7>
 <div class="outline-text-7" id="text-5-2-5-8-3-3">
 <p>
 Almost a silly section, <i>tasks</i> helps find out what to work on next.
-The <a href="#org1345e6f">Process</a> secion deals with metadata around tasks themselves
-ensuring that everything is configured correctly. The <a href="#orgb04f825">Quickfire</a> views
-help surface important items quickly.  Following this one, the <a href="#org8dfee0a">Review</a>
+The <a href="#org8dfee0a">Process</a> secion deals with metadata around tasks themselves
+ensuring that everything is configured correctly. The <a href="#org2c8b4f1">Quickfire</a> views
+help surface important items quickly.  Following this one, the <a href="#org5fa8ea5">Review</a>
 section shows ways to look back on tasks.
 </p>
 
@@ -6167,8 +6206,8 @@ The final view is for projects.
 </div>
 </div>
 </div>
-<div id="outline-container-org8dfee0a" class="outline-7">
-<h7 id="org8dfee0a"><span class="section-number-7">5.2.5.8.3.4.</span> Review</h7>
+<div id="outline-container-org5fa8ea5" class="outline-7">
+<h7 id="org5fa8ea5"><span class="section-number-7">5.2.5.8.3.4.</span> Review</h7>
 <div class="outline-text-7" id="text-5-2-5-8-3-4">
 <p>
 After processing incoming items and focusing on some work, there is
@@ -6221,7 +6260,7 @@ for all tasks.
 </div>
 </div>
 <ol class="org-ol">
-<li><a id="org5fa8ea5"></a>All Tasks<br />
+<li><a id="org66bed1d"></a>All Tasks<br />
 <div class="outline-text-8" id="text-5-2-5-8-3-4-1">
 <p>
 The first review section is for all tasks and launchable via <code class="verbatim">ra</code>.
@@ -6307,7 +6346,7 @@ Hitting <code class="verbatim">ra1</code> lists all tasks (with a due date) by d
 </div>
 </div>
 </li>
-<li><a id="orgebfd51c"></a>Timesheets<br />
+<li><a id="org0970ed4"></a>Timesheets<br />
 <div class="outline-text-8" id="text-5-2-5-8-3-4-2">
 <p>
 As part of a review, timesheets (reachable at <code class="verbatim">rt</code>) illustrate where the
@@ -6357,8 +6396,8 @@ Naturally, the level up from a daily timesheet is a weekly timesheet
 </li>
 </ol>
 </div>
-<div id="outline-container-org66bed1d" class="outline-7">
-<h7 id="org66bed1d"><span class="section-number-7">5.2.5.8.3.5.</span> Finalize Views</h7>
+<div id="outline-container-org85ab081" class="outline-7">
+<h7 id="org85ab081"><span class="section-number-7">5.2.5.8.3.5.</span> Finalize Views</h7>
 <div class="outline-text-7" id="text-5-2-5-8-3-5">
 <p>
 Finally, setup all of the views by adding them tot he custom commands.
@@ -6398,16 +6437,16 @@ this file.
 </div>
 </div>
 </div>
-<div id="outline-container-org6655ac7" class="outline-5">
-<h5 id="org6655ac7"><span class="section-number-5">5.2.5.9.</span> Export</h5>
+<div id="outline-container-org64c8bb7" class="outline-5">
+<h5 id="org64c8bb7"><span class="section-number-5">5.2.5.9.</span> Export</h5>
 <div class="outline-text-5" id="text-5-2-5-9">
 <p>
 The following sections configue global export settings that make
 sense for HTML and \LaTeX.
 </p>
 </div>
-<div id="outline-container-org225b935" class="outline-6">
-<h6 id="org225b935"><span class="section-number-6">5.2.5.9.1.</span> HTML</h6>
+<div id="outline-container-org26bb722" class="outline-6">
+<h6 id="org26bb722"><span class="section-number-6">5.2.5.9.1.</span> HTML</h6>
 <div class="outline-text-6" id="text-5-2-5-9-1">
 <p>
 For HTML, I just want to inline the links to images.
@@ -6541,8 +6580,8 @@ to the verbatim markers.
 </div>
 </div>
 </div>
-<div id="outline-container-orgd43fc94" class="outline-6">
-<h6 id="orgd43fc94"><span class="section-number-6">5.2.5.9.2.</span> LaTeX</h6>
+<div id="outline-container-org0e605d2" class="outline-6">
+<h6 id="org0e605d2"><span class="section-number-6">5.2.5.9.2.</span> LaTeX</h6>
 <div class="outline-text-6" id="text-5-2-5-9-2">
 <p>
 For \LaTeX, I want to convert fragments to images, and use <a href="https://ctan.org/pkg/minted?lang=en">minted</a> for
@@ -6586,8 +6625,8 @@ e^{i\pi} = -1
 </p>
 </div>
 </div>
-<div id="outline-container-org26bb722" class="outline-6">
-<h6 id="org26bb722"><span class="section-number-6">5.2.5.9.3.</span> Tufte</h6>
+<div id="outline-container-org8d4c2f8" class="outline-6">
+<h6 id="org8d4c2f8"><span class="section-number-6">5.2.5.9.3.</span> Tufte</h6>
 <div class="outline-text-6" id="text-5-2-5-9-3">
 <p>
 Other contributed org-mode exporters require activiation to show up in
@@ -6602,11 +6641,11 @@ the export menus. This exporter stylizes <code class="verbatim">html</code> in a
 </div>
 </div>
 </div>
-<div id="outline-container-org8d4c2f8" class="outline-6">
-<h6 id="org8d4c2f8"><span class="section-number-6">5.2.5.9.4.</span> Github Flavored Markdown</h6>
+<div id="outline-container-org9fb1fbd" class="outline-6">
+<h6 id="org9fb1fbd"><span class="section-number-6">5.2.5.9.4.</span> Github Flavored Markdown</h6>
 <div class="outline-text-6" id="text-5-2-5-9-4">
 <p>
-Useful on its own, but required for the <a href="#org0e605d2">Slack</a> exporter, the <a href="https://github.com/larstvei/ox-gfm">GFM</a>
+Useful on its own, but required for the <a href="#org6655ac7">Slack</a> exporter, the <a href="https://github.com/larstvei/ox-gfm">GFM</a>
 exporter transforms the current orgmode buffer into markdown (yuck).
 </p>
 
@@ -6618,8 +6657,8 @@ exporter transforms the current orgmode buffer into markdown (yuck).
 </div>
 </div>
 </div>
-<div id="outline-container-org0e605d2" class="outline-6">
-<h6 id="org0e605d2"><span class="section-number-6">5.2.5.9.5.</span> Slack</h6>
+<div id="outline-container-org6655ac7" class="outline-6">
+<h6 id="org6655ac7"><span class="section-number-6">5.2.5.9.5.</span> Slack</h6>
 <div class="outline-text-6" id="text-5-2-5-9-5">
 <p>
 <a href="https://github.com/titaniumbones/ox-slack">This exporter</a> is not added to the export dispatcher, but provides
@@ -6640,8 +6679,8 @@ the markdown.
 </div>
 </div>
 </div>
-<div id="outline-container-org9fb1fbd" class="outline-5">
-<h5 id="org9fb1fbd"><span class="section-number-5">5.2.5.10.</span> Clocking</h5>
+<div id="outline-container-org30a4d89" class="outline-5">
+<h5 id="org30a4d89"><span class="section-number-5">5.2.5.10.</span> Clocking</h5>
 <div class="outline-text-5" id="text-5-2-5-10">
 <p>
 I have found clocking to be useful in understanding where my time
@@ -6701,8 +6740,8 @@ task as well. And for clock editing, I change to 15 minute increments.
 </div>
 </div>
 </div>
-<div id="outline-container-org160238c" class="outline-5">
-<h5 id="org160238c"><span class="section-number-5">5.2.5.11.</span> Modules</h5>
+<div id="outline-container-org7a582ff" class="outline-5">
+<h5 id="org7a582ff"><span class="section-number-5">5.2.5.11.</span> Modules</h5>
 <div class="outline-text-5" id="text-5-2-5-11">
 <p>
 Org-modules allow for specific functionality within org-mode. These
@@ -6720,8 +6759,8 @@ modules (plugins) activate by adding them to the list of <span class="tooltip"><
 </code></pre>
 </div>
 </div>
-<div id="outline-container-org64c8bb7" class="outline-6">
-<h6 id="org64c8bb7"><span class="section-number-6">5.2.5.11.1.</span> Global Ids</h6>
+<div id="outline-container-org5ab56b1" class="outline-6">
+<h6 id="org5ab56b1"><span class="section-number-6">5.2.5.11.1.</span> Global Ids</h6>
 <div class="outline-text-6" id="text-5-2-5-11-1">
 <p>
 By enabling the <code class="verbatim">org-id</code> module, <code class="verbatim">org</code> will use globally unique
@@ -6729,8 +6768,8 @@ identifiers for entries.
 </p>
 </div>
 </div>
-<div id="outline-container-org30a4d89" class="outline-6">
-<h6 id="org30a4d89"><span class="section-number-6">5.2.5.11.2.</span> Habit</h6>
+<div id="outline-container-org4dcf870" class="outline-6">
+<h6 id="org4dcf870"><span class="section-number-6">5.2.5.11.2.</span> Habit</h6>
 <div class="outline-text-6" id="text-5-2-5-11-2">
 <p>
 Some tasks repeat, but you still want to log when you have done it. I
@@ -6757,8 +6796,8 @@ have to be set to <code class="verbatim">habit</code>.  <a href="https://www.gnu
 </p>
 </div>
 </div>
-<div id="outline-container-org5ab56b1" class="outline-6">
-<h6 id="org5ab56b1"><span class="section-number-6">5.2.5.11.3.</span> Org protocol</h6>
+<div id="outline-container-org160238c" class="outline-6">
+<h6 id="org160238c"><span class="section-number-6">5.2.5.11.3.</span> Org protocol</h6>
 <div class="outline-text-6" id="text-5-2-5-11-3">
 <p>
 External applications can have actions in <code class="verbatim">org-mode</code> through the use of
@@ -6767,8 +6806,8 @@ more about it in the manual</a>.
 </p>
 </div>
 </div>
-<div id="outline-container-org4dcf870" class="outline-6">
-<h6 id="org4dcf870"><span class="section-number-6">5.2.5.11.4.</span> Bookmarks</h6>
+<div id="outline-container-org5b806d2" class="outline-6">
+<h6 id="org5b806d2"><span class="section-number-6">5.2.5.11.4.</span> Bookmarks</h6>
 <div class="outline-text-6" id="text-5-2-5-11-4">
 <p>
 The org linking system is powerful in the way it can connect to many
@@ -6777,8 +6816,8 @@ part of Emacs. This module enables links to any stored bookmark.
 </div>
 </div>
 </div>
-<div id="outline-container-org37cd64c" class="outline-5">
-<h5 id="org37cd64c"><span class="section-number-5">5.2.5.12.</span> Babel</h5>
+<div id="outline-container-org36242ad" class="outline-5">
+<h5 id="org36242ad"><span class="section-number-5">5.2.5.12.</span> Babel</h5>
 <div class="outline-text-5" id="text-5-2-5-12">
 <p>
 Babel is some serious magic for Org files. It enables tangled code
@@ -6818,8 +6857,8 @@ This is the list of languages I like to have enabled for use.
 </code></pre>
 </div>
 </div>
-<div id="outline-container-org5b806d2" class="outline-6">
-<h6 id="org5b806d2"><span class="section-number-6">5.2.5.12.1.</span> HTTP Requests</h6>
+<div id="outline-container-org100b653" class="outline-6">
+<h6 id="org100b653"><span class="section-number-6">5.2.5.12.1.</span> HTTP Requests</h6>
 <div class="outline-text-6" id="text-5-2-5-12-1">
 <p>
 These two packages assist with making HTTP requets. They can act like
@@ -6842,8 +6881,8 @@ an alternative to Postman.
 </div>
 </div>
 </div>
-<div id="outline-container-org7a582ff" class="outline-6">
-<h6 id="org7a582ff"><span class="section-number-6">5.2.5.12.2.</span> Mermaid</h6>
+<div id="outline-container-org37cd64c" class="outline-6">
+<h6 id="org37cd64c"><span class="section-number-6">5.2.5.12.2.</span> Mermaid</h6>
 <div class="outline-text-6" id="text-5-2-5-12-2">
 <p>
 Be sure to have <a href="https://github.com/mermaid-js/mermaid-cli">mermaid-cli</a> installed. After that, <a href="https://mermaidjs.github.io/">mermaid diagrams</a>
@@ -6862,8 +6901,8 @@ are at your fingertips for babel.
 </div>
 </div>
 </div>
-<div id="outline-container-org100b653" class="outline-6">
-<h6 id="org100b653"><span class="section-number-6">5.2.5.12.3.</span> Python Block Customization</h6>
+<div id="outline-container-org6017210" class="outline-6">
+<h6 id="org6017210"><span class="section-number-6">5.2.5.12.3.</span> Python Block Customization</h6>
 <div class="outline-text-6" id="text-5-2-5-12-3">
 <p>
 Python needs to find the right executable, so I hard code what babel
@@ -6877,15 +6916,15 @@ should use for a command.
 </div>
 </div>
 </div>
-<div id="outline-container-org25cc984" class="outline-5">
-<h5 id="org25cc984"><span class="section-number-5">5.2.5.13.</span> Miscellaneous Settings</h5>
+<div id="outline-container-orga65c73f" class="outline-5">
+<h5 id="orga65c73f"><span class="section-number-5">5.2.5.13.</span> Miscellaneous Settings</h5>
 <div class="outline-text-5" id="text-5-2-5-13">
 <p>
 This section holds important small preferences for Org.
 </p>
 </div>
-<div id="outline-container-org6017210" class="outline-6">
-<h6 id="org6017210"><span class="section-number-6">5.2.5.13.1.</span> Auto-revert mode</h6>
+<div id="outline-container-org3f83322" class="outline-6">
+<h6 id="org3f83322"><span class="section-number-6">5.2.5.13.1.</span> Auto-revert mode</h6>
 <div class="outline-text-6" id="text-5-2-5-13-1">
 <p>
 If the org files are under DVCS like git, then the edits may happen
@@ -6908,8 +6947,8 @@ exists elsewhere.
 </div>
 </div>
 </div>
-<div id="outline-container-org36242ad" class="outline-6">
-<h6 id="org36242ad"><span class="section-number-6">5.2.5.13.2.</span> Automatically save org files</h6>
+<div id="outline-container-orgf945b5f" class="outline-6">
+<h6 id="orgf945b5f"><span class="section-number-6">5.2.5.13.2.</span> Automatically save org files</h6>
 <div class="outline-text-6" id="text-5-2-5-13-2">
 <p>
 I like to save early and often. In earlier versions of orgmode, I
@@ -6924,8 +6963,8 @@ the top of every hour to be sure.
 </div>
 </div>
 </div>
-<div id="outline-container-org3f83322" class="outline-6">
-<h6 id="org3f83322"><span class="section-number-6">5.2.5.13.3.</span> Columns</h6>
+<div id="outline-container-org262d4f4" class="outline-6">
+<h6 id="org262d4f4"><span class="section-number-6">5.2.5.13.3.</span> Columns</h6>
 <div class="outline-text-6" id="text-5-2-5-13-3">
 <p>
 The default columns are as follows. In English, it shows the item (or
@@ -6940,8 +6979,8 @@ already spent).
 </div>
 </div>
 </div>
-<div id="outline-container-org262d4f4" class="outline-6">
-<h6 id="org262d4f4"><span class="section-number-6">5.2.5.13.4.</span> Display settings</h6>
+<div id="outline-container-orgb2aae9d" class="outline-6">
+<h6 id="orgb2aae9d"><span class="section-number-6">5.2.5.13.4.</span> Display settings</h6>
 <div class="outline-text-6" id="text-5-2-5-13-4">
 <p>
 There are a collection of settings that define how the headlines,
@@ -7003,8 +7042,8 @@ toggling. The default is `fill-column` which can be too small.
 </code></pre>
 </div>
 </div>
-<div id="outline-container-orgf945b5f" class="outline-7">
-<h7 id="orgf945b5f"><span class="section-number-7">5.2.5.13.4.1.</span> \LaTeX fragments</h7>
+<div id="outline-container-orgcc567fb" class="outline-7">
+<h7 id="orgcc567fb"><span class="section-number-7">5.2.5.13.4.1.</span> \LaTeX fragments</h7>
 <div class="outline-text-7" id="text-5-2-5-13-4-1">
 <div class="org-src-container">
 <pre class="src src-emacs-lisp language-emacs-lisp"><code>(use-package org-fragtog
@@ -7019,8 +7058,8 @@ toggling. The default is `fill-column` which can be too small.
 </div>
 </div>
 </div>
-<div id="outline-container-orgcc567fb" class="outline-6">
-<h6 id="orgcc567fb"><span class="section-number-6">5.2.5.13.5.</span> File Applications</h6>
+<div id="outline-container-org533c50e" class="outline-6">
+<h6 id="org533c50e"><span class="section-number-6">5.2.5.13.5.</span> File Applications</h6>
 <div class="outline-text-6" id="text-5-2-5-13-5">
 <p>
 This list lets org know how to handle the links of given file
@@ -7038,8 +7077,8 @@ rely on the OS to supply a program.
 </div>
 </div>
 </div>
-<div id="outline-container-orgb2aae9d" class="outline-6">
-<h6 id="orgb2aae9d"><span class="section-number-6">5.2.5.13.6.</span> Goto Interface</h6>
+<div id="outline-container-org8843c7d" class="outline-6">
+<h6 id="org8843c7d"><span class="section-number-6">5.2.5.13.6.</span> Goto Interface</h6>
 <div class="outline-text-6" id="text-5-2-5-13-6">
 <p>
 By using <code class="verbatim">C-c C-j</code>, you can jump easily around a large orgfile
@@ -7058,8 +7097,8 @@ and forth with the default and <code class="verbatim">outline-path-completion</c
 </div>
 </div>
 </div>
-<div id="outline-container-org533c50e" class="outline-6">
-<h6 id="org533c50e"><span class="section-number-6">5.2.5.13.7.</span> IDO Integration</h6>
+<div id="outline-container-orgff53ab8" class="outline-6">
+<h6 id="orgff53ab8"><span class="section-number-6">5.2.5.13.7.</span> IDO Integration</h6>
 <div class="outline-text-6" id="text-5-2-5-13-7">
 <p>
 IDO integrates well into orgmode. Anytime completion is necessary, I
@@ -7078,8 +7117,8 @@ to have it not use IDO in this case.
 </div>
 </div>
 </div>
-<div id="outline-container-org8843c7d" class="outline-6">
-<h6 id="org8843c7d"><span class="section-number-6">5.2.5.13.8.</span> Insertion</h6>
+<div id="outline-container-org7702441" class="outline-6">
+<h6 id="org7702441"><span class="section-number-6">5.2.5.13.8.</span> Insertion</h6>
 <div class="outline-text-6" id="text-5-2-5-13-8">
 <p>
 I define when org should leave a blank line before an item. In my case
@@ -7103,8 +7142,8 @@ Also, when inserting a new heading, do so after the current subtree.
 </div>
 </div>
 </div>
-<div id="outline-container-orgff53ab8" class="outline-6">
-<h6 id="orgff53ab8"><span class="section-number-6">5.2.5.13.9.</span> Plantuml</h6>
+<div id="outline-container-orgce358c1" class="outline-6">
+<h6 id="orgce358c1"><span class="section-number-6">5.2.5.13.9.</span> Plantuml</h6>
 <div class="outline-text-6" id="text-5-2-5-13-9">
 <p>
 Ensure that we use the correct execution mode. The default is <code class="verbatim">jar</code>
@@ -7119,8 +7158,8 @@ instead.
 </div>
 </div>
 </div>
-<div id="outline-container-org7702441" class="outline-6">
-<h6 id="org7702441"><span class="section-number-6">5.2.5.13.10.</span> Properties</h6>
+<div id="outline-container-org25cc984" class="outline-6">
+<h6 id="org25cc984"><span class="section-number-6">5.2.5.13.10.</span> Properties</h6>
 <div class="outline-text-6" id="text-5-2-5-13-10">
 <p>
 Here I add my global properties. The appendix <code class="verbatim">_ALL</code> indicates to
@@ -7137,8 +7176,8 @@ for each of these properties.
 </div>
 </div>
 </div>
-<div id="outline-container-orgce358c1" class="outline-6">
-<h6 id="orgce358c1"><span class="section-number-6">5.2.5.13.11.</span> Special Control Keys</h6>
+<div id="outline-container-orgaed2590" class="outline-6">
+<h6 id="orgaed2590"><span class="section-number-6">5.2.5.13.11.</span> Special Control Keys</h6>
 <div class="outline-text-6" id="text-5-2-5-13-11">
 <p>
 Org has a different idea of some of the default emacs commands to make
@@ -7167,8 +7206,8 @@ the tags.
 </div>
 </div>
 </div>
-<div id="outline-container-org406fa16" class="outline-5">
-<h5 id="org406fa16"><span class="section-number-5">5.2.5.14.</span> Pretty Org-mode</h5>
+<div id="outline-container-org581a722" class="outline-5">
+<h5 id="org581a722"><span class="section-number-5">5.2.5.14.</span> Pretty Org-mode</h5>
 <div class="outline-text-5" id="text-5-2-5-14">
 <p>
 This collection of settings enhances the visual appeal when working in
@@ -7191,7 +7230,7 @@ characters.
 </div>
 
 <p>
-Using <a href="#orgaed2590">Prettify</a>, I add these symbols to make the structure of org-mode
+Using <a href="#org631bfca">Prettify</a>, I add these symbols to make the structure of org-mode
 files cleaner to read. In the list, the strings on the left are
 replaced by the elements on the right. Moving a cursor over the
 symbols will show them in their original form.
@@ -7223,13 +7262,13 @@ symbols will show them in their original form.
 </code></pre>
 </div>
 </div>
-<div id="outline-container-org631bfca" class="outline-6">
-<h6 id="org631bfca"><span class="section-number-6">5.2.5.14.1.</span> Modern Org</h6>
+<div id="outline-container-org406fa16" class="outline-6">
+<h6 id="org406fa16"><span class="section-number-6">5.2.5.14.1.</span> Modern Org</h6>
 <div class="outline-text-6" id="text-5-2-5-14-1">
 <p>
 To modernize the look of my <code>org-mode</code> buffers, <a href="https://github.com/minad/org-modern">org-modern</a> fits the
 bill. I customize it to not take over the todos, tags, and progress in
-a windowing system as I use svg as described in <a href="#orga65c73f">SVG Elements</a>.
+a windowing system as I use svg as described in <a href="#org463d4b5">SVG Elements</a>.
 </p>
 
 <div class="org-src-container">
@@ -7258,8 +7297,8 @@ a windowing system as I use svg as described in <a href="#orga65c73f">SVG Elemen
 </div>
 </div>
 </div>
-<div id="outline-container-org463d4b5" class="outline-6">
-<h6 id="org463d4b5"><span class="section-number-6">5.2.5.14.2.</span> Org Appear</h6>
+<div id="outline-container-org0b91ca2" class="outline-6">
+<h6 id="org0b91ca2"><span class="section-number-6">5.2.5.14.2.</span> Org Appear</h6>
 <div class="outline-text-6" id="text-5-2-5-14-2">
 <div class="org-src-container">
 <pre class="src src-emacs-lisp language-emacs-lisp"><code>(use-package org-appear
@@ -7275,8 +7314,8 @@ a windowing system as I use svg as described in <a href="#orga65c73f">SVG Elemen
 </div>
 </div>
 </div>
-<div id="outline-container-orga65c73f" class="outline-6">
-<h6 id="orga65c73f"><span class="section-number-6">5.2.5.14.3.</span> SVG Elements</h6>
+<div id="outline-container-org463d4b5" class="outline-6">
+<h6 id="org463d4b5"><span class="section-number-6">5.2.5.14.3.</span> SVG Elements</h6>
 <div class="outline-text-6" id="text-5-2-5-14-3">
 <p>
 <a href="https://github.com/rougier/svg-tag-mode">https://github.com/rougier/svg-tag-mode</a>
@@ -7371,8 +7410,8 @@ a windowing system as I use svg as described in <a href="#orga65c73f">SVG Elemen
 </div>
 </div>
 </div>
-<div id="outline-container-org0b91ca2" class="outline-5">
-<h5 id="org0b91ca2"><span class="section-number-5">5.2.5.15.</span> Org-AI</h5>
+<div id="outline-container-orgecaf29b" class="outline-5">
+<h5 id="orgecaf29b"><span class="section-number-5">5.2.5.15.</span> Org-AI</h5>
 <div class="outline-text-5" id="text-5-2-5-15">
 <p>
 As much as I find this to be ridiculous, interacting with AI via Emacs
@@ -7402,8 +7441,8 @@ This adds the ability to have <code class="verbatim">#+begin/end_ai</code> block
 </p>
 </div>
 </div>
-<div id="outline-container-org581a722" class="outline-5">
-<h5 id="org581a722"><span class="section-number-5">5.2.5.16.</span> Org Repo Todo&#xa0;&#xa0;&#xa0;<span class="tag"><span class="PENDING">PENDING</span></span></h5>
+<div id="outline-container-org46190d2" class="outline-5">
+<h5 id="org46190d2"><span class="section-number-5">5.2.5.16.</span> Org Repo Todo&#xa0;&#xa0;&#xa0;<span class="tag"><span class="PENDING">PENDING</span></span></h5>
 <div class="outline-text-5" id="text-5-2-5-16">
 <p>
 Make it easy to setup a <code class="verbatim">TODO.org</code> from within a repo. I use this to
@@ -7420,8 +7459,8 @@ capture thoughts while coding.
 </div>
 </div>
 </div>
-<div id="outline-container-orgecaf29b" class="outline-5">
-<h5 id="orgecaf29b"><span class="section-number-5">5.2.5.17.</span> Org Ref</h5>
+<div id="outline-container-orgdcdebe5" class="outline-5">
+<h5 id="orgdcdebe5"><span class="section-number-5">5.2.5.17.</span> Org Ref</h5>
 <div class="outline-text-5" id="text-5-2-5-17">
 <p>
 Setups the Org-style interface with Biblio.
@@ -7454,8 +7493,8 @@ Setups the Org-style interface with Biblio.
 </div>
 </div>
 </div>
-<div id="outline-container-org46190d2" class="outline-5">
-<h5 id="org46190d2"><span class="section-number-5">5.2.5.18.</span> Org Noter</h5>
+<div id="outline-container-orgb819978" class="outline-5">
+<h5 id="orgb819978"><span class="section-number-5">5.2.5.18.</span> Org Noter</h5>
 <div class="outline-text-5" id="text-5-2-5-18">
 <p>
 <a href="https://github.com/weirdNox/org-noter">Taking notes in a PDF</a> is a useful trick. <code class="verbatim">org-noter</code> lets me do just
@@ -7470,8 +7509,8 @@ that.
 </div>
 </div>
 </div>
-<div id="outline-container-orgdcdebe5" class="outline-5">
-<h5 id="orgdcdebe5"><span class="section-number-5">5.2.5.19.</span> Org QL&#xa0;&#xa0;&#xa0;<span class="tag"><span class="PENDING">PENDING</span></span></h5>
+<div id="outline-container-org4657b25" class="outline-5">
+<h5 id="org4657b25"><span class="section-number-5">5.2.5.19.</span> Org QL&#xa0;&#xa0;&#xa0;<span class="tag"><span class="PENDING">PENDING</span></span></h5>
 <div class="outline-text-5" id="text-5-2-5-19">
 <p>
 The Org Query Language helps walk through a builder interface to find,
@@ -7509,8 +7548,8 @@ file), click on this: <span class="tooltip"><code>tags:PENDING</code><span class
 </p>
 </div>
 </div>
-<div id="outline-container-orgb819978" class="outline-5">
-<h5 id="orgb819978"><span class="section-number-5">5.2.5.20.</span> Org TOC</h5>
+<div id="outline-container-org3326b9b" class="outline-5">
+<h5 id="org3326b9b"><span class="section-number-5">5.2.5.20.</span> Org TOC</h5>
 <div class="outline-text-5" id="text-5-2-5-20">
 <p>
 To gain better rendering on <a href="https://github.com">github</a> and the like, <a href="https://github.com/alphapapa/org-make-toc">org-make-toc</a> can
@@ -7543,8 +7582,8 @@ current point.
 </div>
 </div>
 </div>
-<div id="outline-container-org4657b25" class="outline-4">
-<h4 id="org4657b25"><span class="section-number-4">5.2.6.</span> PDF Tools</h4>
+<div id="outline-container-org84b7ac4" class="outline-4">
+<h4 id="org84b7ac4"><span class="section-number-4">5.2.6.</span> PDF Tools</h4>
 <div class="outline-text-4" id="text-5-2-6">
 <p>
 This replaces the built-in DocView for PDF files. Find out the
@@ -7647,8 +7686,8 @@ annotations. They all live on <code class="verbatim">C-c C-a</code>.
 </div>
 </div>
 </div>
-<div id="outline-container-org3326b9b" class="outline-4">
-<h4 id="org3326b9b"><span class="section-number-4">5.2.7.</span> Polymode&#xa0;&#xa0;&#xa0;<span class="tag"><span class="PENDING">PENDING</span></span></h4>
+<div id="outline-container-org1f49030" class="outline-4">
+<h4 id="org1f49030"><span class="section-number-4">5.2.7.</span> Polymode&#xa0;&#xa0;&#xa0;<span class="tag"><span class="PENDING">PENDING</span></span></h4>
 <div class="outline-text-4" id="text-5-2-7">
 <div class="org-src-container">
 <pre class="src src-emacs-lisp language-emacs-lisp"><code>(use-package poly-markdown
@@ -7657,8 +7696,8 @@ annotations. They all live on <code class="verbatim">C-c C-a</code>.
 </div>
 </div>
 </div>
-<div id="outline-container-org84b7ac4" class="outline-4">
-<h4 id="org84b7ac4"><span class="section-number-4">5.2.8.</span> Typst&#xa0;&#xa0;&#xa0;<span class="tag"><span class="PENDING">PENDING</span></span></h4>
+<div id="outline-container-org935ec9f" class="outline-4">
+<h4 id="org935ec9f"><span class="section-number-4">5.2.8.</span> Typst&#xa0;&#xa0;&#xa0;<span class="tag"><span class="PENDING">PENDING</span></span></h4>
 <div class="outline-text-4" id="text-5-2-8">
 <p>
 Writing documentation in <a href="https://typst.app/docs/">Typst</a> is easier with this mode.
@@ -7677,16 +7716,16 @@ Writing documentation in <a href="https://typst.app/docs/">Typst</a> is easier w
 </div>
 </div>
 </div>
-<div id="outline-container-org6613e8d" class="outline-3">
-<h3 id="org6613e8d"><span class="section-number-3">5.3.</span> Miscellaneous</h3>
+<div id="outline-container-org4c322af" class="outline-3">
+<h3 id="org4c322af"><span class="section-number-3">5.3.</span> Miscellaneous</h3>
 <div class="outline-text-3" id="text-5-3">
 <p>
 This sections holds configuration details for some of the
 uncategorized major modes.
 </p>
 </div>
-<div id="outline-container-org935ec9f" class="outline-4">
-<h4 id="org935ec9f"><span class="section-number-4">5.3.1.</span> Calc</h4>
+<div id="outline-container-orgf1e86c7" class="outline-4">
+<h4 id="orgf1e86c7"><span class="section-number-4">5.3.1.</span> Calc</h4>
 <div class="outline-text-4" id="text-5-3-1">
 <p>
 Working in computer land, I add these additional units to <code>calc</code>.
@@ -7710,8 +7749,8 @@ Working in computer land, I add these additional units to <code>calc</code>.
 </div>
 </div>
 </div>
-<div id="outline-container-org856dc83" class="outline-4">
-<h4 id="org856dc83"><span class="section-number-4">5.3.2.</span> Dashboard</h4>
+<div id="outline-container-orgb1e7d46" class="outline-4">
+<h4 id="orgb1e7d46"><span class="section-number-4">5.3.2.</span> Dashboard</h4>
 <div class="outline-text-4" id="text-5-3-2">
 <p>
 Instead of the normal "splash" screen, show a <a href="https://github.com/emacs-dashboard/emacs-dashboard">dashboard</a> instead.
@@ -7748,12 +7787,12 @@ Instead of the normal "splash" screen, show a <a href="https://github.com/emacs-
 </code></pre>
 </div>
 </div>
-<div id="outline-container-orgf1e86c7" class="outline-5">
-<h5 id="orgf1e86c7"><span class="section-number-5">5.3.2.1.</span> Weather</h5>
+<div id="outline-container-org6613e8d" class="outline-5">
+<h5 id="org6613e8d"><span class="section-number-5">5.3.2.1.</span> Weather</h5>
 <div class="outline-text-5" id="text-5-3-2-1">
 <p>
 Leverging the very nice <a href="https://wttr.in">wttr.in</a> service, <a href="https://github.com/ISouthRain/ewth.el">ewth</a> drives the information
-behind <a href="#orgd604e9a">6.6</a>. 
+behind <a href="#org856dc83">6.6</a>. 
 </p>
 
 <div class="org-src-container">
@@ -7772,8 +7811,8 @@ The <code class="verbatim">bnb/ewth-url</code> is expected to be set in <a href=
 </div>
 </div>
 </div>
-<div id="outline-container-org452d03f" class="outline-3">
-<h3 id="org452d03f"><span class="section-number-3">5.4.</span> Programming Languages</h3>
+<div id="outline-container-org3ad54cf" class="outline-3">
+<h3 id="org3ad54cf"><span class="section-number-3">5.4.</span> Programming Languages</h3>
 <div class="outline-text-3" id="text-5-4">
 <p>
 Hardly needing an introduction, this section holds the modes and
@@ -7781,16 +7820,16 @@ settings related to authoring in, and connecting to my favorite (and
 necessary) programming languages and interpreters.
 </p>
 </div>
-<div id="outline-container-org4c322af" class="outline-4">
-<h4 id="org4c322af"><span class="section-number-4">5.4.1.</span> C++</h4>
+<div id="outline-container-org353ca53" class="outline-4">
+<h4 id="org353ca53"><span class="section-number-4">5.4.1.</span> C++</h4>
 <div class="outline-text-4" id="text-5-4-1">
 <p>
 I don't need much extra for C++ support, but the following snippet
 makes compilation nicer.
 </p>
 </div>
-<div id="outline-container-orgb1e7d46" class="outline-5">
-<h5 id="orgb1e7d46"><span class="section-number-5">5.4.1.1.</span> Compilation Buffers</h5>
+<div id="outline-container-org1110114" class="outline-5">
+<h5 id="org1110114"><span class="section-number-5">5.4.1.1.</span> Compilation Buffers</h5>
 <div class="outline-text-5" id="text-5-4-1-1">
 <p>
 I forget where I snarfed this from, but it does a great job fixing the
@@ -7811,12 +7850,12 @@ ANSI escape sequences in compilation buffers.
 </div>
 </div>
 </div>
-<div id="outline-container-org1110114" class="outline-4">
-<h4 id="org1110114"><span class="section-number-4">5.4.2.</span> Elisp</h4>
+<div id="outline-container-org72ffebb" class="outline-4">
+<h4 id="org72ffebb"><span class="section-number-4">5.4.2.</span> Elisp</h4>
 <div class="outline-text-4" id="text-5-4-2">
 <p>
-When modified <code class="verbatim">emacs-lisp</code>, it is most helpful to use <a href="#org99d8dc0">paredit</a>,
-<a href="#orgb8357f7">paxedit</a>, and <a href="#org5572505">eldoc</a>.
+When modified <code class="verbatim">emacs-lisp</code>, it is most helpful to use <a href="#org01a0463">paredit</a>,
+<a href="#org4d21a24">paxedit</a>, and <a href="#orgaebbf5c">eldoc</a>.
 </p>
 
 <div class="org-src-container">
@@ -7856,8 +7895,8 @@ navigatable list of documentation.
 </p>
 </div>
 </div>
-<div id="outline-container-org353ca53" class="outline-4">
-<h4 id="org353ca53"><span class="section-number-4">5.4.3.</span> Javascript</h4>
+<div id="outline-container-org4a5aef7" class="outline-4">
+<h4 id="org4a5aef7"><span class="section-number-4">5.4.3.</span> Javascript</h4>
 <div class="outline-text-4" id="text-5-4-3">
 <p>
 For javascript, the only global setting is to shorten the
@@ -7870,8 +7909,8 @@ indentation level to 2.
 </div>
 </div>
 </div>
-<div id="outline-container-org72ffebb" class="outline-4">
-<h4 id="org72ffebb"><span class="section-number-4">5.4.4.</span> Plantuml</h4>
+<div id="outline-container-org37c0cf1" class="outline-4">
+<h4 id="org37c0cf1"><span class="section-number-4">5.4.4.</span> Plantuml</h4>
 <div class="outline-text-4" id="text-5-4-4">
 <p>
 Not a <i>programming language</i>, but certainly a language. I typically use
@@ -7886,16 +7925,16 @@ is available online.
 </div>
 </div>
 </div>
-<div id="outline-container-org17c6411" class="outline-4">
-<h4 id="org17c6411"><span class="section-number-4">5.4.5.</span> Python</h4>
+<div id="outline-container-org7a794ef" class="outline-4">
+<h4 id="org7a794ef"><span class="section-number-4">5.4.5.</span> Python</h4>
 <div class="outline-text-4" id="text-5-4-5">
 <p>
-Development with Python is enhanced by <a href="#org4a5aef7">making it look great</a>, <a href="#org37c0cf1">ensuring
-we have a good executable</a>, and <a href="#org06d80e1">linting the code</a>.
+Development with Python is enhanced by <a href="#org06d80e1">making it look great</a>, <a href="#org17c6411">ensuring
+we have a good executable</a>, and <a href="#org00e6e4b">linting the code</a>.
 </p>
 </div>
-<div id="outline-container-org4a5aef7" class="outline-5">
-<h5 id="org4a5aef7"><span class="section-number-5">5.4.5.1.</span> Prettify Python</h5>
+<div id="outline-container-org06d80e1" class="outline-5">
+<h5 id="org06d80e1"><span class="section-number-5">5.4.5.1.</span> Prettify Python</h5>
 <div class="outline-text-5" id="text-5-4-5-1">
 <p>
 This block matches some strings to unicode characters making Python
@@ -7936,8 +7975,8 @@ source look better overall.
 </div>
 </div>
 </div>
-<div id="outline-container-org37c0cf1" class="outline-5">
-<h5 id="org37c0cf1"><span class="section-number-5">5.4.5.2.</span> PET</h5>
+<div id="outline-container-org17c6411" class="outline-5">
+<h5 id="org17c6411"><span class="section-number-5">5.4.5.2.</span> PET</h5>
 <div class="outline-text-5" id="text-5-4-5-2">
 <p>
 The <a href="https://github.com/wyuenho/emacs-pet">Python Executable Tracker</a> seeks to solve the issue of LSP and
@@ -7967,8 +8006,8 @@ work.
 </div>
 </div>
 </div>
-<div id="outline-container-org06d80e1" class="outline-5">
-<h5 id="org06d80e1"><span class="section-number-5">5.4.5.3.</span> Ruff</h5>
+<div id="outline-container-org00e6e4b" class="outline-5">
+<h5 id="org00e6e4b"><span class="section-number-5">5.4.5.3.</span> Ruff</h5>
 <div class="outline-text-5" id="text-5-4-5-3">
 <p>
 Linting and formatting never looked better than with <a href="https://github.com/astral-sh/ruff">ruff</a>. Using it as
@@ -8013,8 +8052,8 @@ See URL `https://beta.ruff.rs/docs/'."
 </div>
 </div>
 </div>
-<div id="outline-container-org00e6e4b" class="outline-4">
-<h4 id="org00e6e4b"><span class="section-number-4">5.4.6.</span> Rust</h4>
+<div id="outline-container-orgda06ba3" class="outline-4">
+<h4 id="orgda06ba3"><span class="section-number-4">5.4.6.</span> Rust</h4>
 <div class="outline-text-4" id="text-5-4-6">
 <p>
 Supporting <a href="https://rust-lang.org/">Rust</a> is critical. Here I setup <code class="verbatim">rust-mode</code>, <code class="verbatim">rustic</code>,
@@ -8078,8 +8117,8 @@ I also snuck in <a href="https://toml.io/en/">TOML</a> support for the Cargo.tom
 </div>
 </div>
 </div>
-<div id="outline-container-org7a794ef" class="outline-4">
-<h4 id="org7a794ef"><span class="section-number-4">5.4.7.</span> Emacs Speaks Statistics (ESS)</h4>
+<div id="outline-container-org998704a" class="outline-4">
+<h4 id="org998704a"><span class="section-number-4">5.4.7.</span> Emacs Speaks Statistics (ESS)</h4>
 <div class="outline-text-4" id="text-5-4-7">
 <p>
 For my data crunching tasks, I use R and <a href="https://ess.r-project.org/">ESS</a> (emacs speaks statistics)
@@ -8096,16 +8135,16 @@ provides an interface (repl) for developing analysis and charts.
 </div>
 </div>
 </div>
-<div id="outline-container-org038a23b" class="outline-4">
-<h4 id="org038a23b"><span class="section-number-4">5.4.8.</span> Utilities</h4>
+<div id="outline-container-org452d03f" class="outline-4">
+<h4 id="org452d03f"><span class="section-number-4">5.4.8.</span> Utilities</h4>
 <div class="outline-text-4" id="text-5-4-8">
 <p>
 These utilities make the programming experience easier across many
 languages.
 </p>
 </div>
-<div id="outline-container-orgda06ba3" class="outline-5">
-<h5 id="orgda06ba3"><span class="section-number-5">5.4.8.1.</span> Flycheck</h5>
+<div id="outline-container-orga7d7645" class="outline-5">
+<h5 id="orga7d7645"><span class="section-number-5">5.4.8.1.</span> Flycheck</h5>
 <div class="outline-text-5" id="text-5-4-8-1">
 <p>
 Similar to spellchecking, <a href="https://www.flycheck.org/en/latest/">Flycheck</a> performs on-the-fly syntax
@@ -8137,8 +8176,8 @@ checking. I don't have it globally on, but easily available through
 </div>
 </div>
 </div>
-<div id="outline-container-org998704a" class="outline-5">
-<h5 id="org998704a"><span class="section-number-5">5.4.8.2.</span> Prog fill</h5>
+<div id="outline-container-orge7f0269" class="outline-5">
+<h5 id="orge7f0269"><span class="section-number-5">5.4.8.2.</span> Prog fill</h5>
 <div class="outline-text-5" id="text-5-4-8-2">
 <p>
 To go from wide lines to vertical, <a href="https://github.com/ahungry/prog-fill">prog-fill</a> comes into the rescue.
@@ -8159,8 +8198,8 @@ To go from wide lines to vertical, <a href="https://github.com/ahungry/prog-fill
 </div>
 </div>
 </div>
-<div id="outline-container-orge7f0269" class="outline-5">
-<h5 id="orge7f0269"><span class="section-number-5">5.4.8.3.</span> Smart Tabs</h5>
+<div id="outline-container-org6a61510" class="outline-5">
+<h5 id="org6a61510"><span class="section-number-5">5.4.8.3.</span> Smart Tabs</h5>
 <div class="outline-text-5" id="text-5-4-8-3">
 <p>
 <a href="http://www.emacswiki.org/emacs-en/SmartTabs">SmartTabs</a> try to do the right thing regarding tabs/spaces in
@@ -8188,8 +8227,8 @@ the default width will result in code that still aligns.
 </code></pre>
 </div>
 </div>
-<div id="outline-container-orga7d7645" class="outline-6">
-<h6 id="orga7d7645"><span class="section-number-6">5.4.8.3.1.</span> Notes</h6>
+<div id="outline-container-org430a3f8" class="outline-6">
+<h6 id="org430a3f8"><span class="section-number-6">5.4.8.3.1.</span> Notes</h6>
 <div class="outline-text-6" id="text-5-4-8-3-1">
 <p>
 To re-tab the whole file, use <code class="verbatim">C-x h C-M-\</code>.
@@ -8197,8 +8236,8 @@ To re-tab the whole file, use <code class="verbatim">C-x h C-M-\</code>.
 </div>
 </div>
 </div>
-<div id="outline-container-org9110a7b" class="outline-5">
-<h5 id="org9110a7b"><span class="section-number-5">5.4.8.4.</span> Tree sitter</h5>
+<div id="outline-container-org038a23b" class="outline-5">
+<h5 id="org038a23b"><span class="section-number-5">5.4.8.4.</span> Tree sitter</h5>
 <div class="outline-text-5" id="text-5-4-8-4">
 <p>
 Introduced in emacs 29, <a href="https://tree-sitter.github.io/tree-sitter/">tree sitter</a> transforms code into a concrete
@@ -8262,8 +8301,8 @@ greater, and installs come common grammars.
 </code></pre>
 </div>
 </div>
-<div id="outline-container-org430a3f8" class="outline-6">
-<h6 id="org430a3f8"><span class="section-number-6">5.4.8.4.1.</span> Treesit Auto</h6>
+<div id="outline-container-org9110a7b" class="outline-6">
+<h6 id="org9110a7b"><span class="section-number-6">5.4.8.4.1.</span> Treesit Auto</h6>
 <div class="outline-text-6" id="text-5-4-8-4-1">
 <p>
 Automatically install treesit grammars
@@ -8281,8 +8320,8 @@ Automatically install treesit grammars
 </div>
 </div>
 </div>
-<div id="outline-container-org6a61510" class="outline-6">
-<h6 id="org6a61510"><span class="section-number-6">5.4.8.4.2.</span> Treesit Fold</h6>
+<div id="outline-container-org8e43c0d" class="outline-6">
+<h6 id="org8e43c0d"><span class="section-number-6">5.4.8.4.2.</span> Treesit Fold</h6>
 <div class="outline-text-6" id="text-5-4-8-4-2">
 <p>
 A nice semantic fold is enabeld with <a href="https://github.com/emacs-tree-sitter/treesit-fold">treesit fold</a>. This mode leverages
@@ -8318,8 +8357,8 @@ setting. For now, I'll have to think of a key press.
 </div>
 </div>
 </div>
-<div id="outline-container-org8e43c0d" class="outline-5">
-<h5 id="org8e43c0d"><span class="section-number-5">5.4.8.5.</span> Combobulate&#xa0;&#xa0;&#xa0;<span class="tag"><span class="PENDING">PENDING</span></span></h5>
+<div id="outline-container-org642acbc" class="outline-5">
+<h5 id="org642acbc"><span class="section-number-5">5.4.8.5.</span> Combobulate&#xa0;&#xa0;&#xa0;<span class="tag"><span class="PENDING">PENDING</span></span></h5>
 <div class="outline-text-5" id="text-5-4-8-5">
 <p>
 Enable structured editing and movement with <a href="https://github.com/mickeynp/combobulate">Combobulate</a>.
@@ -8351,8 +8390,8 @@ Enable structured editing and movement with <a href="https://github.com/mickeynp
 </div>
 </div>
 </div>
-<div id="outline-container-org642acbc" class="outline-4">
-<h4 id="org642acbc"><span class="section-number-4">5.4.9.</span> Web Mode</h4>
+<div id="outline-container-org44eb2f1" class="outline-4">
+<h4 id="org44eb2f1"><span class="section-number-4">5.4.9.</span> Web Mode</h4>
 <div class="outline-text-4" id="text-5-4-9">
 <p>
 For all of the webish-stuff, this mode works well. Let's enable it
@@ -8382,15 +8421,15 @@ on the right things.
 </div>
 </div>
 </div>
-<div id="outline-container-org85cee69" class="outline-3">
-<h3 id="org85cee69"><span class="section-number-3">5.5.</span> Shells</h3>
+<div id="outline-container-orgbe2e0c4" class="outline-3">
+<h3 id="orgbe2e0c4"><span class="section-number-3">5.5.</span> Shells</h3>
 <div class="outline-text-3" id="text-5-5">
 <p>
 There are two useful shells in emacs: <code class="verbatim">eshell</code> and <code class="verbatim">ansi-term</code>.
 </p>
 </div>
-<div id="outline-container-org44eb2f1" class="outline-4">
-<h4 id="org44eb2f1"><span class="section-number-4">5.5.1.</span> Ansi Term</h4>
+<div id="outline-container-org7735d91" class="outline-4">
+<h4 id="org7735d91"><span class="section-number-4">5.5.1.</span> Ansi Term</h4>
 <div class="outline-text-4" id="text-5-5-1">
 <p>
 These settings close <code class="verbatim">ansi-term</code> when I exit the shell. They also
@@ -8425,8 +8464,8 @@ protects the buffer from runaway printing.
 </p>
 </div>
 </div>
-<div id="outline-container-orgaa67ed1" class="outline-4">
-<h4 id="orgaa67ed1"><span class="section-number-4">5.5.2.</span> Eshell</h4>
+<div id="outline-container-org85cee69" class="outline-4">
+<h4 id="org85cee69"><span class="section-number-4">5.5.2.</span> Eshell</h4>
 <div class="outline-text-4" id="text-5-5-2">
 <p>
 Built-in Eshell can provide a shell that works the same on windows or
@@ -8435,8 +8474,8 @@ commands to use (like aliases) within the shell and have them directly
 integrate with emacs.
 </p>
 </div>
-<div id="outline-container-org3ad54cf" class="outline-5">
-<h5 id="org3ad54cf"><span class="section-number-5">5.5.2.1.</span> Eshell Settings</h5>
+<div id="outline-container-org2398fee" class="outline-5">
+<h5 id="org2398fee"><span class="section-number-5">5.5.2.1.</span> Eshell Settings</h5>
 <div class="outline-text-5" id="text-5-5-2-1">
 <p>
 Turn off any <code class="verbatim">$PAGER</code> settings inherited in the environment. Because
@@ -8462,8 +8501,8 @@ this is running in Emacs, there is no need for a pager.
 </div>
 </div>
 </div>
-<div id="outline-container-org7735d91" class="outline-5">
-<h5 id="org7735d91"><span class="section-number-5">5.5.2.2.</span> Eshell Commands</h5>
+<div id="outline-container-orgaa67ed1" class="outline-5">
+<h5 id="orgaa67ed1"><span class="section-number-5">5.5.2.2.</span> Eshell Commands</h5>
 <div class="outline-text-5" id="text-5-5-2-2">
 <p>
 Like many shells, <code class="verbatim">eshell</code> allows for the definition of custom commands.
@@ -8537,8 +8576,8 @@ For Magit, there are some niceties to add.
 </div>
 </div>
 </div>
-<div id="outline-container-org2398fee" class="outline-5">
-<h5 id="org2398fee"><span class="section-number-5">5.5.2.3.</span> Plan 9 Smart Shells</h5>
+<div id="outline-container-org95a22c0" class="outline-5">
+<h5 id="org95a22c0"><span class="section-number-5">5.5.2.3.</span> Plan 9 Smart Shells</h5>
 <div class="outline-text-5" id="text-5-5-2-3">
 <p>
 See <a href="http://www.masteringemacs.org/article/complete-guide-mastering-eshell">the complete guide to mastering Eshell</a> for more on this.
@@ -8560,8 +8599,8 @@ Basically, the cursor stays on the command for editing if necessary.
 </div>
 </div>
 </div>
-<div id="outline-container-org95a22c0" class="outline-4">
-<h4 id="org95a22c0"><span class="section-number-4">5.5.3.</span> Fish Shell</h4>
+<div id="outline-container-org6b77ebe" class="outline-4">
+<h4 id="org6b77ebe"><span class="section-number-4">5.5.3.</span> Fish Shell</h4>
 <div class="outline-text-4" id="text-5-5-3">
 <p>
 Not really <i>in</i> emacs, but the <a href="https://fishshell.com/">fish shell</a> is one I use elsewhere. So,
@@ -8593,16 +8632,16 @@ Also, to use this in <code class="verbatim">eshell</code>, let's make it nice.
 </div>
 </div>
 </div>
-<div id="outline-container-org3e8c570" class="outline-3">
-<h3 id="org3e8c570"><span class="section-number-3">5.6.</span> Visual</h3>
+<div id="outline-container-org257982a" class="outline-3">
+<h3 id="org257982a"><span class="section-number-3">5.6.</span> Visual</h3>
 <div class="outline-text-3" id="text-5-6">
 <p>
 This section contains settings and packages relevant to visual
-elements. The theming of emacs is in <a href="#org6b77ebe">the style section</a>.
+elements. The theming of emacs is in <a href="#org679ebfa">the style section</a>.
 </p>
 </div>
-<div id="outline-container-orgafbb351" class="outline-4">
-<h4 id="orgafbb351"><span class="section-number-4">5.6.1.</span> Nerd Icons</h4>
+<div id="outline-container-orgbb2be05" class="outline-4">
+<h4 id="orgbb2be05"><span class="section-number-4">5.6.1.</span> Nerd Icons</h4>
 <div class="outline-text-4" id="text-5-6-1">
 <p>
 The set of <a href="https://github.com/rainstormstudio/nerd-icons.el">nerd icons</a> depends on an installed compatible font, but
@@ -8625,11 +8664,11 @@ In choosing the right characters or glyphs,
 <a href="https://www.nerdfonts.com/cheat-sheet">https://www.nerdfonts.com/cheat-sheet</a> is a great reference.
 </p>
 </div>
-<div id="outline-container-orgbe2e0c4" class="outline-5">
-<h5 id="orgbe2e0c4"><span class="section-number-5">5.6.1.1.</span> Icons in Corfu</h5>
+<div id="outline-container-orge7946a1" class="outline-5">
+<h5 id="orge7946a1"><span class="section-number-5">5.6.1.1.</span> Icons in Corfu</h5>
 <div class="outline-text-5" id="text-5-6-1-1">
 <p>
-<a href="https://github.com/LuigiPiucco/nerd-icons-corfu?tab=readme-ov-file">This package</a> adds icons to th <a href="#org8948797">Corfu</a> completion list.
+<a href="https://github.com/LuigiPiucco/nerd-icons-corfu?tab=readme-ov-file">This package</a> adds icons to th <a href="#orgbec9ad4">Corfu</a> completion list.
 </p>
 
 <div class="org-src-container">
@@ -8743,11 +8782,11 @@ In choosing the right characters or glyphs,
 </div>
 </div>
 </div>
-<div id="outline-container-org679ebfa" class="outline-5">
-<h5 id="org679ebfa"><span class="section-number-5">5.6.1.2.</span> Icons in dired</h5>
+<div id="outline-container-orgce24d19" class="outline-5">
+<h5 id="orgce24d19"><span class="section-number-5">5.6.1.2.</span> Icons in dired</h5>
 <div class="outline-text-5" id="text-5-6-1-2">
 <p>
-Setup <a href="#org7886b5a">dired</a> to <a href="https://github.com/rainstormstudio/nerd-icons-dired">use icons</a> next to the file names.
+Setup <a href="#org061fabc">dired</a> to <a href="https://github.com/rainstormstudio/nerd-icons-dired">use icons</a> next to the file names.
 </p>
 
 <div class="org-src-container">
@@ -8759,11 +8798,11 @@ Setup <a href="#org7886b5a">dired</a> to <a href="https://github.com/rainstormst
 </div>
 </div>
 </div>
-<div id="outline-container-orge7946a1" class="outline-5">
-<h5 id="orge7946a1"><span class="section-number-5">5.6.1.3.</span> Icons in Ibuffer</h5>
+<div id="outline-container-orgafbb351" class="outline-5">
+<h5 id="orgafbb351"><span class="section-number-5">5.6.1.3.</span> Icons in Ibuffer</h5>
 <div class="outline-text-5" id="text-5-6-1-3">
 <p>
-Add <a href="https://github.com/seagle0128/nerd-icons-ibuffer">icons</a> to <a href="#orgc0121f7">ibuffer</a>.
+Add <a href="https://github.com/seagle0128/nerd-icons-ibuffer">icons</a> to <a href="#org507ae8f">ibuffer</a>.
 </p>
 
 <div class="org-src-container">
@@ -8776,8 +8815,8 @@ Add <a href="https://github.com/seagle0128/nerd-icons-ibuffer">icons</a> to <a h
 </div>
 </div>
 </div>
-<div id="outline-container-orgce24d19" class="outline-5">
-<h5 id="orgce24d19"><span class="section-number-5">5.6.1.4.</span> Icons in completion</h5>
+<div id="outline-container-org3e8c570" class="outline-5">
+<h5 id="org3e8c570"><span class="section-number-5">5.6.1.4.</span> Icons in completion</h5>
 <div class="outline-text-5" id="text-5-6-1-4">
 <p>
 <a href="https://github.com/rainstormstudio/nerd-icons-completion">Use icons</a> in the completion systems.
@@ -8798,16 +8837,16 @@ Add <a href="https://github.com/seagle0128/nerd-icons-ibuffer">icons</a> to <a h
 </div>
 </div>
 </div>
-<div id="outline-container-org6b77ebe" class="outline-2">
-<h2 id="org6b77ebe"><span class="section-number-2">6.</span> Style</h2>
+<div id="outline-container-org679ebfa" class="outline-2">
+<h2 id="org679ebfa"><span class="section-number-2">6.</span> Style</h2>
 <div class="outline-text-2" id="text-6">
 <p>
 The following sections describe items that affect the visual elements
 of Emacs.
 </p>
 </div>
-<div id="outline-container-org257982a" class="outline-3">
-<h3 id="org257982a"><span class="section-number-3">6.1.</span> Frame Changes</h3>
+<div id="outline-container-org2525ead" class="outline-3">
+<h3 id="org2525ead"><span class="section-number-3">6.1.</span> Frame Changes</h3>
 <div class="outline-text-3" id="text-6-1">
 <p>
 These following items make Emacs really beautiful on every
@@ -8824,8 +8863,8 @@ starters.
 </div>
 </div>
 </div>
-<div id="outline-container-org2525ead" class="outline-3">
-<h3 id="org2525ead"><span class="section-number-3">6.2.</span> Window Changes</h3>
+<div id="outline-container-orgcffaa4e" class="outline-3">
+<h3 id="orgcffaa4e"><span class="section-number-3">6.2.</span> Window Changes</h3>
 <div class="outline-text-3" id="text-6-2">
 <p>
 In the fringe area, I like to have markers to show me where the buffer
@@ -8845,8 +8884,8 @@ size.
 </code></pre>
 </div>
 </div>
-<div id="outline-container-org73dfc09" class="outline-4">
-<h4 id="org73dfc09"><span class="section-number-4">6.2.1.</span> Window Splitting</h4>
+<div id="outline-container-org31d05bf" class="outline-4">
+<h4 id="org31d05bf"><span class="section-number-4">6.2.1.</span> Window Splitting</h4>
 <div class="outline-text-4" id="text-6-2-1">
 <p>
 By default, I usually want to have vertial window splits. The
@@ -8861,8 +8900,8 @@ following settings achieve that.
 </div>
 </div>
 </div>
-<div id="outline-container-orga4f7f59" class="outline-3">
-<h3 id="orga4f7f59"><span class="section-number-3">6.3.</span> Faces</h3>
+<div id="outline-container-orgd1f7e75" class="outline-3">
+<h3 id="orgd1f7e75"><span class="section-number-3">6.3.</span> Faces</h3>
 <div class="outline-text-3" id="text-6-3">
 <p>
 Emacs <a href="https://www.gnu.org/software/emacs/manual/html_node/emacs/Faces.html">faces</a> are text styled with attributes including font, slant,
@@ -8874,8 +8913,8 @@ make them exactly right in all circumstances.
 For configuration and debugging, <span class="tooltip"><code>list-faces-display</code><span class="tooltiptext">List&nbsp;all&nbsp;faces,&nbsp;using&nbsp;the&nbsp;same&nbsp;sample&nbsp;text&nbsp;in&nbsp;each.<br>The&nbsp;sample&nbsp;text&nbsp;is&nbsp;a&nbsp;string&nbsp;that&nbsp;comes&nbsp;from&nbsp;the&nbsp;variable<br>‘list-faces-sample-text’.<br><br>If&nbsp;REGEXP&nbsp;is&nbsp;non-nil,&nbsp;list&nbsp;only&nbsp;those&nbsp;faces&nbsp;with&nbsp;names&nbsp;matching<br>this&nbsp;regular&nbsp;expression.&nbsp;&nbsp;When&nbsp;called&nbsp;interactively&nbsp;with&nbsp;a&nbsp;prefix<br>argument,&nbsp;prompt&nbsp;for&nbsp;a&nbsp;regular&nbsp;expression&nbsp;using&nbsp;‘read-regexp’.<br><br>(fn&nbsp;&optional&nbsp;REGEXP)</span></span> is useful.
 </p>
 </div>
-<div id="outline-container-org31d05bf" class="outline-4">
-<h4 id="org31d05bf"><span class="section-number-4">6.3.1.</span> Default Fonts</h4>
+<div id="outline-container-orgac12847" class="outline-4">
+<h4 id="orgac12847"><span class="section-number-4">6.3.1.</span> Default Fonts</h4>
 <div class="outline-text-4" id="text-6-3-1">
 <div class="org-src-container">
 <pre class="src src-emacs-lisp language-emacs-lisp"><code>(with-after-elpaca-init
@@ -8919,8 +8958,8 @@ BNB/FONTS/CURRENT/SIZE is the size"
 </div>
 </div>
 </div>
-<div id="outline-container-orgcffaa4e" class="outline-4">
-<h4 id="orgcffaa4e"><span class="section-number-4">6.3.2.</span> Unicode&#xa0;&#xa0;&#xa0;<span class="tag"><span class="PENDING">PENDING</span></span></h4>
+<div id="outline-container-orgb68b394" class="outline-4">
+<h4 id="orgb68b394"><span class="section-number-4">6.3.2.</span> Unicode&#xa0;&#xa0;&#xa0;<span class="tag"><span class="PENDING">PENDING</span></span></h4>
 <div class="outline-text-4" id="text-6-3-2">
 <p>
 Support unicode fonts throughout the system. Be sure to <a href="https://github.com/rolandwalker/unicode-fonts">install
@@ -8937,8 +8976,8 @@ recommended fonts for support</a>.
 </div>
 </div>
 </div>
-<div id="outline-container-orgac12847" class="outline-4">
-<h4 id="orgac12847"><span class="section-number-4">6.3.3.</span> Trying out fonts on Windows</h4>
+<div id="outline-container-org8ac718a" class="outline-4">
+<h4 id="org8ac718a"><span class="section-number-4">6.3.3.</span> Trying out fonts on Windows</h4>
 <div class="outline-text-4" id="text-6-3-3">
 <p>
 On Windows, this function shows a font selection screen and sets the
@@ -8955,8 +8994,8 @@ test driving.
 </div>
 </div>
 </div>
-<div id="outline-container-orgb68b394" class="outline-4">
-<h4 id="orgb68b394"><span class="section-number-4">6.3.4.</span> Dynamic Font sizes</h4>
+<div id="outline-container-orga836227" class="outline-4">
+<h4 id="orga836227"><span class="section-number-4">6.3.4.</span> Dynamic Font sizes</h4>
 <div class="outline-text-4" id="text-6-3-4">
 <p>
 Changing font sizes in presentations is crucial to have at hand. I use
@@ -8994,8 +9033,8 @@ function, but that one is also accessible by <code class="verbatim">M--</code>.
 </div>
 </div>
 </div>
-<div id="outline-container-org8ac718a" class="outline-4">
-<h4 id="org8ac718a"><span class="section-number-4">6.3.5.</span> Mode Line Style</h4>
+<div id="outline-container-org5a28188" class="outline-4">
+<h4 id="org5a28188"><span class="section-number-4">6.3.5.</span> Mode Line Style</h4>
 <div class="outline-text-4" id="text-6-3-5">
 <p>
 I dislike the box around the <code class="verbatim">mode-line</code> making it look like a button. I
@@ -9011,8 +9050,8 @@ sure to do it to all <code class="verbatim">mode-line</code> faces that have thi
 </div>
 </div>
 </div>
-<div id="outline-container-orga836227" class="outline-4">
-<h4 id="orga836227"><span class="section-number-4">6.3.6.</span> Missing Glyphs</h4>
+<div id="outline-container-org674ae05" class="outline-4">
+<h4 id="org674ae05"><span class="section-number-4">6.3.6.</span> Missing Glyphs</h4>
 <div class="outline-text-4" id="text-6-3-6">
 <p>
 If I ever use a font with a missing glyph, this will let Emacs check
@@ -9030,8 +9069,8 @@ the <i>Symbola</i> font for the missing data.
 </div>
 </div>
 </div>
-<div id="outline-container-org5a28188" class="outline-4">
-<h4 id="org5a28188"><span class="section-number-4">6.3.7.</span> Cursor width</h4>
+<div id="outline-container-orga4f7f59" class="outline-4">
+<h4 id="orga4f7f59"><span class="section-number-4">6.3.7.</span> Cursor width</h4>
 <div class="outline-text-4" id="text-6-3-7">
 <p>
 Make the cursor the full width of the character at point.
@@ -9043,8 +9082,8 @@ Make the cursor the full width of the character at point.
 </div>
 </div>
 </div>
-<div id="outline-container-org674ae05" class="outline-4">
-<h4 id="org674ae05"><span class="section-number-4">6.3.8.</span> Org Font changes</h4>
+<div id="outline-container-org9b42efa" class="outline-4">
+<h4 id="org9b42efa"><span class="section-number-4">6.3.8.</span> Org Font changes</h4>
 <div class="outline-text-4" id="text-6-3-8">
 <p>
 Let's modify the heading sizes for org mode.
@@ -9067,8 +9106,8 @@ Let's modify the heading sizes for org mode.
 </div>
 </div>
 </div>
-<div id="outline-container-orgd1f7e75" class="outline-3">
-<h3 id="orgd1f7e75"><span class="section-number-3">6.4.</span> Themes</h3>
+<div id="outline-container-org8bc34ba" class="outline-3">
+<h3 id="org8bc34ba"><span class="section-number-3">6.4.</span> Themes</h3>
 <div class="outline-text-3" id="text-6-4">
 <p>
 This function ensures that all enabled themes are shut down &#x2013; not
@@ -9088,8 +9127,8 @@ On creating themes:
 <a href="https://www.gnu.org/software/emacs/manual/html_node/emacs/Creating-Custom-Themes.html#Creating-Custom-Themes">https://www.gnu.org/software/emacs/manual/html_node/emacs/Creating-Custom-Themes.html#Creating-Custom-Themes</a>
 </p>
 </div>
-<div id="outline-container-org9b42efa" class="outline-4">
-<h4 id="org9b42efa"><span class="section-number-4">6.4.1.</span> Extra Themes</h4>
+<div id="outline-container-org6d5213f" class="outline-4">
+<h4 id="org6d5213f"><span class="section-number-4">6.4.1.</span> Extra Themes</h4>
 <div class="outline-text-4" id="text-6-4-1">
 <p>
 I like to have a few options for themes easily available. This set
@@ -9110,8 +9149,8 @@ respresents my favorite go-to combinations.
 </div>
 </div>
 </div>
-<div id="outline-container-org6d5213f" class="outline-3">
-<h3 id="org6d5213f"><span class="section-number-3">6.5.</span> Doom Modeline</h3>
+<div id="outline-container-orgba92c8c" class="outline-3">
+<h3 id="orgba92c8c"><span class="section-number-3">6.5.</span> Doom Modeline</h3>
 <div class="outline-text-3" id="text-6-5">
 <p>
 Keeping with the goal of a clean and tidy Emacs, <a href="https://seagle0128.github.io/doom-modeline/">Doom modeline</a>
@@ -9133,8 +9172,8 @@ I only customize the height to hug the font and keep everything small.
 </div>
 </div>
 </div>
-<div id="outline-container-orgd604e9a" class="outline-3">
-<h3 id="orgd604e9a"><span class="section-number-3">6.6.</span> Awesome Tray</h3>
+<div id="outline-container-org856dc83" class="outline-3">
+<h3 id="org856dc83"><span class="section-number-3">6.6.</span> Awesome Tray</h3>
 <div class="outline-text-3" id="text-6-6">
 <div class="org-src-container">
 <pre class="src src-emacs-lisp language-emacs-lisp"><code>(defun bnb/awesome-module/weather-start ()
@@ -9178,8 +9217,8 @@ I only customize the height to hug the font and keep everything small.
 </div>
 </div>
 </div>
-<div id="outline-container-orgaed2590" class="outline-3">
-<h3 id="orgaed2590"><span class="section-number-3">6.7.</span> Prettify Symbols</h3>
+<div id="outline-container-org631bfca" class="outline-3">
+<h3 id="org631bfca"><span class="section-number-3">6.7.</span> Prettify Symbols</h3>
 <div class="outline-text-3" id="text-6-7">
 <p>
 Emacs can be so pretty sometimes. The modes that follow are great for
@@ -9210,16 +9249,16 @@ Some resources for additional customization:
 </ul>
 </div>
 </div>
-<div id="outline-container-orga2cc725" class="outline-3">
-<h3 id="orga2cc725"><span class="section-number-3">6.8.</span> Color</h3>
+<div id="outline-container-orga42f1d3" class="outline-3">
+<h3 id="orga42f1d3"><span class="section-number-3">6.8.</span> Color</h3>
 <div class="outline-text-3" id="text-6-8">
 <p>
 Having nice colors can help understand status, types, symbols, or even
 nesting.
 </p>
 </div>
-<div id="outline-container-org8bc34ba" class="outline-4">
-<h4 id="org8bc34ba"><span class="section-number-4">6.8.1.</span> Rainbow Mode</h4>
+<div id="outline-container-orga2cc725" class="outline-4">
+<h4 id="orga2cc725"><span class="section-number-4">6.8.1.</span> Rainbow Mode</h4>
 <div class="outline-text-4" id="text-6-8-1">
 <p>
 In order to see the colors <i>in the buffer</i> this mode higlights color
@@ -9234,8 +9273,8 @@ words and definitions with their values.
 </div>
 </div>
 </div>
-<div id="outline-container-orgba92c8c" class="outline-4">
-<h4 id="orgba92c8c"><span class="section-number-4">6.8.2.</span> KureColor</h4>
+<div id="outline-container-orgece717a" class="outline-4">
+<h4 id="orgece717a"><span class="section-number-4">6.8.2.</span> KureColor</h4>
 <div class="outline-text-4" id="text-6-8-2">
 <p>
 Color helper KureColor allows easy modifications of hue, saturation
@@ -9257,15 +9296,15 @@ and brightness.
 </div>
 </div>
 </div>
-<div id="outline-container-org78df880" class="outline-2">
-<h2 id="org78df880"><span class="section-number-2">7.</span> Postamble</h2>
+<div id="outline-container-orgc9d02b0" class="outline-2">
+<h2 id="orgc9d02b0"><span class="section-number-2">7.</span> Postamble</h2>
 <div class="outline-text-2" id="text-7">
 <p>
 These elements are at the end to keep all customizations tidy.
 </p>
 </div>
-<div id="outline-container-orgece717a" class="outline-3">
-<h3 id="orgece717a"><span class="section-number-3">7.1.</span> Local customizations (post-init)</h3>
+<div id="outline-container-org78df880" class="outline-3">
+<h3 id="org78df880"><span class="section-number-3">7.1.</span> Local customizations (post-init)</h3>
 <div class="outline-text-3" id="text-7-1">
 <p>
 I also intend to have a generic call to an installed local file that
@@ -9293,8 +9332,8 @@ ignored.
 </div>
 </div>
 </div>
-<div id="outline-container-orga42f1d3" class="outline-3">
-<h3 id="orga42f1d3"><span class="section-number-3">7.2.</span> Housekeeping</h3>
+<div id="outline-container-org789eb2e" class="outline-3">
+<h3 id="org789eb2e"><span class="section-number-3">7.2.</span> Housekeeping</h3>
 <div class="outline-text-3" id="text-7-2">
 <p>
 This message prints when Elpaca loading is complete
