@@ -1464,7 +1464,7 @@ of code hides the mode-line for the current buffer (window).
 
   ;; Bind global key
   (with-after-elpaca-init
-   (bind-key "H-0" 'bnb/hide-mode-line-mode))
+   (bind-key "H-`" 'bnb/hide-mode-line-mode))
 #+end_src
 
 *** Open/Edit This file
