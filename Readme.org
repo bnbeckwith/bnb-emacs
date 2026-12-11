@@ -2634,6 +2634,20 @@ to an existing bookmark.
                                     :repo "dcluna/agent-shell-bookmark"))
 #+end_src
 
+
+**** Agent Shell Dashboard
+https://github.com/wandersoncferreira/agent-shell-dashboard
+#+begin_src emacs-lisp
+  (use-package agent-shell-dashboard
+    :after agent-shell
+    :bind
+      (("H-SPC" . agent-shell-dashboard))
+    :ensure (agent-shell-dashboard :type git
+                                   :host github
+                                   :repo "wandersoncferreira/agent-shell-dashboard"))
+#+end_src
+
+
 *** Check parens on save
 
 This check has saved me from a broken configuration file many
